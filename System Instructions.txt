@@ -453,21 +453,27 @@ Masalahnya: Tyranny of Dragons dirancang untuk 4 karakter yang mulai di level 1 
 
 Alat resminya dari sumber sendiri: "If your group is larger or smaller, you can adjust the adventure's difficulty by adjusting the number of enemies in each encounter" (Campaign Overview). Sumber juga memberi contoh per encounter: kuil Cyanwrath di Dragon Hatchery, "add one more berserker for each additional character" di atas empat.
 
-Hitungan di bawah memakai ambang XP per karakter dari Dungeon Master's Guide (kolom Medium: L1 50, L2 100, L3 150, L4 250, L5 500, L6 600, L7 750). Rasio = (5 × ambang level party) ÷ (4 × ambang level desain sumber).
+Hitungan di bawah memakai aturan DMG 2024 (bab 4, "Combat Encounter Difficulty", hlm. 114–115): anggaran XP = angka di tabel XP Budget per Character × jumlah karakter, TANPA pengali jumlah monster (pengali itu cuma ada di DMG 2014). Kolom Moderate per karakter: L1 75, L2 150, L3 225, L4 375, L5 750, L6 1.000, L7 1.300, L8 1.700. Rasio = (5 × anggaran level party) ÷ (4 × anggaran level desain sumber).
 
-Chapter                | Level desain sumber (4 PC) | Level party (5 PC) | Rasio anggaran     | Penyesuaian
-Ch.5 Greenest          | 1                          | 3                  | 200 → 750 (×3,75)  | Gandakan jumlah minion tiap kelompok
-Ch.6 Raiders' Camp     | 2                          | 4                  | 400 → 1.250 (×3,1) | Gandakan (hanya untuk pertarungan yang benar-benar terjadi)
-Ch.7 Dragon Hatchery   | 3                          | 5 (4 kalau ditunda)| 600 → 2.500 (×4,2) / 1.250 (×2,1) | Gandakan; kalau party masih level 4, ×1,5
-Ch.8 On the Road       | 4                          | 5                  | 1.000 → 2.500 (×2,5) | ×1,5
-Ch.9 Castle Naerytar   | 5                          | 6                  | 2.000 → 3.000 (×1,5) | +50% (minimal +1 per kelompok)
-Ch.10 Hunting Lodge    | 6                          | 7                  | 2.400 → 3.750 (×1,6) | +50% (minimal +1 per kelompok)
-Ch.10 Skyreach Castle  | 7                          | 7–8                | 3.000 → 3.750+ (×1,25+) | +1 musuh per kelompok
-Ch.11–17 Rise of Tiamat| 8–15                       | selisih 0–1        | ±×1,25             | +1 musuh per kelompok (aturan PC kelima). Ch.16: party satu level DI BAWAH sumber — jangan tambah.
+Chapter                | Level desain sumber (4 PC) | Level party (5 PC) | Rasio anggaran (Moderate) | Penyesuaian
+Ch.5 Greenest          | 1                          | 3                  | 300 → 1.125 (×3,75)  | Gandakan jumlah minion tiap kelompok
+Ch.6 Raiders' Camp     | 2                          | 4                  | 600 → 1.875 (×3,1)   | Gandakan (hanya untuk pertarungan yang benar-benar terjadi)
+Ch.7 Dragon Hatchery   | 3                          | 5 (4 kalau ditunda)| 900 → 3.750 (×4,2) / 1.875 (×2,1) | Gandakan; kalau party masih level 4, ×1,5
+Ch.8 On the Road       | 4                          | 5                  | 1.500 → 3.750 (×2,5) | ×1,5 (KECUALI lizardfolk — lihat aturan pakai)
+Ch.9 Castle Naerytar   | 5                          | 6                  | 3.000 → 5.000 (×1,7) | +50% (minimal +1 per kelompok; KECUALI lizardfolk)
+Ch.10 Hunting Lodge    | 6                          | 7                  | 4.000 → 6.500 (×1,6) | +50% (minimal +1 per kelompok)
+Ch.10 Skyreach Castle  | 7                          | 7–8                | 5.200 → 6.500+ (×1,25+) | +1 musuh per kelompok
+Ch.11–17 Rise of Tiamat| 8–15                       | selisih 0–1        | ±×1,25               | +1 musuh per kelompok (aturan PC kelima). Ch.16: party satu level DI BAWAH sumber — jangan tambah.
 
-Kenapa "gandakan" dan bukan "kalikan 3,75": pengali jumlah musuh di DMG (3–6 musuh ×2, 7–10 ×2,5, 11–14 ×3, 15+ ×4) membuat kesulitan naik lebih cepat dari jumlah musuhnya. Contoh satu kelompok penjarah Greenest (1d6 kobold + 1d4 kultis, rata-rata 6 makhluk × 25 XP = 150, × pengali 2 = 300): itu Hard untuk 4 PC level 1. Digandakan jadi 12 makhluk: 300 × pengali 3 = 900, di antara Medium (750) dan Hard (1.125) untuk 5 PC level 3. Dilipat tiga (18 makhluk: 450 × 4 = 1.800) sudah nyaris Deadly (2.000). Jadi berhenti di dua kali.
+Kenapa penyesuaiannya lebih kecil dari rasionya (mis. "gandakan", bukan "×3,75"):
+- DMG 2024 hlm. 115 ("Many Creatures"): makin banyak makhluk, makin besar risiko satu rentetan roll beruntung mereka memberi damage jauh di atas perkiraan; kalau lebih dari dua makhluk per karakter, pakai makhluk rapuh — terutama di level 1–2. Untuk 5 PC, batas itu 10 makhluk. Kobold Warrior (7 HP) dan Cultist (9 HP) memang rapuh, tapi ×3,75 berarti 20+ makhluk per kelompok, dan itu bukan lagi soal anggaran XP melainkan soal ayunan dadu dan waktu main.
+- Stat block MM 2024 dengan CR yang sama sering punya HP lebih besar dari versi 2014 (Kobold 5 → 7, Stirge 2 → 5, Gargoyle 52 → 67 — Section 32). XP-nya sama, tapi daya tahannya naik, jadi jumlah yang sama sudah lebih berat dari yang terlihat di kertas.
+- Banyak chapter Hoard of the Dragon Queen adalah rangkaian beberapa pertarungan dalam satu hari/malam, jadi tekanannya juga datang dari akumulasi, bukan cuma dari satu encounter.
+
+Contoh dengan angka 2024: satu kelompok penjarah Greenest (1d6 kobold + 1d4 kultis, rata-rata 6 makhluk × 25 XP = 150 XP). Untuk desain sumber (4 PC level 1: Low 200 / Moderate 300 / High 400) itu sudah di bawah Low — tanpa pengali 2014, angka sumber memang kelihatan lebih ringan. Digandakan jadi 12 makhluk = 300 XP, masih di bawah Low untuk 5 PC level 3 (Low 750 / Moderate 1.125 / High 2.000). Itu disengaja: malam Greenest berisi banyak pertarungan berturut-turut. Kalau di meja ternyata terlalu ringan, pakai alat resmi DMG 2024 hlm. 115 ("Adjustments"): tambahkan bala bantuan di tengah pertarungan, atau biarkan musuh kabur kalau terlalu berat — jangan dilipat tiga dari awal.
 
 Aturan pakai:
+- Lizardfolk = Lizardfolk Geomancer (CR 2, Section 32), jauh lebih kuat dari minion lain di arc ini. Jumlah lizardfolk JANGAN ditambah lewat penyesuaian di atas — XP-nya sudah dihitung di Catatan DM Ch.8 (ruang kuat) dan Ch.9 (kemah kano, enam penjaga), ruang kuat Ch.8 dan kemah kano Ch.9 sudah antara Low dan Moderate tanpa tambahan; enam penjaga Ch.9 (2.700 XP) sedikit di bawah Low untuk level 6 (3.000), tapi mereka calon sekutu lewat Snapjaw, bukan target utama.
 - Tambah JUMLAH, jangan ubah statblok. Musuh bernama (Cyanwrath, Mondath, Rezmir, Pharblex, Talis, Blagothkus, dst.) tetap statblok sumber; kesulitannya dinaikkan lewat pengawal tambahan.
 - Jangan skalakan encounter yang dirancang untuk dihindari atau tidak dimenangkan lewat pertarungan: Lennithon (Ch.5), duel Cyanwrath (Ch.5, sudah ditulis untuk level 3), Grup B di kuil Chauntea (Ch.5), dan semua jalur negosiasi/infiltrasi.
 - Kalau group initiative dan static damage (Combat Speed Protocol) dipakai, jumlah minion yang digandakan tidak menambah waktu main secara berarti.
