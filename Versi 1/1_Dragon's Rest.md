@@ -57,16 +57,16 @@ Mereka tidak menjelaskan hati-hati dari apa.
 **Vignette Undead Fortitude — ketika zombie tidak mati:**
 > *"Pedangmu menembus dada kirinya. Kamu merasa tulang rusuk patah di bawah bilahmu. Zombie itu tersandar sebentar — lalu berjalan lagi, menuju kamu, seolah tidak ada yang terjadi."*
 
-**Nat 20 — killing blow:**
+**Killing blow (termasuk Nat 20 di attack roll):**
 > *(Tanya pemain: "Bagaimana kamu mau mengakhiri ini?")*
 > *(Setelah mereka jawab, DM tambahkan satu sensory detail yang spesifik ke karakter mereka — bukan generik.)*
 
 Contoh per karakter:
-- *Cleric:* "Sacred Flame-mu tidak cuma membakar — ada sesuatu yang kamu rasakan di dadamu ketika cahaya itu menyentuh tubuhnya. Seperti sesuatu yang tersimpul akhirnya putus."
+- *Cleric (Sacred Flame — catatan: spell ini pakai Dex save zombie, bukan attack roll, jadi bisa jadi killing blow tapi nggak pernah jadi Nat 20 dari Cleric):* "Sacred Flame-mu tidak cuma membakar — ada sesuatu yang kamu rasakan di dadamu ketika cahaya itu menyentuh tubuhnya. Seperti sesuatu yang tersimpul akhirnya putus."
 - *Fighter:* "Kamu temukan celah di bahu kirinya — kulit abu-abu yang sudah longgar dari tulang. Pukulanmu masuk ke sana dengan presisi yang bahkan kamu sendiri tidak antisipasi."
 - *Wizard:* "Spell-mu tidak hanya merobohkan zombie itu. Satu detik setelah dia jatuh, bau laut yang selama ini ada di area ini menghilang. Seolah sesuatu yang sudah menunggu akhirnya bisa pergi."
 - *Rogue:* "Pisaumu menemukan tempat di antara tulang servikalnya. Kamu tahu itu berhasil bukan dari bunyi yang kamu dengar tapi dari cara tubuhnya berhenti bergerak — bukan jatuh, tapi berhenti."
-- *Paladin:* "Lay on Hands-mu bukan menyembuhkan — ini adalah kuasa yang memutus. Tanganmu terasa panas di dadanya, dan zombie itu berhenti seolah seseorang mencabut tali dari boneka."
+- *Paladin (serangan senjata — Lay on Hands di aturan 2024 cuma memulihkan HP atau menghapus Poisoned, nggak bisa melukai zombie):* "Seranganmu bukan cuma melukai — ini adalah kuasa yang memutus. Senjatamu terasa panas saat menghantam dadanya, dan zombie itu berhenti seolah seseorang mencabut tali dari boneka."
 
 **Nat 1:**
 > *"Kakimu tergelincir di batu basah. Kamu tidak jatuh — tapi kamu kehilangan satu detik keseimbangan, dan zombie itu sudah lebih dekat dari yang seharusnya."*

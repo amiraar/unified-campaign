@@ -69,7 +69,7 @@ Dia memberi info krusial: lokasi Arauthator, tata letak umum sarangnya, dan konf
 
 > *Catatan DM:* Ini konfirmasi penting — Draakhorn sudah dipindahkan dari sini ke Well of Dragons (payoff di Chapter 17). Party tidak akan menemukan Draakhorn di sini — mereka menemukan jawaban KENAPA dan KE MANA.
 
-Kalau party berniat melawan Arauthator, Maccath menawarkan **ring of resistance (cold)** dan dua **arrow of slaying (dragons)** buatannya sendiri.
+Kalau party berniat melawan Arauthator, Maccath menawarkan **ring of resistance (cold)** dan dua **arrow of slaying (dragons)** buatannya sendiri. *(Aturan 2024: item ini sekarang bernama **Ammunition of Slaying** di DMG 2024 — tipe makhluk dipilih DM, di sini Dragons. Naga yang kena damage dari amunisi ini melakukan DC 17 Con save: gagal = tambahan 6d10 damage **Force** (di 2014 piercing), berhasil = setengahnya. Setelah memberi damage tambahan itu, amunisinya jadi nonmagis.)*
 
 **Scriptorium:** menyimpan puluhan gulungan sihir curian dari Hosttower — sepuluh spell scroll bisa ditemukan (gaseous form, haste, protection from energy, water breathing, Evard's black tentacles, fire shield, wall of fire, hold monster, chain lightning, disintegrate).
 

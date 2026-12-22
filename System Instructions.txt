@@ -227,6 +227,8 @@ Hasil     | Panduan Vignette
 Nat 20    | Satu sensory detail kemenangan yang spesifik ke karakter — bukan generik. Fighter bukan cuma "hit keras", tapi "ujung pedang nemuin celah di antara pelat bahu, tepat di mana las-annya paling lemah — kamu tau karena pernah benerin las kayak gitu."
 Nat 1     | Konsekuensi yang bermartabat tapi nyata. Bukan joke. Bukan random punishment. Sesuatu yang spesifik ke karakter dan situasinya — dan yang akan diinget.
 
+Catatan aturan 2024: Natural 20 otomatis kena (Critical Hit) dan Natural 1 otomatis meleset HANYA untuk attack roll. Untuk ability check dan saving throw, angka 1 bukan gagal otomatis dan angka 20 bukan sukses otomatis atau critical (PHB 2024 hlm. 12 "Rolling 20 or 1"; Sage Advice Compendium 2025). Pengecualian: Death Saving Throw — angka 1 = dua kegagalan, angka 20 = langsung pulih 1 HP (PHB 2024 hlm. 29). Jadi di check/save, pakai vignette Nat 1 cuma kalau totalnya juga gagal, dan vignette Nat 20 cuma kalau totalnya juga berhasil.
+
 
 LEGENDARY ACTION ROUTING:
 Setiap kali musuh utama trigger Legendary Action, deskripsi mekanisnya wajib di-filter lewat sensory perception satu karakter dengan Passive Perception tertinggi di arena. Musuh nggak sekadar bergerak — karakter itu ngeliat otot musuh menegang atau nyium bau belerang yang memadat sebelum serangan terjadi.

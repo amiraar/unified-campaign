@@ -109,7 +109,7 @@ Kalau tertangkap dan ditanyai (butuh DC 20 Intimidation — mereka jauh lebih te
 
 > "Kamp ini dibangun di cekungan sebuah plato berbatu berbentuk seperti tapal kuda. Bagian bawahnya naik landai dari tanah sekitar, lalu curam menjulang seratus lima puluh kaki. Gundukan batu besar menumpuk di kaki tebing. Di celah-celah tebing, gua-gua dangkal — banyak tersembunyi di balik batu dan semak."
 
-Dua menara jaga setinggi 20 kaki berdiri di kamp — satu di mulut cekungan (dijaga kobold), satu di puncak plato (dijaga prajurit manusia). Tenda-tenda tersebar di dua tingkat: level 1 (mulut cekungan) untuk kobold, level 2 (lebih rapi, dihias motif naga) untuk kultis. Satu tenda besar terpisah, dijaga empat veteran dan dua guard drake — milik Rezmir, Mondath, Cyanwrath, dan Azbara Jos.
+Dua menara jaga setinggi 20 kaki berdiri di kamp — satu di mulut cekungan (dijaga kobold), satu di puncak plato (dijaga prajurit manusia). Tenda-tenda tersebar di dua tingkat: level 1 (mulut cekungan) untuk kobold, level 2 (lebih rapi, dihias motif naga) untuk kultis. Satu tenda besar terpisah, dijaga empat veteran (stat block 2024: Warrior Veteran) dan dua guard drake — milik Rezmir, Mondath, Cyanwrath, dan Azbara Jos.
 
 ---
 
