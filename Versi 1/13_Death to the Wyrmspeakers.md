@@ -26,6 +26,7 @@ Kalau party nolak/nggak sempat ngejar rumor Varram di Council (Ch.11), atau bera
 **Konsekuensi nyata (bukan cuma flavor):**
 - Party kehilangan info hierarki kultus dan konfirmasi langsung dari mulut Varram sendiri — mask-nya emang udah di Well of Dragons regardless (rujuk Catatan DM di atas), yang hilang bukan itu, tapi kepastian dan REPUTASI dari membawa pulang bukti hidup ke council.
 - Rasa hormat faksi di Council lebih rendah dari jalur default — satu wyrmspeaker "tumbang" karena diabaikan party, bukan karena dikalahkan aktif oleh mereka. Catat beda ini secara eksplisit di Faction Scorecard (Ch.11) — jangan disamain sama hasil "menangkap/membunuh sendiri."
+- **Level TIDAK ikut hilang.** Level up yang biasanya datang di akhir Bagian I tetap diberikan — pindahkan ke saat party tiba di Altand (II.2). Dengan begitu party tetap di level 12 di akhir chapter ini, dan rantai level berikutnya tidak putus (Ch.14 membawa party ke level 14, dan Ch.15 mengasumsikan level itu). Harga skip Varram ada di intel dan reputasi, bukan di level.
 - Sebagai kompensasi kecil (bukan salah satu dari tiga titik downtime resmi Section 28): party dapet waktu ekstra buat fokus ke Neronvain — DM boleh kasih satu momen tenang informal sebelum masuk Misty Forest kalau dirasa pas.
 
 Ini bukan "gagal." Ini pilihan taktis yang sah dengan harga yang nyata, konsisten sama Section 5 (Player Agency) — hasil nggak pernah ditetapkan sebelumnya, termasuk hasil dari NGGAK bertindak.
@@ -192,7 +193,7 @@ Baik Varram maupun Neronvain/Chuth mungkin selamat (kabur ke Well of Dragons dan
 
 Raja Melandrach berterima kasih atas keberanian party — tapi begitu tahu putranya yang hilang adalah wyrmspeaker hijau, dia diliputi rasa malu dan murka.
 
-> *Catatan DM:* Ini adalah beban politik nyata untuk Council of Waterdeep berikutnya. Melandrach tidak lagi jadi penghalang negosiasi (dia terlalu malu untuk keberatan) — tapi dia juga tidak akan pernah membicarakan putranya secara terbuka lagi.
+> *Catatan DM:* Ini adalah beban politik nyata untuk Council of Waterdeep berikutnya (sesi ketiga — Ch.11 Bagian V). Melandrach tidak lagi jadi penghalang negosiasi (dia terlalu malu untuk keberatan) — tapi dia juga tidak akan pernah membicarakan putranya secara terbuka lagi.
 
 **Level up narasi:**
 
@@ -208,12 +209,12 @@ Raja Melandrach berterima kasih atas keberanian party — tapi begitu tahu putra
 |---|---|---|
 | Semua | Ilda, hantu pustakawan yang menjaga rak-rak kosong bertahun-tahun | Saat party menemukan sesuatu/seseorang yang dijaga terlalu lama tanpa alasan lagi, di endgame |
 | Paladin | Pengakuan Galin — pengkhianatan lahir dari cinta yang gagal menyelamatkan | Echo Guest Right Dilemma — momen refleksi sebelum Well of Dragons |
-| Semua | Jurnal Neronvain — "ayahku yang malang" | Saat Raja Melandrach muncul lagi di Council of Waterdeep sesi berikutnya |
+| Semua | Jurnal Neronvain — "ayahku yang malang" | Saat Raja Melandrach muncul lagi di Council of Waterdeep sesi ketiga (Ch.11 Bagian V) |
 
 ## CATATAN DM — FACTION FRACTURE SEEDS (Death to the Wyrmspeakers)
 
 - **Elf (Misty Forest)**: Melandrach sekarang punya beban personal, bukan cuma politik — ini mengubah keras kepalanya jadi kelelahan yang pragmatis.
-- **Cult of the Dragon**: Kehilangan dua wyrmspeaker (mati atau hidup dalam pelarian) adalah pukulan struktural nyata — tersisa tiga yang belum langsung dikalahkan: Sang Arsitek, Galvan, dan Rezmir (yang terus lolos alih-alih benar-benar tumbang, sejak Castle Naerytar/Castle in the Clouds).
+- **Cult of the Dragon**: Kehilangan dua wyrmspeaker (mati atau hidup dalam pelarian) adalah pukulan struktural nyata — tersisa yang belum langsung dikalahkan: Sang Arsitek, Galvan, dan Rezmir — kalau dia lolos lagi dari Castle in the Clouds. Kalau Rezmir tertangkap atau tewas di Ch.10, cuma Sang Arsitek dan Galvan yang tersisa.
 
 ---
 
@@ -233,4 +234,4 @@ Raja Melandrach berterima kasih atas keberanian party — tapi begitu tahu putra
 ---
 
 *— End of Chapter 13: Kematian Bagi Para Wyrmspeaker —*
-*Dua wyrmspeaker tumbang atau lari. Tiga tersisa — termasuk Sang Arsitek sendiri.*
+*Dua wyrmspeaker tumbang atau lari. Tiga tersisa (dua, kalau Rezmir sudah tumbang di Ch.10) — termasuk Sang Arsitek sendiri.*

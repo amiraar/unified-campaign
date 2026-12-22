@@ -11,9 +11,11 @@ Chapter ini beda ritme dari Greenest. Greenest itu darurat dan reaktif — kalia
 
 1. **Nesim adalah Personal Anchor Wizard (Section 3, Pilar 3).** Dia harus terasa seperti manusia yang rapuh, bukan quest-giver informasi. Egg Protocol Section 4: minimal satu momen utilitas, satu momen kerapuhan domestik.
 2. **Guest Right Dilemma adalah Tragic Trigger Pilar 5 (Paladin).** Ini bukan tentang kekuatan musuh — ini tentang siapa yang Paladin pilih untuk dikhianati atau dilindungi, dan kenyataan bahwa tidak ada jalan ketiga.
-3. **Rezmir masih belum tampil penuh.** Dia terdengar, dirasakan pengaruhnya di seluruh kamp, tapi belum bicara langsung ke party. Keheningan taktis ini disengaja — dia baru tampil penuh di Dragon Hatchery.
+3. **Rezmir masih belum tampil penuh.** Dia terdengar, dirasakan pengaruhnya di seluruh kamp, tapi belum bicara langsung ke party. Keheningan taktis ini disengaja — di Dragon Hatchery (Ch.7) dia sudah pergi ke utara; party baru melihatnya sekilas di Baldur's Gate (Ch.8) dan mendengarnya bicara langsung untuk pertama kalinya di Castle Naerytar (Ch.9).
 
 **Tone benchmark chapter ini:** *House of the Dragon* — semua orang di kamp ini, bahkan yang lemah, punya alasan mereka sendiri untuk berada di sana. Tidak ada yang murni jahat karena senang jahat.
+
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* sumber merancang chapter ini untuk 4 karakter level 2; party ini 5 orang di level 4. Kalau penyamaran gagal dan pertarungan terjadi, **gandakan jumlah musuh biasa**. Musuh bernama tetap statblok sumber. Jalur infiltrasi dan negosiasi tidak perlu disesuaikan.
 
 ---
 
@@ -232,7 +234,7 @@ Nighthill membayar 250 gp per orang seperti dijanjikan, dan memuji keberanian me
 
 *Karakter naik ke level 5 (atau tetap 4 kalau DM memilih pacing lebih lambat — rujuk System Instructions Section 12 untuk milestone).*
 
-Leosin, setelah pulih secukupnya, menawarkan diri menemani party ke tujuan berikutnya — jejak kultus mengarah ke sebuah gua yang lebih jauh ke selatan, tempat mereka menyimpan sesuatu yang jauh lebih berbahaya dari jarahan: **telur-telur naga**.
+Leosin butuh beberapa hari untuk pulih, dan dia punya rencananya sendiri (Ch.7: dia akan berangkat ke Elturel dan meminta party kembali ke kamp tanpa dia). Tapi satu hal sudah jelas dari bisik-bisik kultis dan dari cerita Corwin: gua di belakang kamp — "ruang bayi" yang jadi rahasia umum di sana — menyimpan sesuatu yang jauh lebih berbahaya dari jarahan: **telur-telur naga**.
 
 ---
 
@@ -241,7 +243,7 @@ Leosin, setelah pulih secukupnya, menawarkan diri menemani party ke tujuan berik
 | Karakter | Detail Sensorik | Kapan Dipanggil Lagi |
 |---|---|---|
 | Wizard | Nesim mengikat tali sepatu tanpa menatap mata saat bicara soal Leosin | Saat Nesim akhirnya meminta tolong secara langsung, lebih jauh di campaign |
-| Paladin | Roti yang dibagi Corwin, potongan kecil untuk dirinya sendiri, tanpa diminta | Council of Waterdeep — saat Paladin harus memutuskan siapa yang dia lindungi di depan faksi-faksi besar |
+| Paladin | Roti yang dibagi Corwin, potongan kecil untuk dirinya sendiri, tanpa diminta | Council of Waterdeep — saat Paladin harus memutuskan siapa yang dia lindungi di depan faksi-faksi besar (Momen Paladin sesi pertama, Ch.11 Bagian III; dan pembagian naga metalik di sesi ketiga, Ch.11 Bagian V). Nasib Corwin sendiri ditutup di epilog Ch.17 |
 | Rogue | Manifest CROWN-7 / Naerytar ketiga kalinya, di gudang logistik kamp | Saat tiba di Castle Naerytar — titik akhir jalur yang sudah dilacak sejak Seagrow Caves |
 | Semua | Nama "Naerytar" disebut Leosin sebagai sesuatu yang "bukan nama sembarangan" | Saat pertama kali melihat Castle Naerytar secara fisik |
 | Fighter | Posisi penyergapan garda belakang — "dipilih, bukan kebetulan" | Payoff penuh saat kesaksian Fighter ke Ulder Ravengard di Council of Waterdeep |
@@ -280,7 +282,7 @@ Leosin, setelah pulih secukupnya, menawarkan diri menemani party ke tujuan berik
 |---|---|---|---|---|
 | Nesim Waladra | Human, biksu terluka | Greenest | Friendly | Personal Anchor Wizard |
 | Corwin | Human, tawanan | Kamp Penjarah | Friendly (tulus) | Guest Right Dilemma — Tragic Trigger Paladin |
-| Leosin Erlanthar | Human, biksu | Kamp Penjarah (tawanan) | Friendly (keras kepala) | Sumber info utama arc kultus |
+| Leosin Erlanthar | Half-elf, biksu | Kamp Penjarah (tawanan) | Friendly (keras kepala) | Sumber info utama arc kultus |
 | Frulam Mondath | Human, komandan kultus | Kamp Penjarah | Hostile, kalkulatif | Interogasi jika party tertangkap |
 | Rezmir | Half-black dragon | Kamp Penjarah (tenda utama) | Hostile (belum tampil langsung) | Keheningan taktis berlanjut sampai Ch.7 (dia sengaja tidak tampil di sana) — tampil penuh di Ch.8-9 |
 | Langdedrosa Cyanwrath | Half-blue dragon | Kamp Penjarah | Hostile + kehormatan | Mengenali karakter yang berduel dengannya otomatis |

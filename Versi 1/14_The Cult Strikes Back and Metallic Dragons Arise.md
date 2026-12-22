@@ -19,7 +19,7 @@ Chapter ini dua sistem berbeda yang dijalankan berdampingan sepanjang sisa campa
 
 # BAGIAN I — KULTUS MEMBALAS
 
-Dua wyrmspeaker tumbang dalam satu rentang perjalanan — Varram tertangkap atau mati, Neronvain kabur terluka parah bersama Chuth. Untuk pertama kalinya sejak Greenest, Sang Arsitek tidak lagi punya kemewahan menganggap party sebagai gangguan kecil. Nama-nama mereka sekarang dikenal, diulang di antara sisa kultus dengan nada yang berbeda — bukan sekadar "orang-orang yang mengacaukan Naerytar," tapi ancaman yang harus dihabisi sebelum menyebar lebih jauh. Balasan itu datang tidak lama kemudian, dan tidak datang sekali.
+Dua wyrmspeaker tumbang dalam satu rentang perjalanan — Varram tertangkap atau mati, Neronvain kabur terluka parah bersama Chuth, tertangkap, atau tewas. Untuk pertama kalinya sejak Greenest, Sang Arsitek tidak lagi punya kemewahan menganggap party sebagai gangguan kecil. Nama-nama mereka sekarang dikenal, diulang di antara sisa kultus dengan nada yang berbeda — bukan sekadar "orang-orang yang mengacaukan Naerytar," tapi ancaman yang harus dihabisi sebelum menyebar lebih jauh. Balasan itu datang tidak lama kemudian, dan tidak datang sekali.
 
 *DM: Sisipkan tiga serangan ini di antara chapter-chapter lain sepanjang sisa campaign — jangan mainkan berurutan. Rujuk timing di bawah untuk tiap serangan.*
 
@@ -137,6 +137,20 @@ Pelindung diam-diam keluarga Silmerhelve (termasuk Dala) di Waterdeep.
 
 > *Catatan DM:* Kalau Dala Silmerhelve diperlakukan buruk di Ch.11, ini adalah titik di mana konsekuensinya muncul — Nymmurh sudah tahu.
 
+### JAMINAN RUNARA (kalau party membawa sisik perunggu dari Ch.4)
+
+Runara tidak hadir. Dia naga perunggu dewasa, bukan purba (sumber Stormwreck, Ch.1), dan misinya sendiri adalah membantu orang keluar dari lingkaran kekerasan, bukan duduk di dewan perang. Dia juga tinggal di Dragon's Rest menjaga Aidron (Ch.4, Transisi). Yang bisa dibawa masuk adalah jaminannya.
+
+Kalau party menunjukkan sisik itu dan menceritakan apa yang mereka lakukan di Stormwreck (Aidron, myconid, kloster):
+
+> **Nymmurh:** *(mengambil sisik itu, membaliknya sekali)* "Sisik perunggu. Pemiliknya mempertaruhkan namanya untuk kalian." *(meletakkannya di depan Ileuthra)* "Itu bukan hal kecil di antara kami."
+
+**Efek:** satu tingkat perbaikan sikap untuk satu naga — default **Ileuthra**, karena dia justru meminta bukti bahwa party bisa dipercaya. Setara konsesi umum, bukan janji spesifik, dan tidak memakan bagian harta.
+
+**Tidak berlaku kalau:** party pernah menyakiti penghuni Dragon's Rest (Runara jadi hostile — sumber Stormwreck, Ch.1), atau party membocorkan wujud asli Runara (Ch.4, Faction Fracture Seeds — Harper). Kalau sisiknya hilang atau dijual tapi nama Runara disebut, tidak ada efek mekanis; Nymmurh hanya mencatat.
+
+> *Catatan DM:* Kalau pemain bertanya kenapa Runara tidak dimintai ikut perang, jawab lewat Nymmurh, satu kalimat: "Dewan ini untuk yang purba. Naga dari pulau itu sudah memilih jalannya sendiri." Jangan bawa Runara ke medan perang Ch.17 — misinya di sumber resmi adalah perdamaian, dan itu yang membuat jaminannya berharga.
+
 ### TAZMIKELLA (Naga Tembaga)
 
 Menyukai manusia, tapi punya trauma pencurian dari hartanya.
@@ -155,13 +169,13 @@ Party bisa menawarkan pembagian harta kultus (satu bagian dari total dibagi rata
 
 **Janji lain yang mungkin dihargai:** menyerahkan **Sang Arsitek** sebagai tawanan (atau jasadnya) ke naga; menyucikan kuil besar untuk Bahamut; mendedikasikan sebidang tanah bersejarah untuk para naga.
 
-> *Catatan DM:* Setiap konsesi yang dijanjikan di sini adalah **utang politik nyata** — Council of Waterdeep sesi berikutnya akan menagihnya. Faksi manusia yang harus membayar konsesi (Neverember, Connerad, Melandrach, Laeral, Ravengard, Delaan, Remallia Haventree, Isteval — dalam urutan itu) kehilangan sedikit rasa hormat tiap kali konsesi dibuat atas nama mereka.
+> *Catatan DM:* Setiap konsesi yang dijanjikan di sini adalah **utang politik nyata** — Council of Waterdeep sesi berikutnya (sesi ketiga — Ch.11 Bagian V) akan menagihnya. Faksi manusia yang harus membayar konsesi (Neverember, Connerad, Melandrach, Laeral, Ravengard, Delaan, Remallia Haventree, Isteval — dalam urutan itu) kehilangan sedikit rasa hormat tiap kali konsesi dibuat atas nama mereka.
 
 ---
 
 ## II.4 — KESIMPULAN
 
-Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan hasilnya — detail dan syarat dibahas di sesi council berikutnya. Kalau tidak tercapai, dia tetap menerbangkan party pulang, tapi langsung pergi dari Waterdeep begitu tiba.
+Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan hasilnya — detail dan syarat dibahas di sesi council berikutnya (sesi ketiga — Ch.11 Bagian V, termasuk pembagian naga ke faksi-faksi). Kalau tidak tercapai, dia tetap menerbangkan party pulang, tapi langsung pergi dari Waterdeep begitu tiba.
 
 **Level up narasi:**
 
@@ -176,12 +190,12 @@ Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan ha
 | Karakter | Detail Sensorik | Kapan Dipanggil Lagi |
 |---|---|---|
 | Semua | Teriakan kultis sekarat — "Para naga bangkit!" | Saat Draakhorn/Well of Dragons disebut lagi di endgame |
-| Semua | "Mask-mask sudah bersatu, panggilan sudah bergema" — dragonsoul serangan kedua | Dibacakan ulang di briefing sebelum Tiamat's Return, tapi catat ini sebagai gertakan sombong seorang fanatik yang sekarat, bukan fakta terverifikasi — saat diucapkan, Blue Dragon Mask asli (Ch.15) belum sepenuhnya di tangan kultus. Baru di Ch.17 party benar-benar menyaksikan kelima mask sudah menyatu |
+| Semua | "Mask-mask sudah bersatu, panggilan sudah bergema" — dragonsoul serangan kedua | Dibacakan ulang di briefing sebelum Tiamat's Return, tapi catat ini sebagai gertakan sombong seorang fanatik yang sekarat, bukan fakta terverifikasi — saat diucapkan, mask-mask itu belum disatukan. Blue Dragon Mask asli memang sudah di tangan kultus (Sang Arsitek tidak pernah menyerahkannya — yang dipegang Iskander di Ch.15 cuma duplikat), tapi penyatuan baru terjadi di Ch.17 (I.2 dan Villain Sympathy Checkpoint Sang Arsitek). Kalau party merebut Black Dragon Mask di Ch.10, yang menyatu di Ch.17 cuma empat mask (II.3) |
 | Rogue | Reaksi Tazmikella ke reputasi licik (kalau terjadi) | Saat Rogue harus membuktikan kesetiaannya secara konkret di endgame |
 
 ## CATATAN DM — FACTION FRACTURE SEEDS (Kultus Membalas & Naga Metalik)
 
-- **Naga Metalik**: Konsesi yang dijanjikan di sini adalah utang yang akan ditagih tepat di Council of Waterdeep sesi berikutnya — setiap janji naga adalah kompromi yang harus dibayar faksi manusia tertentu.
+- **Naga Metalik**: Konsesi yang dijanjikan di sini adalah utang yang akan ditagih tepat di Council of Waterdeep sesi berikutnya (sesi ketiga — Ch.11 Bagian V) — setiap janji naga adalah kompromi yang harus dibayar faksi manusia tertentu.
 - **Cult of the Dragon**: Tiga serangan yang gagal adalah bukti nyata bagi Sang Arsitek bahwa party adalah ancaman serius — ini akan mewarnai bagaimana dia bicara ke party kalau mereka bertemu langsung di endgame.
 
 ---
@@ -207,6 +221,8 @@ Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan ha
 | Otaaryliakkarnos | Silver, purba | Netral (unfriendly kalau ada dwarf) | Kembalikan kulit naga + permintaan maaf dwarf |
 | Nymmurh | Bronze, purba | Friendly | Tidak perlu, kecuali tersinggung |
 | Tazmikella | Copper, purba | Netral (cautious/unfriendly tergantung) | Kembalikan item ajaib curian + permintaan maaf |
+
+**Jaminan Runara (sisik perunggu, Ch.4):** +1 tingkat sikap untuk satu naga (default Ileuthra) — lihat II.2.
 
 ---
 

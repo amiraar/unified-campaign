@@ -63,6 +63,8 @@ Memesan bir dengan satu kata. Ketika Orryn meletakkan gelasnya, Fighter melihat 
 
 > *Ada kapak kecil di pinggangnya — bukan senjata prajurit, bukan senjata petualang. Senjata tukang kayu yang dipertajam terlalu sering.*
 
+> *Catatan DM — latar resmi Fighter (lembar karakter Stormwreck):* orang tua Fighter dulu tinggal di **Thundertree**, desa di timur Neverwinter, di tepi Neverwinter Wood. Saat Mount Hotenow meletus tiga puluh tahun lalu, mereka mengungsi — mungkin sambil menggendong Fighter yang masih bayi, tergantung umur karakternya — lalu berpindah dari desa ke desa sebagai buruh. Jangan angkat ini di prolog. Cukup tanyakan ke pemain secara pribadi: Fighter ingat desa itu sendiri, atau cuma tahu dari cerita orang tuanya? Jawabannya dipakai di Ch.5 (Reruntuhan Thundertree).
+
 ---
 
 ### WIZARD (Elf — "Discover Lost Knowledge")
@@ -148,7 +150,7 @@ Berikut adalah dialog-dialog yang bisa DM gunakan sebagai panduan — bukan skri
 
 **Jika Rogue yang pertama bicara:**
 
-> **Rogue:** *(tanpa mengangkat mata dari koinnya)* "Bukan ke selatan. Ke timur laut."
+> **Rogue:** *(tanpa mengangkat mata dari koinnya)* "Bukan ke selatan. Ke barat, ke laut lepas."
 
 > **Orryn:** *(berhenti)* "...Lu tahu ke mana kapal itu pergi?"
 

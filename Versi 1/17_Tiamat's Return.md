@@ -28,7 +28,7 @@ Ini adalah akhir dari segalanya — chapter yang harus membuat siapapun yang mem
 
 ## I.1 — TANDA-TANDA AKHIR
 
-Tulang jari terikat tali usus dari Thay masih ada di kantong atau tas mereka masing-masing, belum dipakai — jimat undead yang mungkin akan berguna sekali lagi sebelum semua ini selesai. Empat wyrmspeaker sudah tumbang, kabur, atau berkhianat pada sesama mereka sendiri: Rezmir yang kabur lebih dari sekali, Varram yang jadi tawanan, Neronvain yang terluka dan bersembunyi bersama malunya sendiri, dan Galvan yang lolos dari Serangan Ketiga di Chapter 14 dalam keadaan hancur — atau, kalau DM mencatat dia tewas di sana, sudah tumbang duluan. Tersisa satu — dan satu itu bukan sekadar wyrmspeaker lagi. Draakhorn yang dulu cuma getaran samar kini jadi suara jelas dan konstan — kesan malapetaka yang mengambang di udara ke manapun party pergi.
+Tulang jari terikat tali usus dari Thay masih ada di kantong atau tas mereka masing-masing, belum dipakai — jimat undead yang mungkin akan berguna sekali lagi sebelum semua ini selesai. Empat wyrmspeaker sudah tumbang, kabur, atau ditinggalkan sesama mereka sendiri. *DM: susun kalimat ini dari catatanmu sendiri, bukan dari asumsi — tiap wyrmspeaker punya lebih dari satu kemungkinan nasib:* **Rezmir** — lolos dari Naerytar (Ch.9), lalu di Castle in the Clouds (Ch.10) kabur lagi, tertangkap hidup-hidup, atau tewas (mask-nya ikut teleportasi ke Well of Dragons kalau dia mati). **Varram** — jadi tawanan party, dibunuh party, atau hilang permanen kalau party tidak mengejarnya (Ch.13). **Neronvain** — kabur terluka bersama Chuth, tertangkap, atau tewas (Ch.13). **Galvan** — lolos dari Serangan Ketiga dalam keadaan hancur, atau tewas di sana (Ch.14). Tersisa satu — dan satu itu bukan sekadar wyrmspeaker lagi. Draakhorn yang dulu cuma getaran samar kini jadi suara jelas dan konstan — kesan malapetaka yang mengambang di udara ke manapun party pergi.
 
 Mata-mata Harper dan Zhentarim (atau tawanan yang diinterogasi sepanjang Chapter 14) melaporkan: persiapan kultus mendekati selesai. Tidak ada jalan mundur dari titik ini.
 
@@ -64,11 +64,11 @@ Lantai kaldera diselimuti tumpukan tulang naga — tempat naga sekarat datang ma
 
 ## I.3 — PERTEMPURAN BESAR
 
-Rujuk **Faction Scorecard** yang sudah dibangun sejak Chapter 11 dan konsesi naga metalik dari Chapter 14. Kekuatan yang party kumpulkan sepanjang campaign sekarang bertarung berhadapan:
+Rujuk **Faction Scorecard** yang sudah dibangun sejak Chapter 11, konsesi naga metalik dari Chapter 14 (ditagih di sesi ketiga), dan hasil akhir sesi keempat Council of Waterdeep (Ch.11 Bagian V). Kekuatan yang party kumpulkan sepanjang campaign sekarang bertarung berhadapan:
 
 | Kekuatan Kultus | Kekuatan Sekutu (tergantung scorecard) |
 |---|---|
-| Sang Arsitek, Rath Modar, wyrmspeaker bebas | Order of the Gauntlet, Emerald Enclave |
+| Sang Arsitek, Rath Modar (kalau masih hidup — kalau tidak, penerusnya di kapel merah), wyrmspeaker yang masih bebas (hanya yang kabur di chapter sebelumnya; yang tertangkap atau tewas tidak hadir) | Order of the Gauntlet, Emerald Enclave |
 | *(kalau Galvan kabur hidup-hidup dari Serangan Ketiga di Ch.14, dia ada di sini — tapi terlalu hancur untuk lebih dari cameo singkat: satu dragon claw attack lalu dia mundur ke belakang barisan. Kalau dia mati di Ch.14, cukup sebutkan sekali bahwa "wyrmspeaker biru" absen dari pertahanan — satu potongan kekuatan kultus yang tidak hadir karena kegagalannya sendiri.)* | |
 | Ribuan pasukan kultus, tentara bayaran | Zhentarim (pembunuh), Harper (agen intelijen) |
 | Naga chromatic | Naga metalik |
@@ -86,11 +86,35 @@ Sementara pertempuran besar berkecamuk di lereng kaldera, **party sendiri** meng
 
 ## II.1 — STRUKTUR RITUAL
 
-Di dalam kuil, lima Red Wizard berdiri di lima kapel (biru, putih, hijau, hitam, merah), menyalurkan energi ke apse besar di tengah — **Rath Modar** memimpin di kapel merah, dan lebih banyak Red Wizard terbang di menara-menara di atasnya. **Sang Arsitek** melayang di sanctuary puncak menara tengah, mengenakan Mask of the Dragon Queen yang disatukan.
+Di dalam kuil, lima Red Wizard berdiri di lima kapel (biru, putih, hijau, hitam, merah), menyalurkan energi ke apse besar di tengah — **Rath Modar** memimpin di kapel merah (atau, kalau dia tewas di Ch.10, Red Wizard pengganti — lihat cabang di II.2), dan lebih banyak Red Wizard terbang di menara-menara di atasnya. **Sang Arsitek** melayang di sanctuary puncak menara tengah, mengenakan Mask of the Dragon Queen yang disatukan.
 
 **Mekanisme ritual:** minimal lima Red Wizard harus melakukan aksi ritual tiap ronde selama 10 ronde berturut-turut sejak party masuk kuil. Kalau kurang dari lima dalam satu ronde, portal di apse besar goyah tanpa progres. Kalau ini terjadi dua ronde berturut-turut, portal runtuh dan hitungan ronde ritual kembali ke nol.
 
 **Sang Arsitek** tidak bisa meninggalkan sanctuary — mantra *levitate*-nya bertahan sepanjang ritual, membuatnya tetap melayang bahkan kalau dia lumpuh atau tewas, selama jasadnya masih memakai mask di sanctuary.
+
+---
+
+### BENANG STORMWRECK — BATERAI YANG DIKIRIM KE WELL OF DRAGONS
+
+*Ini payoff dari plot inti Stormwreck Isle. Baca ulang dulu: Fragmen Kultus #1 (Ch.2, B3), memo dan catatan rekan akademis Wizard di jurnal (Ch.4, D4), cap "SS" di buku catatan pengiriman (Ch.9), dan catatan pinggir Rath Modar (Ch.10).*
+
+**Apa yang sebenarnya terjadi (untuk DM):** di sekeliling altar kapel merah tertanam gugusan kristal merah-kehitaman yang berdenyut panas — **Spark Sharruth**. Ini energi drakonik dari makam Sharruth di bawah Stormwreck Isle, distabilkan kultus di Seagrow Caves ("Reagen Penyelaras fase pertama siap"), dikirim lewat jalur CROWN-7, lalu diteruskan dari Naerytar ke sini. Inilah arti "Stormwreck hanya batu baterai" di catatan rekan Wizard.
+
+Rencana awalnya: King-Killer Star yang melintas saat party ada di Stormwreck akan mengisi baterai itu sampai penuh, lewat ritual Sparkrender dengan Aidron terbelenggu di dasar sculpture. Party menggagalkan ritual itu di Ch.4. Yang sampai ke kuil ini cuma muatan fase pertama. Karena itu kultus "mengompensasi" (catatan Rath Modar di Ch.10): lebih banyak harta, lebih banyak tawanan untuk dikorbankan di depan kuil. Ritual yang party hadapi sekarang lebih lemah dari rencana — dan lebih berdarah. Party ikut menyebabkan keduanya, sejak level 3.
+
+> *DM membaca (saat party pertama kali melihat kapel merah dari dekat):*
+>
+> "Kapel merah lebih panas dari empat kapel lain. Bau belerang yang menempel di sini bukan bau kuil — kalian pernah menciumnya, jauh sebelum semua ini, di gua jamur di sebuah pulau yang tidak ada di peta. Di sekeliling altar, kristal-kristal merah-kehitaman berdenyut pelan, seperti jantung sesuatu yang sudah lama mati tapi belum mau berhenti."
+
+*(Callback Emotional Memory Log Ch.2: "Bau belerang yang tidak hilang sepenuhnya setelah gua dibuka".)*
+
+**Mekanika — gugusan kristal Spark Sharruth:**
+- **Mengenali fungsinya:** DC 15 Arcana atau Religion. Otomatis berhasil untuk Wizard yang membaca memo dan catatan rekannya di D4 (Ch.4) atau lembar koordinat di Ch.10, untuk Cleric yang mengenali nama Sharruth di Ch.2, atau untuk siapapun yang membawa buku catatan pengiriman Naerytar dan melihat cap "SS" (Ch.9).
+- **Statistik gugusan:** AC 15; 40 HP — atau **20 HP kalau Rogue memutus jalur CROWN-7 total di Ch.9** (kiriman SS susulan tidak pernah sampai). Imun fire, poison, dan psychic.
+- **Kalau dihancurkan:** kapel merah tidak bisa menyalurkan ritual selama dua ronde berikutnya. Tiap kapel menyalurkan satu warna, jadi kedua ronde itu otomatis kurang dari lima aksi ritual yang sah — dan itu memenuhi syarat pertama di II.3 ("Ritual terganggu dua ronde berturut-turut") tanpa harus membunuh Red Wizard satu per satu. Ini cuma bisa terjadi sekali; kultus tidak punya cadangan.
+- **Ini bukan syarat keenam.** Ini jalur Stormwreck menuju syarat pertama. Penjaga kapel merah (Rath Modar, atau penerusnya — lihat II.2) akan memprioritaskan siapapun yang mendekati kristal.
+
+*Catatan DM: Kalau Wizard yang mengenali atau menghancurkan kristal ini, itu jawaban harfiah atas pesan terakhir rekannya di D4 — "Kalau aku tidak kembali, bawa catatan ini ke yang bisa menggunakannya." Jangan ucapkan itu ke pemain. Biarkan mereka sadar sendiri.*
 
 ---
 
@@ -104,7 +128,7 @@ Sebelum pertarungan dimulai — saat party pertama mendapat pandangan jelas ke s
 >
 > "Dia berhenti. Menatap mask di tangannya seperti orang yang baru sadar berat dari apa yang dia pegang. Lalu tangannya berhenti gemetar — dia memaksanya berhenti — dan dia mengenakan mask itu tanpa jeda lagi."
 
-*DM: Jangan beri dialog. Jangan beri narasi tambahan soal apa yang dia pikirkan. Biarkan gemetar itu jadi satu-satunya hal yang party lihat sebelum dia menyadari kehadiran mereka dan pertarungan dimulai.*
+*DM: Kalau Black Dragon Mask direbut party di Ch.10 (II.3), ganti "lima dragon mask jadi satu" dengan "empat dragon mask jadi satu — dan satu dudukan kosong yang tidak dia lihat sama sekali". Jangan beri dialog. Jangan beri narasi tambahan soal apa yang dia pikirkan. Biarkan gemetar itu jadi satu-satunya hal yang party lihat sebelum dia menyadari kehadiran mereka dan pertarungan dimulai.*
 
 *Catatan DM (Narasi Pertahanan, Section 31.1): Klimaks campaign — momen paling pas buat spotlight defensif. Kalau serangan besar Sang Arsitek atau Sang Ratu meleset (maksimal sekali per ronde, jangan tiap giliran musuh), tanya: "Ini klimaks, ini pukulan sebesar itu — dan meleset. Gimana kamu masih berdiri?" Buat Sang Ratu spesifik: "Cakar dewa naga itu nyaris ngenain kamu. Kamu ngerasa anginnya. Ceritain gimana kamu ngindar." Ini bukan momen buat pilihan menu — biarin player yang paling nyaman improvisasi dapet giliran ini.*
 
@@ -126,6 +150,15 @@ Kalau kuil diserang, Rath Modar menyerahkan bagian ritualnya ke Red Wizard lain 
 
 Kalau Rath Modar kalah dan kabur, dia tidak akan pernah terlihat lagi — kultus kehilangan penasihat terakhirnya. Kalau dia tewas, ritual kehilangan satu Red Wizard kunci, membuat menjaga lima aktif per ronde jadi jauh lebih sulit bagi kultus.
 
+**CABANG — KALAU RATH MODAR SUDAH TEWAS DI CASTLE IN THE CLOUDS (Ch.10):** jangan hidupkan dia lagi, dan jangan ganti dia dengan "kembaran". Pertanyaan arc Wizard tetap ditutup di sini — lewat benda, bukan lewat orang. Kapel merah dipimpin **Red Wizard pengganti** tanpa nama, memakai jubah Rath Modar. Di lectern kapel, dia membaca parameter ritual dari lembaran yang langsung Wizard kenali.
+
+> *DM membaca, ke Wizard:*
+>
+> "Penyihir di kapel merah membaca dari selembar kertas yang sudah lusuh dipegang terlalu banyak tangan. Kamu tahu kertas itu sebelum bisa membaca satu angka pun — cara kolom-kolomnya disusun, cara 'k' ditulis dengan satu angkat pena. Tabel koordinat Stormwreck. Tulisan rekanmu. Dan orang yang memakainya untuk membuka pintu ini bahkan tidak tahu siapa yang menulisnya."
+
+*Catatan DM: Apapun yang Wizard lakukan dengan lembaran itu — merebutnya, membakarnya, atau memakainya untuk menemukan titik lemah kristal (advantage pada serangan ke gugusan kristal di Benang Stormwreck) — itulah jawabannya atas pertanyaan yang sama: milik untuk dipakai, atau titipan untuk dipertanggungjawabkan. Kalau sebelumnya Wizard menjarah lembar koordinat di Ch.10, ini salinan yang dipakai kultus; reaksinya justru lebih tajam, karena dia sadar data rekannya sudah menyebar lebih jauh dari yang bisa dia kendalikan.*
+
+
 ---
 
 ## II.3 — MELEMAHKAN SANG RATU
@@ -134,13 +167,13 @@ Kalau Rath Modar kalah dan kabur, dia tidak akan pernah terlihat lagi — kultus
 
 Tindakan party sepanjang campaign — dan di dalam pertempuran ini — bisa melemahkan Sang Ratu sebelum dia sepenuhnya muncul. Catat kalau salah satu dari ini terjadi:
 
-- **Ritual terganggu dua ronde berturut-turut** (hitungan reset ke nol).
+- **Ritual terganggu dua ronde berturut-turut** (hitungan reset ke nol). Jalur Stormwreck ke syarat ini: menghancurkan gugusan kristal Spark Sharruth di kapel merah (II.1, Benang Stormwreck).
 - **Mask of the Dragon Queen dihancurkan, atau dilepas dari jasad Sang Arsitek dan dibawa keluar sanctuary.**
 - **Party sudah mencegah satu dragon mask individual sampai ke Well of Dragons, di chapter sebelumnya** — satu-satunya jalur nyata untuk ini adalah Black Dragon Mask, kalau Rezmir dilumpuhkan nonlethal (bukan dibunuh) di Castle in the Clouds, Ch.10, dan mask-nya dijarah sebelum teleportasi otomatis terpicu. Kalau ini terjadi, Mask of the Dragon Queen yang dikenakan Sang Arsitek sekarang (lihat I.2) sebenarnya cuma fusi dari empat mask, bukan lima — celah yang tidak pernah dia akui di depan siapapun.
 - **Kerusakan parah pada struktur Kuil** (setara earthquake spell atau lebih).
 - **Pengorbanan tawanan di depan kuil dihentikan** — entah lewat menyerang naga penjaga atau memutus alur tawanan lebih awal.
 
-> *Catatan DM — INI ADALAH MOMEN PEMBAYARAN POLITICAL CONTINUITY TRACKER:* Setiap entri di Section 15 System Instructions dan tiap "Catatan DM — Political Continuity Tracker" di chapter-chapter sebelumnya sekarang relevan. Kalau Rogue menyimpan Ledger sejak Stormwreck, itu legitimasi nyata yang membuat faksi-faksi percaya penuh ke party sekarang. Kalau Fighter menunjukkan pola Thundertree-Greenest ke Ravengard, Lords' Alliance hadir lebih kuat di pertempuran ini. Kalau Cleric gagal total menegakkan Order of the Gauntlet, koalisi lebih rapuh. Jangan sebutkan mekanismenya ke pemain — biarkan mereka rasakan lewat kekuatan pasukan yang hadir, lewat NPC yang muncul membantu atau tidak muncul sama sekali.
+> *Catatan DM — INI ADALAH MOMEN PEMBAYARAN POLITICAL CONTINUITY TRACKER:* Setiap entri di Section 15 System Instructions dan tiap "Catatan DM — Political Continuity Tracker" di chapter-chapter sebelumnya sekarang relevan. Kalau Rogue menyimpan jejak dokumen CROWN-7 sejak Stormwreck (Fragmen Kultus #1 dari Seagrow Caves sampai buku catatan pengiriman Naerytar) dan membawanya ke council, itu legitimasi nyata yang membuat faksi-faksi percaya penuh ke party sekarang. Kalau Fighter menunjukkan pola Thundertree-Greenest ke Ravengard, Lords' Alliance hadir lebih kuat di pertempuran ini. Kalau Cleric gagal total menegakkan Order of the Gauntlet, koalisi lebih rapuh. Jangan sebutkan mekanismenya ke pemain — biarkan mereka rasakan lewat kekuatan pasukan yang hadir, lewat NPC yang muncul membantu atau tidak muncul sama sekali.
 
 Tiap kondisi di atas yang terpenuhi memberi satu pengurangan berurutan ke Sang Ratu (damage attack/breath -15 & HP max -75; lalu kehilangan Regeneration & resistance jadi immunity; lalu kehilangan Limited Spell Immunity; lalu -5 ke attack/save DC/AC; lalu cuma 3 legendary action). Kalau kelima kondisi terpenuhi, Sang Ratu jadi setara CR 21 — masih pertarungan mematikan untuk kelima karakter level 14-15, tapi bisa dimenangkan. Tanpa kelima pengurangan ini, party nyaris tidak punya peluang.
 
@@ -206,7 +239,7 @@ Kalau arc-nya selesai (Tragic Trigger Greenest dihadapi dengan integritas), Onth
 
 Kalau sebaliknya — Sella tidak terselamatkan, atau Cleric memilih jalan yang lebih mudah waktu itu — Ontharr tidak menariknya keluar dari Order, tapi juga tidak menawarkan komando apapun. Dia cuma bilang, jujur, tanpa menghakimi: sudah waktunya Cleric duduk dengan pertanyaan yang belum terjawab itu, bukan lari mengejar posisi berikutnya. Bukan hukuman — undangan untuk introspeksi yang sama beratnya dengan komando yang tidak jadi ditawarkan.
 
-> *Catatan DM:* Panggil kembali sup ikan Runara yang terlalu asin dari Dragon's Rest — kalau Cleric pernah merawat korban perang dengan cara yang sama sederhananya, biarkan echo itu muncul di sini, di tengah reruntuhan Well of Dragons.
+> *Catatan DM:* Kalau Cleric mengambil sikap saat Order of the Gauntlet menolak aliansi Thay di sesi keempat council (Ch.11 Bagian V), Ontharr menyebutnya satu kali di sini — bukan sebagai penilaian benar-salah, tapi sebagai bukti bahwa Cleric sanggup berdiri di depan Order-nya sendiri. Panggil kembali sup ikan Runara yang terlalu asin dari Dragon's Rest — kalau Cleric pernah merawat korban perang dengan cara yang sama sederhananya, biarkan echo itu muncul di sini, di tengah reruntuhan Well of Dragons.
 
 > *Catatan DM — BLANK NARATIF (Cleric, rujuk System Instructions Section 27):* Sebelum epilog ini ditutup, tanya satu pertanyaan terakhir: *"Sebelum meninggalkan reruntuhan Well of Dragons, ada satu hal kecil yang kamu ambil atau tinggalkan di sana yang nggak akan pernah kamu ceritain ke siapapun. Apa itu?"* Jawabannya jadi kanon — dan nggak perlu dipanggil balik lagi, ini penutup, bukan setup buat sesuatu berikutnya. Kalau DM lebih suka arahin blank terakhir ini ke pilar lain yang lebih quiet sepanjang campaign (rujuk Spotlight Distribution Log, Section 4), itu sah — pertanyaannya universal, cukup ganti subjeknya.
 
@@ -220,9 +253,9 @@ Kalau kesan itu tidak bertahan — Ravengard meragukan penilaian Fighter di titi
 
 ### WIZARD — WARISAN PENGETAHUAN
 
-Dengan Rath Modar kalah atau kabur, dan trilogi Red Wizards (Azbara Jos → Rath Modar → Thay) selesai, Wizard akhirnya menjawab pertanyaan yang menghantuinya sejak Stormwreck: pengetahuan yang diwariskan rekan akademisnya yang mati bukan beban yang harus dia buktikan layak dia bawa — itu adalah hadiah yang sudah dia hormati dengan caranya sendiri.
+Dengan Rath Modar kalah, kabur, atau sudah lama tewas di Skyreach, dan trilogi Red Wizards (Azbara Jos → Rath Modar → Thay) selesai, Wizard akhirnya menjawab pertanyaan yang menghantuinya sejak Stormwreck: pengetahuan yang diwariskan rekan akademisnya yang mati bukan beban yang harus dia buktikan layak dia bawa — itu adalah hadiah yang sudah dia hormati dengan caranya sendiri.
 
-> *Catatan DM:* Ini bercabang tergantung apa yang Wizard lakukan dengan pengetahuan itu di Castle in the Clouds (Ch.10). **Kalau dia memakainya secara terbuka untuk mengonfrontasi Rath Modar** ("Kamu masih membawa apa yang dia tinggalkan untukmu"), jawabannya di sini datang lewat kepastian — dia sudah membuktikan pengetahuan itu berguna dan dia layak menanggungnya. **Kalau dia memilih menyembunyikannya sepanjang campaign**, jawabannya datang lebih pelan — bukan lewat konfrontasi besar, tapi lewat momen sepi begini, di reruntuhan, di mana akhirnya tidak ada lagi yang perlu disembunyikan. Kedua jalur valid; jangan buat yang menyembunyikan terasa seperti pilihan yang salah.
+> *Catatan DM:* Ini bercabang tergantung apa yang Wizard lakukan dengan pengetahuan itu di Castle in the Clouds (Ch.10). **Kalau dia memakainya secara terbuka untuk mengonfrontasi Rath Modar** (menjawab pertanyaannya di Ch.10, "Apa yang dia tinggalkan untuk kamu?", secara terang-terangan), jawabannya di sini datang lewat kepastian — dia sudah membuktikan pengetahuan itu berguna dan dia layak menanggungnya. **Kalau dia memilih menyembunyikannya sepanjang campaign**, jawabannya datang lebih pelan — bukan lewat konfrontasi besar, tapi lewat momen sepi begini, di reruntuhan, di mana akhirnya tidak ada lagi yang perlu disembunyikan. Kedua jalur valid; jangan buat yang menyembunyikan terasa seperti pilihan yang salah. Kalau Rath Modar tewas di Ch.10, jalur "konfrontasi" di sini diganti apa yang Wizard lakukan dengan lembar koordinat rekannya di kapel merah (II.2, cabang Rath Modar tewas).
 
 > Panggil kembali lilin yang padam tiap kali Wizard mendekati tulisan tangan rekannya (Dragon's Rest). Di epilog ini, biarkan lilin menyala penuh untuk pertama kalinya — detail kecil, tidak perlu dijelaskan, cukup ada.
 
@@ -234,7 +267,7 @@ Dengan Rath Modar kalah atau kabur, dan trilogi Red Wizards (Azbara Jos → Rath
 
 CROWN-7, dilacak sejak Seagrow Caves lewat Greenest, Raider's Camp, Castle Naerytar, sampai Council of Waterdeep — payoff penuhnya adalah pengakuan Zhentarim (Rian Nightshade atau penerusnya) bahwa Rogue bukan lagi sekadar aset, tapi mitra yang dihormati jaringan.
 
-> *Catatan DM:* Ini bercabang dari Dilema CROWN-7 di Castle Naerytar (Ch.9) — keputusan soal jalur pasokan Mere of Dead Men. **Kalau Rogue memutus jalur total demi Zhentarim**, pengakuan ini datang tanpa syarat, tapi dingin — dia dihormati sebagai aset yang bisa diandalkan, bukan sebagai orang. **Kalau Rogue membiarkan jalur sipil tetap hidup** (atau berhasil memisahkannya), pengakuan ini datang lebih lambat dan lebih personal — Zhentarim awalnya kecewa, tapi belakangan justru inilah yang membuat mereka benar-benar mempercayainya, karena dia terbukti tidak akan menjual semua orang untuk kontrak yang menguntungkan. Kalau party berhasil mengambil Black Dragon Mask secara nonlethal di Ch.10 (rujuk Ch.10 dan syarat "Melemahkan Sang Ratu" di II.3), itu adalah **Rogue** yang mengeksekusinya — bagian nyata dari "Tyranny Endgame"-nya (infiltrasi terdalam, mencuri dragon mask, meruntuhkan logistik sebelum Well of Dragons). Sebutkan itu secara eksplisit di sini kalau terjadi.
+> *Catatan DM:* Ini bercabang dari Dilema CROWN-7 di Castle Naerytar (Ch.9) — keputusan soal jalur pasokan Mere of Dead Men. **Kalau Rogue memutus jalur total demi Zhentarim**, pengakuan ini datang tanpa syarat, tapi dingin — dia dihormati sebagai aset yang bisa diandalkan, bukan sebagai orang. **Kalau Rogue membiarkan jalur sipil tetap hidup** (atau berhasil memisahkannya), pengakuan ini datang lebih lambat dan lebih personal — Zhentarim awalnya kecewa, tapi belakangan justru inilah yang membuat mereka benar-benar mempercayainya, karena dia terbukti tidak akan menjual semua orang untuk kontrak yang menguntungkan. Kalau party berhasil mengambil Black Dragon Mask secara nonlethal di Ch.10 (rujuk Ch.10 dan syarat "Melemahkan Sang Ratu" di II.3), itu adalah **Rogue** yang mengeksekusinya — bagian nyata dari "Tyranny Endgame"-nya (infiltrasi terdalam, mencuri dragon mask, meruntuhkan logistik sebelum Well of Dragons). Sebutkan itu secara eksplisit di sini kalau terjadi. Kalau Rogue menjual klaim party atas Xonthal's Tower ke Rian Nightshade di sesi keempat council (Ch.11 Bagian V), Zhentarim mengingatnya sebagai bukti Rogue tahu harga sebuah kesepakatan; kalau dia menolak, mereka mengingatnya sebagai bukti dia tidak bisa dibeli. Keduanya masuk ke cara pengakuan ini disampaikan.
 
 > Panggil kembali Dalan si pedagang Uldoon Trail dan koin Gilded Gallows dari Prolog. Kalau Rogue pernah kembali mengunjungi Dalan di titik manapun sepanjang campaign, ini saatnya menyebutkan dia sekali lagi — masih berdagang, masih hidup, karena pilihan yang Rogue buat bertahun lalu.
 

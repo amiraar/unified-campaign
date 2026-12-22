@@ -5,7 +5,7 @@
 
 ## CATATAN DM — SEBELUM MULAI
 
-Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua chapter yang dijahit: **Jembatan** (perjalanan darat dari Neverwinter ke Greenest) dan **Greenest in Flames** (arc resmi Tyranny of Dragons, Chapter 1). Tone bergeser di sini — bukan tiba-tiba, tapi merayap. Rujuk System Instructions Section 1: dunia harus terasa makin berat tanpa pengumuman.
+Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua chapter yang dijahit: **Jembatan** (perjalanan laut dan darat dari Neverwinter ke Greenest) dan **Greenest in Flames** (arc resmi Tyranny of Dragons, Chapter 1). Tone bergeser di sini — bukan tiba-tiba, tapi merayap. Rujuk System Instructions Section 1: dunia harus terasa makin berat tanpa pengumuman.
 
 **Tiga hal yang DM jaga di chapter ini:**
 
@@ -14,6 +14,8 @@ Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua cha
 3. **Nighthill adalah Personal Anchor Paladin (Section 3, Pilar 5).** Shadow Line-nya harus diucapkan tepat saat party pertama tiba di keep — bukan lebih awal, bukan lebih lambat.
 
 **Tone benchmark chapter ini:** *House of the Dragon* Season 1 — semua orang sudah memilih pihak tanpa sadar. Tapi masih ada ruang untuk penebusan kecil di antara reruntuhan.
+
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12, "Penyesuaian Encounter"):* sumber merancang Greenest untuk 4 karakter level 1; party ini 5 orang di level 3. **Gandakan jumlah kobold/kultis** di tiap kelompok penjarah (perjalanan ke benteng, tepi sungai, sally port, pintu samping, kilang, Grup A dan C di kuil). Jangan ubah Lennithon (dia tidak dirancang untuk dikalahkan), duel Cyanwrath (sudah ditulis untuk level 3), atau Grup B di kuil (dirancang untuk dihindari). Dengan group initiative dan static damage, kelompok yang lebih besar tidak memperlambat malam ini.
 
 ---
 
@@ -29,29 +31,37 @@ Dia tidak bertanya apa yang terjadi di pulau itu. Dia menaruh lima gelas di meja
 
 *DM: Ini bukan scene panjang. Cukup satu momen untuk menandai bahwa dunia lama (Neverwinter, prolog) masih ada, tapi karakter-karakter ini sudah bukan orang yang sama dengan yang duduk di Anchor & Salt malam itu.*
 
-Tidak ada kapal langsung ke Greenest — kota itu terlalu jauh ke pedalaman, di jalur Uldoon Trail. Karakter bergabung dengan **karavan dagang kecil** menuju selatan, delapan hari perjalanan darat, dipimpin seorang pedagang tua bernama **Sorel** yang lebih peduli pada jadwalnya daripada pada penumpangnya.
+Tidak ada kapal langsung ke Greenest — kota itu jauh di pedalaman, di Uldoon Trail, ratusan mil dari laut. Jalur tercepat: kapal pantai ke selatan sampai Baldur's Gate, lalu jalan darat — Coast Way ke selatan melewati Beregost, kemudian berbelok ke timur menyusuri Uldoon Trail sampai Greenest.
+
+Kapal ke selatan berikutnya baru berangkat empat hari lagi. Di dermaga, seorang pedagang tua bernama **Sorel** — yang lebih peduli pada jadwalnya daripada pada penumpangnya — sedang mencari penjaga: sebelum kapal itu berangkat, dia harus menjemput muatan kayu dari tepi Neverwinter Wood, dua hari perjalanan gerobak ke timur. Kayu itu ikut kapal yang sama ke selatan, lalu dari Baldur's Gate karavan Sorel sendiri membawanya ke Greenfields lewat Uldoon Trail. Bayarannya kecil, tapi tumpangan sampai ke pedalaman sudah termasuk.
 
 ---
 
-## I.2 — DELAPAN HARI DI ULDOON TRAIL
+## I.2 — DARI NEVERWINTER KE ULDOON TRAIL (SEKITAR ENAM MINGGU)
 
-DM boleh mainkan perjalanan ini singkat — dua atau tiga scene kunci, bukan delapan hari harfiah. Rujuk System Instructions Section 7 (Kerangka Transisi).
+DM boleh mainkan perjalanan ini singkat — tiga atau empat scene kunci, bukan enam minggu harfiah. Rujuk System Instructions Section 7 (Kerangka Transisi).
 
-### SCENE — RERUNTUHAN THUNDERTREE (Hari ke-3)
+> *Catatan DM — hitungan waktu (jangan dipersingkat jadi "seminggu"):* dua hari gerobak ke tepi Neverwinter Wood dan dua hari kembali; sekitar dua minggu berlayar ke Baldur's Gate; lalu 25–30 hari gerobak sepanjang Coast Way dan Uldoon Trail — sekitar 550 mil, rute yang sama (arah sebaliknya) dengan yang nanti diambil gerobak kultus di Ch.8. Angka ini konsisten dengan jarak yang dipakai Ch.8 (Greenest–Elturel 200 mil, Baldur's Gate–Waterdeep 750 mil).
 
-Karavan berhenti semalam di dekat reruntuhan sebuah desa. Sorel menyebutnya **Thundertree** — pernah jadi desa kecil, sekarang cuma cerobong asap yang berdiri sendirian dan pondasi yang ditumbuhi ilalang.
+### SCENE — RERUNTUHAN THUNDERTREE (Hari ke-2, sebelum berlayar)
+
+Gerobak-gerobak kosong Sorel berhenti semalam di dekat reruntuhan sebuah desa di tepi Neverwinter Wood. Sorel menyebutnya **Thundertree** — pernah jadi desa kecil, sekarang cuma cerobong asap yang berdiri sendirian dan pondasi yang ditumbuhi ilalang.
+
+> *Catatan DM — ini desa asal keluarga Fighter* (lembar karakter resmi; lihat catatan Fighter di Prolog). Begitu Sorel menyebut nama itu, beri Fighter satu beat untuk bereaksi sebelum narasi lanjut. Kalau di Prolog pemain bilang Fighter tidak ingat apa-apa, ini pertama kalinya dia melihat tempat yang selama ini cuma ada di cerita orang tuanya.
 
 > *DM membaca:*
 >
-> "Reruntuhannya tidak acak. Kamu sudah cukup lama hidup di dekat kayu dan batu untuk tahu bedanya kebakaran biasa dengan sesuatu yang direncanakan. Dinding-dinding yang roboh, robohnya ke arah yang sama. Sumur di tengah desa ditutup dengan batu — bukan runtuh, **ditutup**, rapi, seolah seseorang tidak ingin sesuatu di bawah sana ditemukan."
+> "Ada dua lapis kehancuran di sini. Lapis lama: abu yang sudah membatu di sela batu, pondasi yang ditelan ilalang dan akar — sisa letusan gunung tiga puluh tahun lalu. Lapis baru: pondok-pondok kayu yang dibangun di atas pondasi lama itu, dan semuanya roboh."
+>
+> "Lapis baru inilah yang tidak acak. Kamu sudah cukup lama hidup di dekat kayu dan batu untuk tahu bedanya kebakaran biasa dengan sesuatu yang direncanakan. Dinding-dinding yang roboh, robohnya ke arah yang sama. Sumur di tengah desa ditutup dengan batu — bukan runtuh, **ditutup**, rapi, seolah seseorang tidak ingin sesuatu di bawah sana ditemukan."
 
 **Fighter Spotlight (seed untuk arc):** Fighter — dengan latar belakang tukang kayu/struktur — adalah satu-satunya yang bisa membaca pola ini secara instingtif tanpa perlu ability check formal. DM deskripsikan lewat mata Fighter dulu sebelum karakter lain diberi kesempatan Investigation (DC 13) untuk melihat hal yang sama.
 
-> *Catatan DM:* Ini adalah benih untuk Pilar 2 (Fighter). "Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan." Jangan jelaskan siapa pelakunya. Cukup tanam pola: kehancuran ini punya **arsitektur**, bukan amukan acak. Pola yang sama akan muncul lagi di Greenest — dan saat itu, Fighter-lah yang akan mengenali kesamaannya duluan.
+> *Catatan DM:* Ini adalah benih untuk Pilar 2 (Fighter). "Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan." Jangan jelaskan siapa pelakunya. Cukup tanam pola: kehancuran ini punya **arsitektur**, bukan amukan acak. Pola yang sama akan muncul lagi di Greenest — dan saat itu, Fighter-lah yang akan mengenali kesamaannya duluan. Bedakan dua lapisnya: letusan Hotenow tiga puluh tahun lalu adalah bencana alam yang membuat keluarga Fighter mengungsi; kehancuran setahun lalu yang **direncanakan**. Tragic Trigger Fighter ("takut mengulang tragedi Thundertree", System Instructions) berakar di keduanya — kehilangan rumah, lalu sadar bahwa kehilangan kedua itu disengaja.
 
 Sorel, saat ditanya, hanya mengangkat bahu.
 
-> **Sorel:** "Naga datang. Orang lari atau mati. Sudah setahun lalu. Nggak ada yang balik buat bangun ulang — nggak ada alasan bagus untuk tinggal di tempat yang naganya masih bisa balik."
+> **Sorel:** "Waktu gunung meletus, semua orang lari. Itu tiga puluh tahun lalu. Belakangan beberapa keluarga balik — penebang, pemburu — bikin pondok di atas puing." *(mengangkat bahu lagi)* "Setahun lalu naga datang. Orang lari atau mati. Kali ini nggak ada yang balik buat bangun ulang — nggak ada alasan bagus untuk tinggal di tempat yang naganya masih bisa balik."
 
 Dia tidak tahu lebih dari itu.
 
@@ -59,7 +69,17 @@ Dia tidak tahu lebih dari itu.
 
 ---
 
-### SCENE — DALAN, PEDAGANG ULDOON TRAIL (Hari ke-5)
+### OPSIONAL — BEREGOST, KONTAK PERTAMA RUNARA
+
+Di Coast Way, sebelum berbelok ke Uldoon Trail, karavan bermalam di Beregost. Kalau party membawa perkamen Runara (Ch.4, Transisi ke Tyranny), nama pertama di daftarnya tinggal di sini — seorang penjual peta yang tidak pernah menyebut afiliasinya (Harper, rujuk Faction Fracture Seeds Ch.4).
+
+> **Kontak Beregost:** *(membaca nama Runara, melipat perkamen, mengembalikannya)* "Desa-desa di Greenfields dijarah sejak musim lalu. Bukan bandit — bandit nggak serapi itu." *(beat)* "Kalau kalian lewat sini lagi, saya mau dengar apa yang kalian lihat di sana."
+
+*Catatan DM: Satu scene pendek, bukan arc. Fungsinya cuma membayar janji Runara dan menanam wajah yang bisa dipakai lagi kalau party memilih jalur Beregost di Ch.7. Kontak Elturel dari daftar yang sama dibayar di Ch.8 (Ontharr Frume).*
+
+---
+
+### SCENE — DALAN, PEDAGANG ULDOON TRAIL (kira-kira pertengahan Uldoon Trail)
 
 Karavan singgah di sebuah pos dagang kecil di persimpangan jalan — beberapa gubuk, kandang kuda, dan satu pria paruh baya yang duduk di depan meja penuh barang: **Dalan**.
 
@@ -83,7 +103,7 @@ Kalau Rogue menjawab dengan cara apapun yang menunjukkan dia bukan orang yang ak
 
 ---
 
-### SCENE — KONTAK ZHENTARIM (Hari ke-6, opsional/organik)
+### SCENE — KONTAK ZHENTARIM (malam yang sama di pos Dalan, opsional/organik)
 
 Kalau Rogue menunjukkan koin Gilded Gallows secara terbuka (ke Dalan atau ke siapapun), atau kalau DM ingin memicu ini secara proaktif: seorang wanita bertopi lebar duduk di meja yang sama malam itu, dan tidak pernah memperkenalkan diri.
 
@@ -97,7 +117,7 @@ Dia pergi sebelum Rogue bisa bertanya nama. Yang tertinggal: satu keping kertas 
 
 ## I.3 — TIBA DI ULDOON TRAIL, MENJELANG GREENEST
 
-Hari kedelapan. Sorel bersiap membelokkan karavannya ke arah timur, menjauh dari Greenest — dia punya urusan lain, dan tidak berniat mendekati kota yang katanya "sedang ada masalah."
+Hampir sebulan sejak meninggalkan Baldur's Gate. Sorel bersiap membelokkan karavannya ke jalan cabang, menjauh dari Greenest — dia punya urusan lain, dan tidak berniat mendekati kota yang katanya "sedang ada masalah."
 
 > **Sorel:** *(sambil mengikat tali kuda)* "Kalian bilang mau ke Greenest. Saya berhenti di sini." *(menunjuk ke arah asap tipis di kejauhan yang belum jelas apa itu)* "Ada yang bilang asap dari dapur umum yang kebakaran. Ada yang bilang lain." *(mengangkat bahu)* "Saya nggak nanya lebih jauh. Kalian juga sebaiknya nggak usah nanya sampai kalian sampai sana sendiri."
 
@@ -291,7 +311,7 @@ Apapun keputusan Cleric — pakai simbol kultus atau tidak — catat itu. Ini pe
 
 *DM: Ini bukan misi yang bisa diselesaikan malam ini — ini benih yang harus tertanam, tidak lebih, agar Chapter 6 (Raider's Camp) punya bobot begitu Nesim muncul.*
 
-Di tengah kekacauan, seorang biksu setengah-elf yang selamat dari pertempuran menyebutkan nama sekilas ke siapapun yang bertanya soal orang-orang asing di kota selain warga: seorang biksu lain, **Leosin Erlanthar**, sempat terlihat malam itu — bicara dengan beberapa kultis dengan cara yang terlalu tenang untuk seseorang yang seharusnya ketakutan. Lalu dia menghilang di tengah kekacauan mundurnya penjarah.
+Di tengah kekacauan, seorang warga yang selamat dari pertempuran menyebutkan nama sekilas ke siapapun yang bertanya soal orang-orang asing di kota selain warga: seorang biksu setengah-elf, **Leosin Erlanthar**, sempat terlihat malam itu — bicara dengan beberapa kultis dengan cara yang terlalu tenang untuk seseorang yang seharusnya ketakutan. Lalu dia menghilang di tengah kekacauan mundurnya penjarah.
 
 > *DM: Jangan konfirmasi apapun soal Leosin di sini. Cukup biarkan namanya disebut sekali, tanpa penjelasan — sebagai benang yang menggantung. Rekan-rekannya sendiri baru muncul besok pagi, setelah Greenest tenang (lihat Bagian V dan pembuka Chapter 6).*
 
@@ -437,7 +457,7 @@ Party bersiap menuju **Kamp Penjarah** — Raider's Camp.
 | Linan & Cuth Swift | Commoner | Greenest | Friendly | Keluarga yang diselamatkan di misi pembuka |
 | Tarbaw Nighthill | Human, Gubernur | Greenest Keep | Friendly (terdesak) | Personal Anchor Paladin |
 | Escobert the Red | Dwarf, Castellan | Greenest Keep | Pragmatis, Friendly | Egg Protocol momen #1 — utilitas terowongan |
-| Leosin Erlanthar | Human, biksu menyamar | Hilang sejak malam serangan | — | Tidak ditemukan di Greenest — benang menggantung untuk Chapter 6 |
+| Leosin Erlanthar | Half-elf, biksu menyamar | Hilang sejak malam serangan | — | Tidak ditemukan di Greenest — benang menggantung untuk Chapter 6 |
 | Eadyan Falconmoon | Half-elf, pendeta Chauntea | Kuil Chauntea | Friendly | Kepala dingin, memimpin evakuasi |
 | Frulam Mondath | Human, komandan kultus | Greenest (jarak jauh) | Hostile | Baru terlihat dari jauh; interaksi langsung nanti |
 | Langdedrosa Cyanwrath | Half-blue-dragon | Greenest | Hostile + Kode Kehormatan | Duel satu-lawan-satu; selamat kalau kalah |

@@ -140,7 +140,7 @@ Para ahli di Waterdeep segera menemukan **mask itu palsu**. Ini menimbulkan kekh
 ## CATATAN DM — FACTION FRACTURE SEEDS (Menara Xonthal)
 
 - **Cult of the Dragon**: Tradisionalis dracolich (Jorgen Pawl) vs loyalis Sang Arsitek — fault line internal ketiga yang terlihat jelas, meski tidak sempat dieksploitasi penuh di sini.
-- **Council of Waterdeep**: Kecurigaan mata-mata di dalam council sendiri adalah benih ketidakpercayaan baru yang bisa berkembang di sesi-sesi berikutnya.
+- **Council of Waterdeep**: Kecurigaan mata-mata di dalam council sendiri adalah benih ketidakpercayaan baru — dibahas di sesi keempat (Ch.11 Bagian V), di mana kecurigaan paling mudah jatuh ke Dala Silmerhelve.
 
 ---
 

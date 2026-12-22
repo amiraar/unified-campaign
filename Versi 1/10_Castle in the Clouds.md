@@ -15,13 +15,15 @@ Ini adalah chapter penutup **Hoard of the Dragon Queen** — separuh pertama dar
 
 **Tone benchmark chapter ini:** Dingin, tinggi, dan asing — pondok berburu yang nyaman tapi mengancam, lalu istana es raksasa yang melayang, penuh makhluk yang masing-masing punya agenda sendiri dan tidak benar-benar saling percaya.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* Pondok Berburu dirancang untuk 4 karakter level 6, party ini 5 orang di level 7: **+50% musuh biasa (minimal +1 per kelompok)**. Skyreach Castle dirancang untuk level 7, party sama levelnya tapi 5 orang: **+1 musuh per kelompok**. Blagothkus, Rath Modar, Rezmir, dan musuh bernama lain tetap statblok sumber.
+
 ---
 
 # BAGIAN I — PONDOK BERBURU
 
 ## I.1 — MELALUI GERBANG
 
-Sedetik yang lalu ada lumpur rawa, bau busuk lizardfolk dan dupa Tiamat yang tidak mau hilang dari pakaian mereka. Lalu ada ini — udara yang begitu dingin dan tajam terasa seperti membakar paru-paru, hutan pinus lebat menutupi lereng pegunungan Graypeak sejauh mata memandang, dan sunyi yang begitu total setelah bulan-bulan di jalan dan rawa hingga terasa seperti tuli. Portal dari Castle Naerytar tertutup begitu party melangkah keluar — tidak bisa dibuka lagi tanpa command word yang tepat. Dua batu berdiri berlumut mengapit gerbang; tiga portal lain berdiri di dekatnya (menuju utara bersalju tempat Talis mengunjungi sekutu naga putih, ruang terjaga di Thay, dan gurun Mulhorand dekat sarang naga biru) — dijaga dan jarang diaktifkan tanpa pengetahuan yang cukup langka.
+Sedetik yang lalu ada lumpur rawa, bau busuk lizardfolk dan dupa Sang Ratu yang tidak mau hilang dari pakaian mereka. Lalu ada ini — udara yang begitu dingin dan tajam terasa seperti membakar paru-paru, hutan pinus lebat menutupi lereng pegunungan Graypeak sejauh mata memandang, dan sunyi yang begitu total setelah bulan-bulan di jalan dan rawa hingga terasa seperti tuli. Portal dari Castle Naerytar tertutup begitu party melangkah keluar — tidak bisa dibuka lagi tanpa command word yang tepat. Dua batu berdiri berlumut mengapit gerbang; tiga portal lain berdiri di dekatnya (menuju utara bersalju tempat Talis mengunjungi sekutu naga putih, ruang terjaga di Thay, dan gurun Mulhorand dekat sarang naga biru) — dijaga dan jarang diaktifkan tanpa pengetahuan yang cukup langka.
 
 > *Catatan DM:* Portal ke Thay adalah easter egg tajam untuk arc Wizard — jangan aktifkan sekarang, tapi biarkan menggantung sebagai pengingat betapa dalam jaringan Red Wizards terhubung ke kultus ini.
 
@@ -158,7 +160,15 @@ Rath Modar di sini untuk mengawasi harta yang diangkut ke Well of Dragons, dan m
 
 **Kalau dia kalah:** Rath Modar berubah tak terlihat, cast *fly*, menyentuh dinding es yang menghilang sementara di antara dua jendela, dan melompat ke platform pendaratan luar — kemungkinan besar berhasil kabur, meninggalkan Azbara Jos (kalau ada) untuk bertahan sendiri.
 
+**Kalau party berhasil membunuhnya** (dia tidak sempat kabur): catat itu — jangan diam-diam membuatnya selamat. Arc Wizard tidak putus: Ch.17 (II.2) punya cabang khusus "Rath Modar sudah tewas", di mana pertanyaan Wizard ditutup lewat lembar koordinat rekannya, bukan lewat orang. Sekte pecahannya tetap bergerak tanpanya — Red Wizard pengganti memimpin kapel merah di Ch.17, sisa sektenya ikut Serangan Ketiga (Ch.14), dan Thay tetap memburu sisa sekte itu (Ch.16).
+
 **Harta & Dokumen:** tiga spell scroll (dimension door, feather fall, fireball), staff of fire. Buku di lectern, *Beyond the Iron Gates*, ditulis dalam bahasa Infernal, menjelaskan ritual memanggil iblis — bab terakhirnya menjelaskan pemanggilan massal dan pengorbanan ratusan jiwa untuk membawa Sang Ratu keluar dari Nine Hells secara jasmani. Tidak ada jadwal pasti atau formula lengkap di sini.
+
+**Lembar koordinat Stormwreck — SPOTLIGHT WIZARD:** di bawah *Beyond the Iron Gates*, terselip tabel koordinat astral Stormwreck — data yang sama dengan memo di jurnal Clifftop Observatory (Ch.4, D4) — dan Wizard langsung mengenali tulisan tangan rekannya di kolom angka. Di pinggir halaman, ada catatan baru dalam tulisan Rath Modar:
+
+> *"King-Killer Star lewat tanpa pengisian. Naga muda di observatorium gagal. Baterai cuma terisi fase pertama. Kompensasi: kuota korban di kuil dinaikkan."*
+
+> *Catatan DM:* Ini jembatan eksplisit pertama antara Stormwreck dan Tyranny. Artinya: party sudah menggagalkan sebagian ritual Sang Ratu sejak Ch.4 — ritual Sparkrender butuh Aidron terbelenggu di dasar sculpture saat komet melintas, dan party menghentikannya. Kultus mengompensasi dengan lebih banyak harta dan lebih banyak tawanan untuk dikorbankan (System Instructions Section 7: "Gangguan pada Spark site → akselerasi operasi daratan"). Jangan jelaskan ini ke pemain; biarkan Wizard yang menyambungkan. Payoff penuhnya di Ch.17 (II.1, Benang Stormwreck). Kalau Wizard tidak ikut masuk ruangan ini, lembar ini tetap bisa ditemukan sebagai bagian dari Harta & Dokumen.
 
 Surat-surat dari **Sang Arsitek**, pemimpin tertinggi kultus, ditemukan di ruangan ini — mengungkap kedalaman koneksi antara Red Wizards (yang bersekutu dengan Rath Modar) dan kultus. Surat lain dari Thay menunjukkan tidak semua Red Wizard mendukung rencana ini.
 
