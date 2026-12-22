@@ -10,7 +10,7 @@ Chapter ini adalah teka-teki dan tragedi sekaligus. Party akan menyelamatkan ses
 **Tiga hal yang DM jaga di chapter ini:**
 
 1. **Labirin pagar itu bukan puzzle yang harus "dipecahkan" secara logis — itu ujian kesabaran dan pengorbanan kecil.** Setiap area butuh sesuatu ditinggalkan atau dimenangkan sebelum jalan terbuka.
-2. **Iskander sudah mati sebelum party sampai.** Jangan buat penyelamatan ini terasa gagal karena kesalahan party — dia sekarat sejak pertama masuk dungeon, jauh sebelum mereka tiba.
+2. **Iskander masih hidup saat party tiba di desa, tapi sudah mati saat party menemukannya.** Jangan buat penyelamatan ini terasa gagal karena kesalahan party — dia terluka parah begitu masuk dungeon, selagi party masih di labirin (urutannya di Bagian II).
 3. **Reveal mask palsu adalah pukulan strategis, bukan lelucon.** Sang Arsitek cukup licik untuk mengorbankan pion sambil tetap merasa aman.
 
 **Tone benchmark chapter ini:** Twilight Zone bertemu dongeng — logika ruang dan waktu yang aneh, disusul kejutan pahit yang sudah lama menunggu di ujungnya.
@@ -35,6 +35,21 @@ Council menilai risikonya besar tapi hadiahnya lebih besar — kehilangan satu d
 
 Desa di tepi labirin pagar legendaris ini sudah lama menghindari menara — siapapun yang masuk labirin jarang kembali, dan yang kembali tidak pernah sama. Setahun terakhir, penduduk melihat cahaya dan mendengar suara aneh dari menara — beberapa bahkan melihat naga biru melintas.
 
+*DM membaca, sebelum party masuk labirin pertama kali:*
+
+> "Sesosok pria berjubah hitam berdiri di balkon tinggi menara, melambaikan sesuatu di atas kepalanya. Sulit memastikan detailnya dari jarak ini, tapi itu mungkin topeng biru."
+>
+> **Iskander (berteriak):** "Pahlawan! Mereka lihat kalian di desa! Saya sudah ambil mask-nya, tapi mereka akan sadar dalam hitungan menit! Cari saya di bawah menara — itu satu-satunya tempat saya punya kesempatan bersembunyi. Ini kunci yang akan membawa kalian teleportasi ke ruang bawah tanah! Saya tinggalkan setelah saya pakai — tapi orang lain bisa menemukannya duluan!"
+
+Dia mengangkat benda kedua — jam pasir kristal berkilau. Lalu sosok lain menyerbu ke balkon. Kilatan pisau dan sihir, singkat — dan **Iskander** melempar penyerangnya melewati pagar balkon, lalu lari kembali ke dalam.
+
+> *Catatan DM — URUTAN WAKTU ISKANDER (pegang ini supaya chapter-nya konsisten):*
+> 1. **Sebelum party masuk labirin:** Iskander masih hidup, berteriak dari balkon.
+> 2. **Selagi party di labirin:** dia teleportasi ke dungeon dari observatorium dan melempar kuncinya balik ke ruangan itu untuk party — tapi Jorgen Pawl yang menemukannya. Tiga kultis menyusul; dia membunuh dua di ruang teleportasi, yang ketiga mengejarnya sampai ke Pos Elemental. Elemental menyerang keduanya, dan Iskander lolos dalam keadaan luka parah.
+> 3. **Sebelum party sampai di dungeon:** dia tewas karena luka itu di Ruang Waktu, tidak lama setelah tiba di sana.
+>
+> Buku sumber tidak memberi hitungan menit. Yang pasti cuma urutannya: hidup di balkon, mati saat ditemukan.
+
 **Labirin Xonthal** bukan ruang normal — dilihat dari atas, ia tampak seperti semak kusut tanpa jalan; dilihat dari darat, ia tampak seperti taman rapi. Ini adalah ruang ekstra-dimensi, dan satu-satunya jalan masuk ke menara ada di dalamnya.
 
 *DM: Labirin terdiri dari node-node, bukan peta linear. Berpindah antar node makan waktu 2d6 ronde. Kalau party ingin keluar, cukup nyatakan niat itu di node pusat (Jam Matahari) — mereka selalu bisa keluar, tapi harus masuk ulang dari awal.*
@@ -55,14 +70,6 @@ Membawa permata dari node manapun keluar area itu membuka jalan kembali ke Jam M
 ---
 
 ## BAGIAN III — MENARA XONTHAL
-
-*DM membaca, sebelum party masuk labirin pertama kali:*
-
-> "Sesosok pria berjubah hitam berdiri di balkon tinggi menara, melambaikan sesuatu di atas kepalanya. Sulit memastikan detailnya dari jarak ini, tapi itu mungkin topeng biru."
->
-> **Iskander (berteriak):** "Pahlawan! Mereka lihat kalian di desa! Saya sudah ambil mask-nya, tapi mereka akan sadar dalam hitungan menit! Cari saya di bawah menara — itu satu-satunya tempat saya punya kesempatan bersembunyi. Ini kunci yang akan membawa kalian teleportasi ke ruang bawah tanah!"
-
-Dia mengangkat benda kedua — jam pasir kristal berkilau — sebelum sosok lain menyerbu balkon dan melemparnya turun ke bawah.
 
 Menara ini menggunakan **lingkaran teleportasi**, bukan tangga — level satu ke level lain hanya bisa lewat simbol di panel dinding tiap lingkaran (kursi = ruang audiensi, L terbalik = barak, persegi panjang = kuil, api = ruang santai, bintang = observatorium, kotak = kamar tidur, jam pasir = ruang bawah tanah [terkunci, butuh kunci jam pasir Iskander], segitiga = kembali ke labirin).
 
@@ -90,9 +97,9 @@ Dungeon di bawah menara di luar kendali kultus — ini wilayah eksperimen Xontha
 >
 > "Kultis yang berteriak dari balkon tadi tersandar di dinding jauh ruangan ini. Jubah gelapnya hangus dan robek, dan sebuah topeng naga biru tergenggam di tangannya yang berlumur darah."
 
-**Iskander sudah mati** — tewas dari luka-luka yang diberikan elemental tak lama setelah dia sampai di sini, jauh sebelum party masuk labirin sekalipun. Mask yang dia genggam masih utuh.
+**Iskander sudah mati** — tewas dari luka-luka yang diberikan elemental tak lama setelah dia sampai di sini, selagi party masih menembus labirin dan menara. Mask yang dia genggam masih utuh.
 
-> *Catatan DM: Jangan buat ini terasa seperti kegagalan party. Ritme waktu labirin sudah membuat penyelamatan mustahil sejak awal — ini bukan kesalahan siapapun di meja. Biarkan momen ini berat secara emosional, bukan berat secara mekanis (tidak ada penalti XP atau semacamnya).*
+> *Catatan DM: Jangan buat ini terasa seperti kegagalan party. Labirin adalah satu-satunya jalan masuk, dan Iskander terluka parah selagi party masih di dalamnya — ini bukan kesalahan siapapun di meja, dan party yang lebih cepat pun tetap menemukannya sudah mati. Biarkan momen ini berat secara emosional, bukan berat secara mekanis (tidak ada penalti XP atau semacamnya).*
 
 ---
 
@@ -124,7 +131,7 @@ Para ahli di Waterdeep segera menemukan **mask itu palsu**. Ini menimbulkan kekh
 
 **Level up narasi:**
 
-> "Kalian menyeberangi labirin yang tidak masuk akal, membayar dengan permata dan kesabaran, dan sampai tepat waktu untuk terlambat. Iskander sudah mati jauh sebelum kalian menyentuh gerbang menara. Mask yang kalian bawa pulang cuma tiruan. Tapi Lennithon — musuh lama yang kalian kira sudah lama pergi — masih di luar sana, dan sekarang dia tahu kalian belum selesai dengannya."
+> "Kalian menyeberangi labirin yang tidak masuk akal, membayar dengan permata dan kesabaran, dan sampai tepat waktu untuk terlambat. Orang yang memanggil kalian dari balkon itu mati di bawah sana, sendirian, sebelum kalian sempat sampai kepadanya. Mask yang kalian bawa pulang cuma tiruan. Tapi Lennithon — musuh lama yang kalian kira sudah lama pergi — masih di luar sana, dan sekarang dia tahu kalian belum selesai dengannya."
 
 *Tidak ada level up di sini — Chapter 14 sudah membawa party ke level 14, dan chapter ini tetap di level itu. Level up berikutnya (opsional, ke level 15) ada di Chapter 16.*
 

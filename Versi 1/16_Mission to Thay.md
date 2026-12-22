@@ -61,7 +61,9 @@ Berbohong ke Eseldra Yeth memberi penalti -8 kecuali berhasil **DC 18 Deception*
 
 ## BAGIAN IV — MIMPI DAN MIMPI BURUK
 
-Malam itu, tiap karakter (kecuali elf dan makhluk yang tidak tidur) jadi target versi khusus spell *dream*, dirancang penyihir ilusi Red Wizard.
+Malam itu, **tiap karakter, termasuk elf,** jadi target versi khusus spell *dream*, dirancang penyihir ilusi Red Wizard.
+
+> *Catatan DM — KENAPA ELF IKUT KENA:* buku sumber mengecualikan elf karena spell *Dream* 2014 tidak bisa menjangkau makhluk yang tidak tidur. *Dream* 2024 (PHB hlm. 266) sudah tidak punya pengecualian itu, tapi targetnya tetap harus sedang tidur — dan elf yang memakai Trance tetap sadar. Jadi ini **keputusan campaign**, bukan aturan otomatis: versi buatan Red Wizard ini juga bisa menembus Trance. Alasannya: Fighter dan Wizard di party ini sama-sama elf, dan chapter ini penutup trilogi Red Wizards milik Wizard — dia tidak boleh jadi penonton. Untuk elf, interogasinya menyusup ke meditasi Trance mereka; semua aturan di bawah tetap sama.
 
 > **Sosok Red Wizard pucat (dalam mimpi):** "Kami punya pertanyaan lebih lanjut untukmu."
 
@@ -79,7 +81,11 @@ Pagi harinya, siapapun yang melalui interogasi ini punya wajah pucat mematikan d
 
 Pagi berikutnya, party dibawa kembali ke ruang audiensi. Eseldra Yeth tidak ada — hanya Nyh Ilmichh dan satu Red Wizard.
 
-**Kalau lebih dari separuh party (tidak termasuk elf, yang tidak terpengaruh dream spell) berhasil menjawab lima pertanyaan dengan sukses semalam:**
+> *Catatan DM — CARA MENGHITUNG HASIL (keputusan campaign):* di buku sumber, karakter yang lolos Wisdom save tidak pernah ditanya, jadi tidak pernah bisa dihitung sukses — save yang bagus malah menggagalkan misi. Di campaign ini:
+> - **Hitung hanya karakter yang diinterogasi** (gagal Wisdom save), termasuk elf. Misi berhasil kalau **lebih dari separuh** dari mereka menjawab lima pertanyaan dengan sukses. Contoh: 4 diinterogasi = minimal 3 sukses; 3 diinterogasi = minimal 2; 1 diinterogasi = dia harus sukses.
+> - **Kalau semua karakter lolos save,** pakai hasil audiensi (Bagian III): misi berhasil kalau lebih dari separuh party berhasil di check DC 20 Persuasion. Karena itu, catat siapa yang berhasil di audiensi.
+
+**Kalau misi berhasil (lihat cara menghitung di atas):**
 
 > **Nyh Ilmichh:** "Red Wizards setuju membantu faksi-faksi Sword Coast. Saya akan menyertai kalian sebagai duta Thay untuk council."
 
