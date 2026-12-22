@@ -15,6 +15,8 @@ Chapter ini menggabungkan dua arc resmi (On the Road + Construction Ahead) jadi 
 
 **Tone benchmark chapter ini:** *Perjalanan panjang GRRM* — dunia luas, penuh orang dengan cerita mereka sendiri, dan ancaman yang datang bukan cuma dari monster tapi dari orang yang tersenyum ke kalian di meja makan.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* sumber merancang perjalanan ini untuk 4 karakter level 4; party ini 5 orang di level 5. **Jumlah musuh biasa ×1,5** untuk event yang berakhir dengan pertarungan.
+
 ---
 
 # BAGIAN I — ELTUREL

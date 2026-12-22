@@ -15,6 +15,8 @@ Ini adalah chapter penutup **Hoard of the Dragon Queen** — separuh pertama dar
 
 **Tone benchmark chapter ini:** Dingin, tinggi, dan asing — pondok berburu yang nyaman tapi mengancam, lalu istana es raksasa yang melayang, penuh makhluk yang masing-masing punya agenda sendiri dan tidak benar-benar saling percaya.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* Pondok Berburu dirancang untuk 4 karakter level 6, party ini 5 orang di level 7: **+50% musuh biasa (minimal +1 per kelompok)**. Skyreach Castle dirancang untuk level 7, party sama levelnya tapi 5 orang: **+1 musuh per kelompok**. Blagothkus, Rath Modar, Rezmir, dan musuh bernama lain tetap statblok sumber.
+
 ---
 
 # BAGIAN I — PONDOK BERBURU

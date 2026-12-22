@@ -758,7 +758,7 @@ Lempar ke laut atau hancurkan — efek itu tidak akan terpicu lagi selama encoun
 - **Potion of healing** untuk setiap karakter
 - **Mutiara indah senilai 100 gp** untuk setiap karakter
 
-> "Tinggallah di sini selama yang kalian butuhkan. Tapi..." *(melihat ke barat, ke arah daratan yang tidak terlihat)* "...ada sesuatu di daratan yang sudah mulai bergerak. Kalian akan mendengarnya — mungkin sebelum kalian bersiap mendengarnya."
+> "Tinggallah di sini selama yang kalian butuhkan. Tapi..." *(melihat ke timur, ke arah daratan yang tidak terlihat)* "...ada sesuatu di daratan yang sudah mulai bergerak. Kalian akan mendengarnya — mungkin sebelum kalian bersiap mendengarnya."
 
 ---
 
@@ -798,7 +798,13 @@ Lempar ke laut atau hancurkan — efek itu tidak akan terpicu lagi selama encoun
 
 *Runara memberikan satu hal lagi sebelum mereka pergi — sehelai perkamen kecil, ditulis dengan tangan yang sangat teratur:*
 
-> "Ini nama orang yang bisa dipercaya di Beregost dan di Elturel. Kalau kalian butuh informasi tentang pergerakan di perbatasan barat — mereka tahu lebih dari yang mereka katakan ke sembarangan orang. Tapi mereka akan bicara ke orang yang membawa nama saya."
+> "Ini nama orang yang bisa dipercaya di Beregost dan di Elturel. Kalau kalian butuh informasi tentang pergerakan di sepanjang Coast Way dan Uldoon Trail — mereka tahu lebih dari yang mereka katakan ke sembarangan orang. Tapi mereka akan bicara ke orang yang membawa nama saya."
+
+*Lalu, hampir sambil lalu, dia menaruh satu benda lagi di telapak tangan karakter yang paling dekat: sekeping sisik perunggu seukuran telapak tangan, tepinya tumpul dimakan usia.*
+
+> **Runara:** "Kalau suatu hari kalian berdiri di depan naga yang lebih tua dari saya, tunjukkan ini. Mereka akan tahu siapa yang menjamin kalian."
+
+> *Catatan DM:* Ini benih untuk Dewan Naga (Ch.14, II.2 — "Jaminan Runara"). Catat siapa yang memegang sisik itu. Runara tidak menjelaskan lebih jauh.
 
 **NPC Personal Anchor Rogue — Hint Uldoon Trail:**
 *Tarak, yang berdiri agak di belakang Runara, melangkah maju dan memberikan satu tambahan khusus kepada Rogue. Bukan di depan yang lain, tapi saat Rogue menaikkan barang ke perahu:*
@@ -806,11 +812,24 @@ Lempar ke laut atau hancurkan — efek itu tidak akan terpicu lagi selama encoun
 > **Tarak:** "Perjalanan ke Greenest lewat Uldoon Trail panjang. Di pertengahan jalan, ada pos pedagang kecil. Namanya Dalan." *(berhenti sebentar, memastikan Rogue mengerti berat namanya)* "Dalan pernah hutang nyawa pada orang-orang dengan koin yang sama seperti yang kamu bawa. Dia tidak akan bertanya banyak. Tapi dia akan mendengarkan."
 *(DM: Ini adalah seed untuk NPC Personal Anchor Rogue di arc Tyranny).*
 
-*Kemudian Runara berbicara lagi, sangat singkat, hampir bukan informasi — lebih seperti isyarat:*
+*Kemudian Runara berbicara lagi — kali ini lebih banyak dari yang pernah dia katakan sejak party tiba:*
 
-> "Ada kota kecil bernama Greenest, di jalan antara Beregost dan Elturel. Berita yang sampai ke sini mengatakan ada sesuatu yang tidak beres di sana." *(berhenti)* "Bisa jadi tidak ada hubungannya dengan apapun. Bisa jadi ada."
+> "Ada kota kecil bernama Greenest, di Uldoon Trail, antara Beregost dan Elturel. Kabar terakhir dari Beregost: seorang biksu yang sudah lama menelusuri orang-orang bertopeng naga — dari Berdusk sampai Candlekeep — sekarang bergerak ke Greenfields. Dia yakin mereka sedang menyiapkan sesuatu yang besar. Dia belum tahu apa." *(berhenti)*
+>
+> "Perkamen tua yang saya berikan sebelum kalian naik ke observatorium — tiga katanya: transit, mahkota, batu baterai. Dua puluh tahun saya tidak tahu artinya. Kertas dari gua itu bicara soal titik transit dan kode bernama mahkota. Catatan di observatorium menyebut pulau ini batu baterai." *(beat)* "Saya tidak bisa membuktikan semua itu menunjuk ke Greenest. Tapi kalau saya ingin tahu ke mana batu baterai ini dikirim, saya akan mulai dari sana."
+
+> *Catatan DM:* Biksu itu Leosin Erlanthar (Ch.5–6); kontak Beregost Runara adalah Harper, jaringan yang sama dengan Leosin. Sesuaikan paragraf kedua dengan apa yang sudah party tunjukkan ke Runara atau Tarak: kalau Fragmen Kultus #1 (Ch.2) atau jurnal D4 tidak pernah diperlihatkan, Runara cukup menyebut tiga kata di perkamen yang dia berikan ke Wizard (Bagian I, "Ke Wizard") dan bahwa dia tidak tahu artinya selama dua puluh tahun.
 
 *Cara dia mengatakannya: bukan seperti instruksi. Seperti seseorang yang sudah lama tahu ke mana arah sesuatu, dan akhirnya memilih untuk mengatakan satu hal yang sudah dia tahan sangat lama.*
+
+> *Catatan DM — KENAPA GREENEST, PER KARAKTER:* Kalimat Runara di atas alasan bersama. Tiap karakter juga punya alasan sendiri yang sudah tertanam — pakai yang paling cocok, jangan bacakan semuanya sekaligus.
+> - **Cleric:** tujuan pribadi resminya adalah malapetaka yang ingin dicegah dewanya. Bayangan kematian di Ch.3 ternyata cuma gejala; mimpi terakhir di Ch.3 menunjuk ke tenggara, arah Greenest.
+> - **Fighter:** dia datang supaya Runara membantunya menemukan takdirnya. Runara menutup benang itu dengan kalimat resminya: *"Kalau takdirmu belum jelas sekarang, saya yakin sebentar lagi akan jelas."* — lalu menunjuk ke Greenest. Rute ke sana juga melewati Thundertree, desa asal keluarganya (Ch.5).
+> - **Wizard:** rekannya menulis "Tujuan sesungguhnya bukan Stormwreck — Stormwreck hanya batu baterai. Cari nama: Rath Modar." Pengetahuan yang tidak sempat ditemukan rekannya ada di daratan.
+> - **Rogue:** CROWN-7 (Ch.2) adalah logistik profesional, bukan kultus kampung, dan Tarak baru saja menyebut Dalan di Uldoon Trail — jalan yang sama menuju Greenest.
+> - **Paladin:** Runara bertanya apa yang sudah Paladin pelajari soal hidup di dunia yang sekorup ini. Kalau Paladin tidak punya jawaban, Runara menutup dengan kalimat resminya: *"Mungkin petualangan di sini sudah menunjukkan caramu sendiri melawan kejahatan. Mungkin petualangan lain seperti itu sudah menunggumu."* Paladin bersumpah pada Bahamut; permintaan ini datang dari naga Bahamut.
+>
+> Kalau party tetap ragu, Sorel di Neverwinter (Ch.5, I.1) memberi alasan praktis: dia butuh penjaga, dan tumpangan sampai pedalaman sudah termasuk bayaran.
 
 *Pemain berangkat dari Stormwreck Isle.*
 
@@ -828,6 +847,7 @@ Detail dari chapter ini yang masuk ke Emotional Memory Log:
 | Semua | Cara Aidron mengucapkan "Saya salah" — hanya fakta, bukan penyesalan dramatis | Saat salah satu pemain atau sekutu melakukan kesalahan fatal di arc Tyranny |
 | Fighter | Tatapan Aidron saat mengakui kelemahannya tentang bekerja sendiri | Saat Fighter ditawari kekuasaan absolut tapi sendirian oleh musuh |
 | Wizard | Nama "Rath Modar" dan tulisan tangan rekan yang tergesa-gesa | Saat akhirnya bertemu atau mendengar kabar tentang Rath Modar langsung |
+| Semua | Sisik perunggu Runara — tepinya tumpul dimakan usia | Dewan Naga (Ch.14, II.2 — Jaminan Runara) |
 
 ## CATATAN DM — FACTION FRACTURE SEEDS (Clifftop Observatory)
 

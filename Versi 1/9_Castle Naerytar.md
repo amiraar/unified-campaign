@@ -15,6 +15,8 @@ Ini adalah titik akhir jalur yang sudah dilacak sejak Seagrow Caves — CROWN-7,
 
 **Tone benchmark chapter ini:** Politik rawa — aliansi yang rapuh, kesetiaan yang dibeli bukan diperoleh, dan kesempatan nyata bagi party untuk memenangkan pertempuran ini tanpa menghabisi semua orang, kalau mereka cukup jeli membaca siapa membenci siapa.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* sumber merancang kastil ini untuk 4 karakter level 5; party ini 5 orang di level 6. **Tambah sekitar 50% musuh biasa (minimal +1 per kelompok).** Faksi yang bisa dibujuk (lizardfolk, bullywug, dst.) tidak berubah jumlahnya — yang naik cuma kelompok yang benar-benar bertarung.
+
 ---
 
 # BAGIAN I — PERJALANAN LEWAT RAWA

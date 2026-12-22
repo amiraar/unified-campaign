@@ -90,7 +90,7 @@ Tragic Trigger (Duel Cyanwrath di Greenest): Cyanwrath kasih waktu buat berdoa �
 
 Arc Singkat:
 - Stormwreck: Runara nge-test leadership tanpa bilang dia lagi di-test. Zombie crisis dan Sparkrender = alat ukur disiplin.
-- Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan. Akses ke struktur militer didapat lewat tindakan, bukan status.
+- Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan. (Thundertree = desa asal keluarga Fighter menurut lembar karakter resmi Stormwreck; mereka mengungsi saat Mount Hotenow meletus 30 tahun lalu. Yang "struktural" adalah kehancuran kedua, setahun lalu, atas pondok-pondok yang dibangun ulang — Versi 1 Ch.5.) Akses ke struktur militer didapat lewat tindakan, bukan status.
 - Greenest: TRAGIC TRIGGER. Menang/kalah < keputusan yang dibuat sebelum duel dimulai.
 - Tyranny Endgame: Military leader Lords' Alliance — dengan atau tanpa beban keputusan Greenest.
 
@@ -447,6 +447,31 @@ Level | Event                                          | Lokasi
 15+   | Well of Dragons — Kembalinya Sang Ratu           | Versi 1 Ch.17 — akhir campaign
 
 Catatan: Arc Tyranny terbagi dua babak besar — Hoard of the Dragon Queen (Ch.5-10, level 3-8, berpusat di Cult of the Dragon dan pengumpulan harta) dan Rise of Tiamat (Ch.11-17, level 9-15+, berpusat di Council of Waterdeep dan perlombaan menghentikan kembalinya Sang Ratu). Beri jeda naratif nyata di antara keduanya (akhir Ch.10) — rujuk catatan "Transisi Babak" di file chapter tersebut.
+
+PENYESUAIAN ENCOUNTER — PARTY 5 ORANG, LEVEL DI ATAS DESAIN SUMBER
+Masalahnya: Tyranny of Dragons dirancang untuk 4 karakter yang mulai di level 1 (Campaign Overview). Party ini 5 orang dan tiba di Greenest di level 3, karena Stormwreck sudah memberi dua level. Selisihnya +2 di awal Hoard of the Dragon Queen, lalu menyempit sampai 0–1 di Rise of Tiamat. Kalau statblok dan jumlah musuh dari sumber dipakai mentah, Ch.5–7 jadi jauh lebih ringan dari nada "eskalasi" yang diminta file chapter.
+
+Alat resminya dari sumber sendiri: "If your group is larger or smaller, you can adjust the adventure's difficulty by adjusting the number of enemies in each encounter" (Campaign Overview). Sumber juga memberi contoh per encounter: kuil Cyanwrath di Dragon Hatchery, "add one more berserker for each additional character" di atas empat.
+
+Hitungan di bawah memakai ambang XP per karakter dari Dungeon Master's Guide (kolom Medium: L1 50, L2 100, L3 150, L4 250, L5 500, L6 600, L7 750). Rasio = (5 × ambang level party) ÷ (4 × ambang level desain sumber).
+
+Chapter                | Level desain sumber (4 PC) | Level party (5 PC) | Rasio anggaran     | Penyesuaian
+Ch.5 Greenest          | 1                          | 3                  | 200 → 750 (×3,75)  | Gandakan jumlah minion tiap kelompok
+Ch.6 Raiders' Camp     | 2                          | 4                  | 400 → 1.250 (×3,1) | Gandakan (hanya untuk pertarungan yang benar-benar terjadi)
+Ch.7 Dragon Hatchery   | 3                          | 5 (4 kalau ditunda)| 600 → 2.500 (×4,2) / 1.250 (×2,1) | Gandakan; kalau party masih level 4, ×1,5
+Ch.8 On the Road       | 4                          | 5                  | 1.000 → 2.500 (×2,5) | ×1,5
+Ch.9 Castle Naerytar   | 5                          | 6                  | 2.000 → 3.000 (×1,5) | +50% (minimal +1 per kelompok)
+Ch.10 Hunting Lodge    | 6                          | 7                  | 2.400 → 3.750 (×1,6) | +50% (minimal +1 per kelompok)
+Ch.10 Skyreach Castle  | 7                          | 7–8                | 3.000 → 3.750+ (×1,25+) | +1 musuh per kelompok
+Ch.11–17 Rise of Tiamat| 8–15                       | selisih 0–1        | ±×1,25             | +1 musuh per kelompok (aturan PC kelima). Ch.16: party satu level DI BAWAH sumber — jangan tambah.
+
+Kenapa "gandakan" dan bukan "kalikan 3,75": pengali jumlah musuh di DMG (3–6 musuh ×2, 7–10 ×2,5, 11–14 ×3, 15+ ×4) membuat kesulitan naik lebih cepat dari jumlah musuhnya. Contoh satu kelompok penjarah Greenest (1d6 kobold + 1d4 kultis, rata-rata 6 makhluk × 25 XP = 150, × pengali 2 = 300): itu Hard untuk 4 PC level 1. Digandakan jadi 12 makhluk: 300 × pengali 3 = 900, di antara Medium (750) dan Hard (1.125) untuk 5 PC level 3. Dilipat tiga (18 makhluk: 450 × 4 = 1.800) sudah nyaris Deadly (2.000). Jadi berhenti di dua kali.
+
+Aturan pakai:
+- Tambah JUMLAH, jangan ubah statblok. Musuh bernama (Cyanwrath, Mondath, Rezmir, Pharblex, Talis, Blagothkus, dst.) tetap statblok sumber; kesulitannya dinaikkan lewat pengawal tambahan.
+- Jangan skalakan encounter yang dirancang untuk dihindari atau tidak dimenangkan lewat pertarungan: Lennithon (Ch.5), duel Cyanwrath (Ch.5, sudah ditulis untuk level 3), Grup B di kuil Chauntea (Ch.5), dan semua jalur negosiasi/infiltrasi.
+- Kalau group initiative dan static damage (Combat Speed Protocol) dipakai, jumlah minion yang digandakan tidak menambah waktu main secara berarti.
+- Level progression di atas memakai milestone, jadi musuh tambahan tidak mengubah jadwal naik level.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -641,7 +641,7 @@ Varnoth menemui salah satu pemain di perpustakaan malam itu, atau di tepi kuil.
 ---
 
 **Cleric:**
-> "Getaran sangat rendah di tulang dada. Bukan sakit — lebih seperti lonceng sangat besar berhenti berdentang di suatu tempat yang sangat jauh. Bukan suara yang kamu dengar. Sesuatu yang kamu rasakan di tulangmu. Terasa seperti undangan. Ke mana, kamu tidak tahu. Tapi ada arah. Barat."
+> "Getaran sangat rendah di tulang dada. Bukan sakit — lebih seperti lonceng sangat besar berhenti berdentang di suatu tempat yang sangat jauh. Bukan suara yang kamu dengar. Sesuatu yang kamu rasakan di tulangmu. Terasa seperti undangan. Ke mana, kamu tidak tahu. Tapi ada arah. Tenggara — melewati laut, jauh ke pedalaman."
 
 ---
 
@@ -679,7 +679,7 @@ Varnoth menemui salah satu pemain di perpustakaan malam itu, atau di tepi kuil.
 
 **Untuk Rogue:** CROWN-7 sudah ada dari Seagrow Caves. Chapter ini sendiri tidak punya benang kultus baru — ini murni personal (Aleitha/Brastos). Di Chapter 4 (Clifftop Observatory, area D4), benang kultus muncul lagi lewat jalur berbeda: bukan kode CROWN-7, tapi catatan Rath Modar yang jadi milik Wizard. Ketika Rogue atau Wizard mengenali koneksinya, jangan umumkan — biarkan mereka yang menghubungkan.
 
-**Untuk Cleric:** Mimpi tentang undangan ke "barat" adalah foreshadowing Tyranny of Dragons. Greenest ada di barat daratan — ini tidak perlu dijelaskan sekarang.
+**Untuk Cleric:** Mimpi tentang undangan ke "tenggara" adalah foreshadowing Tyranny of Dragons. Dari Stormwreck, Greenest ada jauh di tenggara — di pedalaman, lewat Baldur's Gate lalu ke timur di Uldoon Trail (Ch.5). Ini juga menyambung ke tujuan pribadi resmi Cleric (lembar karakter: malapetaka yang ingin dicegah dewanya): bayangan kematian yang dibereskan di chapter ini cuma gejala, dan malapetakanya sendiri ada di daratan. Tidak perlu dijelaskan sekarang.
 
 **Untuk Wizard:** Nama *Rath Modar* pertama kali muncul di Chapter 4, area D4. Pertemuan itu — saat Wizard mengenali tulisan tangan rekannya — adalah personal confrontation, bukan "NPC baru."
 

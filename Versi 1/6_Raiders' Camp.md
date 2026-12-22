@@ -15,6 +15,8 @@ Chapter ini beda ritme dari Greenest. Greenest itu darurat dan reaktif — kalia
 
 **Tone benchmark chapter ini:** *House of the Dragon* — semua orang di kamp ini, bahkan yang lemah, punya alasan mereka sendiri untuk berada di sana. Tidak ada yang murni jahat karena senang jahat.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* sumber merancang chapter ini untuk 4 karakter level 2; party ini 5 orang di level 4. Kalau penyamaran gagal dan pertarungan terjadi, **gandakan jumlah musuh biasa**. Musuh bernama tetap statblok sumber. Jalur infiltrasi dan negosiasi tidak perlu disesuaikan.
+
 ---
 
 # BAGIAN I — PAGI SETELAH GREENEST
@@ -280,7 +282,7 @@ Leosin butuh beberapa hari untuk pulih, dan dia punya rencananya sendiri (Ch.7: 
 |---|---|---|---|---|
 | Nesim Waladra | Human, biksu terluka | Greenest | Friendly | Personal Anchor Wizard |
 | Corwin | Human, tawanan | Kamp Penjarah | Friendly (tulus) | Guest Right Dilemma — Tragic Trigger Paladin |
-| Leosin Erlanthar | Human, biksu | Kamp Penjarah (tawanan) | Friendly (keras kepala) | Sumber info utama arc kultus |
+| Leosin Erlanthar | Half-elf, biksu | Kamp Penjarah (tawanan) | Friendly (keras kepala) | Sumber info utama arc kultus |
 | Frulam Mondath | Human, komandan kultus | Kamp Penjarah | Hostile, kalkulatif | Interogasi jika party tertangkap |
 | Rezmir | Half-black dragon | Kamp Penjarah (tenda utama) | Hostile (belum tampil langsung) | Keheningan taktis berlanjut sampai Ch.7 (dia sengaja tidak tampil di sana) — tampil penuh di Ch.8-9 |
 | Langdedrosa Cyanwrath | Half-blue dragon | Kamp Penjarah | Hostile + kehormatan | Mengenali karakter yang berduel dengannya otomatis |

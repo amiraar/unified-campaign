@@ -275,6 +275,8 @@ Gudang kecil, sprout yang bekerja. Dan di antara keranjang-keranjang spora dan t
 
 *DM: Jangan jelaskan lebih. Jangan ada NPC yang mengklarifikasi. Simpan koneksi CROWN-7 ke Chapter 4 dan Tyranny of Dragons. Ini adalah benang yang ditanam sekarang, ditarik nanti.*
 
+> *Catatan DM — "transit point utara":* "utara" di sini label internal jaringan kultus, dihitung dari pusat operasi mereka di Greenfields — dokumen kultus di daratan memakai arah yang sama ("delivery ke utara", Ch.5; "dikirim ke utara menuju Naerytar", Ch.7). Dari Stormwreck, Naerytar justru ada di selatan. Kalau pemain menebak arah dari posisi pulau dan bingung, jangan koreksi: ketidakcocokan itu sendiri petunjuk bahwa jaringan ini dikendalikan dari daratan.
+
 **Stirge Encounter:**
 
 *Catatan DM: Enam stirge identik — kandidat bagus untuk Combat Speed Protocol (System Instructions Section 23.3): group initiative dan static damage biar encounter ini nggak macet.*

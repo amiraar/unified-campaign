@@ -15,6 +15,8 @@ Chapter ini adalah dungeon crawl klasik — tapi jangan biarkan itu berarti "cum
 
 **Tone benchmark chapter ini:** Ketegangan dungeon horor kecil — bau darah lama, bau busuk daging simpanan, kegelapan yang menyembunyikan jebakan sungguhan. Bukan epic. Klaustrofobik.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12):* sumber merancang chapter ini untuk 4 karakter level 3; party ini 5 orang di level 5 (atau 4 kalau level 5 ditunda dari Ch.6). Level 5: **gandakan jumlah musuh biasa**. Level 4: **×1,5**. Di kuil Cyanwrath, aturan sumber (+1 berserker untuk karakter kelima) sudah tertulis — terapkan dulu, lalu skala level di atasnya.
+
 ---
 
 ## BAGIAN I — TAWARAN LEOSIN

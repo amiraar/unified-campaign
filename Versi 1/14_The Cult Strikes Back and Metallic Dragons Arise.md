@@ -135,6 +135,20 @@ Pelindung diam-diam keluarga Silmerhelve (termasuk Dala) di Waterdeep.
 
 > *Catatan DM:* Kalau Dala Silmerhelve diperlakukan buruk di Ch.11, ini adalah titik di mana konsekuensinya muncul — Nymmurh sudah tahu.
 
+### JAMINAN RUNARA (kalau party membawa sisik perunggu dari Ch.4)
+
+Runara tidak hadir. Dia naga perunggu dewasa, bukan purba (sumber Stormwreck, Ch.1), dan misinya sendiri adalah membantu orang keluar dari lingkaran kekerasan, bukan duduk di dewan perang. Dia juga tinggal di Dragon's Rest menjaga Aidron (Ch.4, Transisi). Yang bisa dibawa masuk adalah jaminannya.
+
+Kalau party menunjukkan sisik itu dan menceritakan apa yang mereka lakukan di Stormwreck (Aidron, myconid, kloster):
+
+> **Nymmurh:** *(mengambil sisik itu, membaliknya sekali)* "Sisik perunggu. Pemiliknya mempertaruhkan namanya untuk kalian." *(meletakkannya di depan Ileuthra)* "Itu bukan hal kecil di antara kami."
+
+**Efek:** satu tingkat perbaikan sikap untuk satu naga — default **Ileuthra**, karena dia justru meminta bukti bahwa party bisa dipercaya. Setara konsesi umum, bukan janji spesifik, dan tidak memakan bagian harta.
+
+**Tidak berlaku kalau:** party pernah menyakiti penghuni Dragon's Rest (Runara jadi hostile — sumber Stormwreck, Ch.1), atau party membocorkan wujud asli Runara (Ch.4, Faction Fracture Seeds — Harper). Kalau sisiknya hilang atau dijual tapi nama Runara disebut, tidak ada efek mekanis; Nymmurh hanya mencatat.
+
+> *Catatan DM:* Kalau pemain bertanya kenapa Runara tidak dimintai ikut perang, jawab lewat Nymmurh, satu kalimat: "Dewan ini untuk yang purba. Naga dari pulau itu sudah memilih jalannya sendiri." Jangan bawa Runara ke medan perang Ch.17 — misinya di sumber resmi adalah perdamaian, dan itu yang membuat jaminannya berharga.
+
 ### TAZMIKELLA (Naga Tembaga)
 
 Menyukai manusia, tapi punya trauma pencurian dari hartanya.
@@ -203,6 +217,8 @@ Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan ha
 | Otaaryliakkarnos | Silver, purba | Netral (unfriendly kalau ada dwarf) | Kembalikan kulit naga + permintaan maaf dwarf |
 | Nymmurh | Bronze, purba | Friendly | Tidak perlu, kecuali tersinggung |
 | Tazmikella | Copper, purba | Netral (cautious/unfriendly tergantung) | Kembalikan item ajaib curian + permintaan maaf |
+
+**Jaminan Runara (sisik perunggu, Ch.4):** +1 tingkat sikap untuk satu naga (default Ileuthra) — lihat II.2.
 
 ---
 

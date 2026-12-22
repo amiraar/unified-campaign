@@ -94,7 +94,7 @@ Di dalam kuil, lima Red Wizard berdiri di lima kapel (biru, putih, hijau, hitam,
 
 ---
 
-### BENANG STORMWRECK — BATERAI YANG DIKIRIM KE UTARA
+### BENANG STORMWRECK — BATERAI YANG DIKIRIM KE WELL OF DRAGONS
 
 *Ini payoff dari plot inti Stormwreck Isle. Baca ulang dulu: Fragmen Kultus #1 (Ch.2, B3), memo dan catatan rekan akademis Wizard di jurnal (Ch.4, D4), cap "SS" di buku catatan pengiriman (Ch.9), dan catatan pinggir Rath Modar (Ch.10).*
 

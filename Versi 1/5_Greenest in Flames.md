@@ -15,6 +15,8 @@ Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua cha
 
 **Tone benchmark chapter ini:** *House of the Dragon* Season 1 — semua orang sudah memilih pihak tanpa sadar. Tapi masih ada ruang untuk penebusan kecil di antara reruntuhan.
 
+> *Catatan DM — SKALA ENCOUNTER (System Instructions Section 12, "Penyesuaian Encounter"):* sumber merancang Greenest untuk 4 karakter level 1; party ini 5 orang di level 3. **Gandakan jumlah kobold/kultis** di tiap kelompok penjarah (perjalanan ke benteng, tepi sungai, sally port, pintu samping, kilang, Grup A dan C di kuil). Jangan ubah Lennithon (dia tidak dirancang untuk dikalahkan), duel Cyanwrath (sudah ditulis untuk level 3), atau Grup B di kuil (dirancang untuk dihindari). Dengan group initiative dan static damage, kelompok yang lebih besar tidak memperlambat malam ini.
+
 ---
 
 # BAGIAN I — JEMBATAN: DARI STORMWRECK KE ULDOON TRAIL
@@ -45,17 +47,21 @@ DM boleh mainkan perjalanan ini singkat — tiga atau empat scene kunci, bukan e
 
 Gerobak-gerobak kosong Sorel berhenti semalam di dekat reruntuhan sebuah desa di tepi Neverwinter Wood. Sorel menyebutnya **Thundertree** — pernah jadi desa kecil, sekarang cuma cerobong asap yang berdiri sendirian dan pondasi yang ditumbuhi ilalang.
 
+> *Catatan DM — ini desa asal keluarga Fighter* (lembar karakter resmi; lihat catatan Fighter di Prolog). Begitu Sorel menyebut nama itu, beri Fighter satu beat untuk bereaksi sebelum narasi lanjut. Kalau di Prolog pemain bilang Fighter tidak ingat apa-apa, ini pertama kalinya dia melihat tempat yang selama ini cuma ada di cerita orang tuanya.
+
 > *DM membaca:*
 >
-> "Reruntuhannya tidak acak. Kamu sudah cukup lama hidup di dekat kayu dan batu untuk tahu bedanya kebakaran biasa dengan sesuatu yang direncanakan. Dinding-dinding yang roboh, robohnya ke arah yang sama. Sumur di tengah desa ditutup dengan batu — bukan runtuh, **ditutup**, rapi, seolah seseorang tidak ingin sesuatu di bawah sana ditemukan."
+> "Ada dua lapis kehancuran di sini. Lapis lama: abu yang sudah membatu di sela batu, pondasi yang ditelan ilalang dan akar — sisa letusan gunung tiga puluh tahun lalu. Lapis baru: pondok-pondok kayu yang dibangun di atas pondasi lama itu, dan semuanya roboh."
+>
+> "Lapis baru inilah yang tidak acak. Kamu sudah cukup lama hidup di dekat kayu dan batu untuk tahu bedanya kebakaran biasa dengan sesuatu yang direncanakan. Dinding-dinding yang roboh, robohnya ke arah yang sama. Sumur di tengah desa ditutup dengan batu — bukan runtuh, **ditutup**, rapi, seolah seseorang tidak ingin sesuatu di bawah sana ditemukan."
 
 **Fighter Spotlight (seed untuk arc):** Fighter — dengan latar belakang tukang kayu/struktur — adalah satu-satunya yang bisa membaca pola ini secara instingtif tanpa perlu ability check formal. DM deskripsikan lewat mata Fighter dulu sebelum karakter lain diberi kesempatan Investigation (DC 13) untuk melihat hal yang sama.
 
-> *Catatan DM:* Ini adalah benih untuk Pilar 2 (Fighter). "Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan." Jangan jelaskan siapa pelakunya. Cukup tanam pola: kehancuran ini punya **arsitektur**, bukan amukan acak. Pola yang sama akan muncul lagi di Greenest — dan saat itu, Fighter-lah yang akan mengenali kesamaannya duluan.
+> *Catatan DM:* Ini adalah benih untuk Pilar 2 (Fighter). "Jembatan: Kehancuran Thundertree = struktural, bukan kebetulan." Jangan jelaskan siapa pelakunya. Cukup tanam pola: kehancuran ini punya **arsitektur**, bukan amukan acak. Pola yang sama akan muncul lagi di Greenest — dan saat itu, Fighter-lah yang akan mengenali kesamaannya duluan. Bedakan dua lapisnya: letusan Hotenow tiga puluh tahun lalu adalah bencana alam yang membuat keluarga Fighter mengungsi; kehancuran setahun lalu yang **direncanakan**. Tragic Trigger Fighter ("takut mengulang tragedi Thundertree", System Instructions) berakar di keduanya — kehilangan rumah, lalu sadar bahwa kehilangan kedua itu disengaja.
 
 Sorel, saat ditanya, hanya mengangkat bahu.
 
-> **Sorel:** "Naga datang. Orang lari atau mati. Sudah setahun lalu. Nggak ada yang balik buat bangun ulang — nggak ada alasan bagus untuk tinggal di tempat yang naganya masih bisa balik."
+> **Sorel:** "Waktu gunung meletus, semua orang lari. Itu tiga puluh tahun lalu. Belakangan beberapa keluarga balik — penebang, pemburu — bikin pondok di atas puing." *(mengangkat bahu lagi)* "Setahun lalu naga datang. Orang lari atau mati. Kali ini nggak ada yang balik buat bangun ulang — nggak ada alasan bagus untuk tinggal di tempat yang naganya masih bisa balik."
 
 Dia tidak tahu lebih dari itu.
 
@@ -305,7 +311,7 @@ Apapun keputusan Cleric — pakai simbol kultus atau tidak — catat itu. Ini pe
 
 *DM: Ini bukan misi yang bisa diselesaikan malam ini — ini benih yang harus tertanam, tidak lebih, agar Chapter 6 (Raider's Camp) punya bobot begitu Nesim muncul.*
 
-Di tengah kekacauan, seorang biksu setengah-elf yang selamat dari pertempuran menyebutkan nama sekilas ke siapapun yang bertanya soal orang-orang asing di kota selain warga: seorang biksu lain, **Leosin Erlanthar**, sempat terlihat malam itu — bicara dengan beberapa kultis dengan cara yang terlalu tenang untuk seseorang yang seharusnya ketakutan. Lalu dia menghilang di tengah kekacauan mundurnya penjarah.
+Di tengah kekacauan, seorang warga yang selamat dari pertempuran menyebutkan nama sekilas ke siapapun yang bertanya soal orang-orang asing di kota selain warga: seorang biksu setengah-elf, **Leosin Erlanthar**, sempat terlihat malam itu — bicara dengan beberapa kultis dengan cara yang terlalu tenang untuk seseorang yang seharusnya ketakutan. Lalu dia menghilang di tengah kekacauan mundurnya penjarah.
 
 > *DM: Jangan konfirmasi apapun soal Leosin di sini. Cukup biarkan namanya disebut sekali, tanpa penjelasan — sebagai benang yang menggantung. Rekan-rekannya sendiri baru muncul besok pagi, setelah Greenest tenang (lihat Bagian V dan pembuka Chapter 6).*
 
@@ -451,7 +457,7 @@ Party bersiap menuju **Kamp Penjarah** — Raider's Camp.
 | Linan & Cuth Swift | Commoner | Greenest | Friendly | Keluarga yang diselamatkan di misi pembuka |
 | Tarbaw Nighthill | Human, Gubernur | Greenest Keep | Friendly (terdesak) | Personal Anchor Paladin |
 | Escobert the Red | Dwarf, Castellan | Greenest Keep | Pragmatis, Friendly | Egg Protocol momen #1 — utilitas terowongan |
-| Leosin Erlanthar | Human, biksu menyamar | Hilang sejak malam serangan | — | Tidak ditemukan di Greenest — benang menggantung untuk Chapter 6 |
+| Leosin Erlanthar | Half-elf, biksu menyamar | Hilang sejak malam serangan | — | Tidak ditemukan di Greenest — benang menggantung untuk Chapter 6 |
 | Eadyan Falconmoon | Half-elf, pendeta Chauntea | Kuil Chauntea | Friendly | Kepala dingin, memimpin evakuasi |
 | Frulam Mondath | Human, komandan kultus | Greenest (jarak jauh) | Hostile | Baru terlihat dari jauh; interaksi langsung nanti |
 | Langdedrosa Cyanwrath | Half-blue-dragon | Greenest | Hostile + Kode Kehormatan | Duel satu-lawan-satu; selamat kalau kalah |
