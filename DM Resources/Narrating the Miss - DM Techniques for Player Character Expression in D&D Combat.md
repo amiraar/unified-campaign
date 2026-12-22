@@ -58,7 +58,7 @@ Why it works. Failure becomes character-revealing and tension-building rather th
 
 ### Technique 5: Class-flavor prompts ("how does your rage look?")
 
-Description. Prompts that ask players to define the sensory/emotional signature of a class feature — e.g., barbarian rage as hot fury, cold precision, or a boxer's hype-up (D&D Beyond and EN World "Barbarian, Why Do You Rage?" threads). Applies equally to a monk's ki, a paladin's smite glow, a warlock's patron manifestation, etc.
+Description. Prompts that ask players to define the sensory/emotional signature of a class feature — e.g., barbarian rage as hot fury, cold precision, or a boxer's hype-up (D&D Beyond and EN World "Barbarian, Why Do You Rage?" threads). Applies equally to a monk's Focus Points (called ki in 2014), a paladin's smite glow, a warlock's patron manifestation, etc.
 
 Why it works. Turns a mechanical toggle into an identity marker. Best deployed at first use in a campaign, then referenced consistently rather than re-prompted every round.
 
@@ -89,7 +89,7 @@ Stage 1 — Start small (next 1–2 sessions). Adopt HDYWTDT for boss/miniboss k
 
 Stage 2 — Add player-narrated defense with a hard trigger. Introduce "how do you avoid that?" but only after 2+ consecutive misses on one PC, or a boss's big whiffed attack, and at most once per round. Pre-brief the table: "Sometimes when you dodge something dramatic, I'll ask you to describe it — totally fine to pass or have me do it."
 
-Stage 3 — Layer in spell flavor and fail-forward on signature moments (first casts, crit-fails), plus a one-time class-flavor prompt per PC ("show me what your rage/smite/ki looks like") that you then reuse.
+Stage 3 — Layer in spell flavor and fail-forward on signature moments (first casts, crit-fails), plus a one-time class-flavor prompt per PC ("show me what your rage/smite/focus looks like") that you then reuse.
 
 Stage 4 — Upgrade the DM side. Build one action-oriented boss with Position/Escape/Explode villain actions to raise the theatrical ceiling, and use HP-shifting to engineer satisfying finishing blows for players who have been unlucky.
 

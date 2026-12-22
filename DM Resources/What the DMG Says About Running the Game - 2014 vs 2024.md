@@ -50,6 +50,10 @@ It also suggests atmosphere tools (music, lighting, miniatures), with the caveat
 
 Before the game, discuss with the players the experience everyone wants, and the topics, themes, and behavior that might spoil someone's enjoyment. "Respect for the Players" (p. 16) and "Respect for the DM" (p. 18) set mutual expectations: players get a fair game tailored to them, and the DM gets to direct the campaign (with player input), arbitrate the rules, and settle arguments.
 
+### Hidden or visible dice (Chapter 1, p. 16)
+
+The book leaves this to the DM. "Hidden Die Rolls" allows secretly changing a result now and then, with a warning not to do it often or let the players find out. "Visible Die Rolls" is the open alternative, which shows the DM is impartial. **This campaign deliberately chooses the stricter option:** no secret fudging (System Instructions Sections 23.4 and 24.1).
+
 ### Narration techniques (Chapter 2, "Narration", p. 26)
 
 * **Lead by example:** narrate with energy, and fold the players' descriptions of their actions into your narration of the results.

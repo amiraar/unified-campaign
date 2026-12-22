@@ -78,7 +78,7 @@ The most-repeated concrete combat-speed tips, consistent across Sly Flourish and
 - **Side initiative or go-around-the-table** for smaller skirmishes; let players choose their own order within their side ("initiative swap").
 - **Show initiative openly** and tell players when they're "on deck" so they plan ahead; consider a soft turn timer (dawdle too long and you Dodge).
 - **Theater of the mind** for quick fights; save the gridded battlemap for big set-pieces.
-- **Don't run every fight to zero HP** — have monsters flee, surrender, or change tactics; give bosses lair actions and "lightning rods" to showcase player abilities.
+- **Don't run every fight to zero HP** — have monsters flee, surrender, or change tactics; give bosses extra beats outside their own turn and "lightning rods" to showcase player abilities. *(2024 rules: the 2024 Monster Manual no longer has Lair Actions; many legendary monsters instead get one more Legendary Action use per round while in their lair, e.g., Adult Blue Dragon 3 → 4.)*
 - **The "5-second rule" for disputes:** the DM makes the final call in the moment and you look it up on a break — agreed at session zero to prevent mid-combat rules arguments.
 
 ### 5. NPC Voice and Characterization
@@ -132,7 +132,7 @@ The most-repeated concrete combat-speed tips, consistent across Sly Flourish and
 ### 11. Fudging Dice — Where Reddit Diverges from Older Official Advice
 
 This is the clearest example of community wisdom adding nuance to (and often contradicting) legacy published advice:
-- **Older/published guidance** endorsed occasional secret fudging behind the screen to protect pacing, story, or prevent an anticlimactic bad-luck TPK. Some pros (and Critical Role's culture) remain permissive; the pro-fudge argument is that it's a skill deployed rarely to serve the story.
+- **Older/published guidance** endorsed occasional secret fudging behind the screen to protect pacing, story, or prevent an anticlimactic bad-luck TPK. Some pros (and Critical Role's culture) remain permissive; the pro-fudge argument is that it's a skill deployed rarely to serve the story. This is not only old advice: the 2024 DMG (p. 16, "Hidden Die Rolls") still allows an occasional secret change, and describes rolling in the open as the alternative ("Visible Die Rolls"). *(This campaign's rule is stricter: no secret fudging, System Instructions Sections 23.4 and 24.1.)*
 - **Current Reddit consensus (r/DMAcademy, r/dndnext) skews strongly anti-fudging / pro-transparency.** Arguments: fudging removes stakes and agency; "if the dice don't matter, why roll them?"; players can sense it and it erodes trust. Many DMs deliberately **roll in the open**.
 - **The convergent middle ground:** you can't "fudge" during prep (anything goes before it hits the table); rolling to see what happens isn't fudging; the thing most agree is a problem is *changing the game during the game*. A popular upvoted alternative to secret fudging is to **give the player the choice** ("take the hit and drop, or your shield breaks absorbing it") — putting the decision in the player's hands rather than overriding the die secretly.
 
