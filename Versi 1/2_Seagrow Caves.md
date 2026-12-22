@@ -407,7 +407,7 @@ Begitu Enok selesai menyampaikan Rapport Spore soal kristal yang tersumbat, dia 
 
 > "—seekor ular api muncul. Kecil untuk ukuran api, besar untuk ukuran masalah yang kamu tidak perlu tambah hari ini. Matanya kuning seperti lilin. Dan dia melihat kalian seperti orang melihat kayu."
 
-**Fire Snake:**
+**Fire Snake:** *(stat block 2024: Salamander Fire Snake, CR 1 — 27 HP, AC 14)*
 
 *Ini adalah combat singkat dan intensif. DM mainkan dengan cepat — ini bukan boss, ini adalah konsekuensi yang logis dari membuka segel yang menutup portal elemental.*
 

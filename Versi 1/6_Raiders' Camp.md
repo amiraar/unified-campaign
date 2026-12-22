@@ -91,7 +91,7 @@ Kalau party sudah diberi tahu lokasi garda belakang oleh para tertinggal, mereka
 
 > *DM (kalau Fighter yang mengamati):* "Ini bukan tempat orang kebetulan berhenti. Celah ini dipilih — sudut pandangnya, jarak lemparnya, arah mundur kalau kalah. Seseorang yang tahu apa yang mereka lakukan yang menyiapkan ini."
 
-Garda belakang terdiri dari satu veteran, enam kultis, dua acolyte — bersembunyi di bebatuan 12-15 kaki di atas jalur. Kalau party berjalan masuk ke jebakan tanpa curiga, kultis menjatuhkan batu-batu besar (DC 11 Dex save, 2d12 bludgeoning, setengah kalau berhasil) sebagai pembuka penyergapan, lalu menyerang jarak jauh. Karakter yang surprised roll Initiative dengan Disadvantage (aturan Surprise 2024 — nggak ada "surprise round").
+Garda belakang terdiri dari satu veteran (stat block 2024: Warrior Veteran), enam kultis (Cultist), dua acolyte (Priest Acolyte) — bersembunyi di bebatuan 12-15 kaki di atas jalur. Kalau party berjalan masuk ke jebakan tanpa curiga, kultis menjatuhkan batu-batu besar (DC 11 Dex save, 2d12 bludgeoning, setengah kalau berhasil) sebagai pembuka penyergapan, lalu menyerang jarak jauh. Karakter yang surprised roll Initiative dengan Disadvantage (aturan Surprise 2024 — beda dari 2014, di mana makhluk yang surprised nggak bisa bergerak/beraksi di giliran pertamanya).
 
 Kalau tertangkap dan ditanyai (butuh DC 20 Intimidation — mereka jauh lebih terlatih dari para tertinggal), mereka mengaku sebagai inisiat Cult of the Dragon dan mengonfirmasi ketiga nama pemimpin, dan bahwa Greenest diserang untuk mengumpulkan harta bagi para naga.
 

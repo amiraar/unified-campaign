@@ -59,7 +59,7 @@ Dia sudah lama bermimpi ada pahlawan yang cukup kuat mengalahkan naga itu — ta
 
 Turun dari desa, udara berubah lagi — dari dingin terbuka jadi dingin yang terperangkap, memantul di antara dinding es yang menyimpan gema terlalu lama. Gua di bawah desa adalah wilayah Arauthator dan para pelayannya — kobold (dibawa paksa generasi lalu), ice toad (diplomatik, dipimpin **Marfulb** yang sangat cerdas dan mengurus seluruh logistik gunung es), dan ice troll (kasar, cuma setia pada siapa yang menang).
 
-*Catatan DM: Ice troll punya Regeneration — rujuk System Instructions Section 26.4. Kalau party nggak bawa damage fire/acid ke gua es ini, treat dia sebagai ancaman yang harus dihindari/diusir, bukan dibunuh habis.*
+*Catatan DM: Ice troll = stat block Troll 2024 + immunity ke damage Cold (sesuai buku sumber). Regeneration-nya 15 HP per giliran, mati satu giliran kalau kena fire/acid — rujuk System Instructions Section 26.4. Kalau party nggak bawa damage fire/acid ke gua es ini, treat dia sebagai ancaman yang harus dihindari/diusir, bukan dibunuh habis.*
 
 **Maccath the Crimson** ditemukan di sebuah tenda aneh di tengah gua — tawanan yang, meski disekap, terobsesi menyelesaikan terjemahan tulisan sihir curian Arauthator dari Hosttower of the Arcane. Dia menawarkan kesepakatan: dia tidak akan pergi tanpa membawa properti Arcane Brotherhood yang bisa diselamatkan.
 
@@ -131,10 +131,10 @@ Dengan Arauthator dikalahkan atau diusir, dan Maccath (serta mungkin Marfulb) di
 |---|---|---|---|
 | Kapten Lerustah | Human | Friendly | Kapten Frostskimmr |
 | Barking Seal | Ice Hunter, kepala suku | Hostile (defensif) | Bicara demi melindungi sukunya |
-| Bonecarver | Ice Hunter, dukun | Hostile → Netral | Bisa dibujuk, kunci ke gua es |
+| Bonecarver | Ice Hunter, dukun | Hostile → Indifferent | Bisa dibujuk, kunci ke gua es |
 | Orcaheart | Ice Hunter, juara desa | Hostile (duel) | Dibantu curang oleh Bonecarver |
-| Maccath the Crimson | Tiefling, Arcane Brotherhood | Netral, tawanan | Sumber info Draakhorn |
-| Marfulb | Ice toad, pemimpin | Netral, bisa dibujuk | Penjaga arsip empat dekade |
+| Maccath the Crimson | Tiefling, Arcane Brotherhood | Indifferent, tawanan | Sumber info Draakhorn |
+| Marfulb | Ice toad, pemimpin | Indifferent, bisa dibujuk | Penjaga arsip empat dekade |
 | Arauthator | Adult white dragon | Hostile | Kabur di HP rendah menghadapi 3+ musuh |
 
 ---

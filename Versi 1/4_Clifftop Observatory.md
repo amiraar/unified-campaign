@@ -149,7 +149,7 @@ Chapter ini adalah klimaks arc Stormwreck Isle. Bukan karena pertarungannya pali
 - Kobold (Mek dan Minn) bertarung sendiri dengan 2 stirge sisa
 - Jika pemain membantu kobold aktif → kobold menjadi friendly setelah combat
 - Jika pemain menyerang kobold juga → kobold menjadi hostile setelah stirge mati
-- Jika pemain abaikan kobold → kobold survive dengan susah payah, attitude netral
+- Jika pemain abaikan kobold → kobold survive dengan susah payah, attitude Indifferent
 
 ---
 
@@ -491,10 +491,10 @@ Combat dimulai.
 
 *Sparkrender menggunakan Breath Weapon di ronde pertama dan setiap kali available. Catat karakter dengan Passive Perception tertinggi — DM gunakan karakter itu sebagai "kamera" untuk deskripsi Legendary-level actions.*
 
-*Catatan DM: Fight ini (dan Ritual Encounter di Bagian IX) paling padat campuran attack roll/saving throw di seluruh kampanye — claw attack (attack roll, Sparkrender yang roll lawan AC party), Breath Weapon (saving throw, party yang roll lawan DC 12), dan Dragon Spirit Table di ritual (saving throw lagi). Rujuk System Instructions Section 26.3 kalau ketuker siapa yang roll di tengah fight.*
+*Catatan DM: Fight ini (dan Ritual Encounter di Bagian IX) paling padat campuran attack roll/saving throw di seluruh kampanye — serangan Rend (attack roll, Sparkrender yang roll lawan AC party; stat block 2024 Blue Dragon Wyrmling: Multiattack = dua Rend, tiap Rend +5 to hit, 1d10+3 slashing + 1d6 lightning; HP 65, AC 17), Breath Weapon (saving throw, party yang roll lawan DC 12), dan Dragon Spirit Table di ritual (saving throw lagi). Rujuk System Instructions Section 26.3 kalau ketuker siapa yang roll di tengah fight.*
 
 **Ronde 1:**
-> *(Sparkrender menarik napas — karakter Passive Perception tertinggi melihat tenggorokannya mulai bercahaya biru)* "Kalian memaksa ini sendiri!" *(Breath Weapon — Lightning Breath, DC 12 Dex, 4d8 lightning dalam garis 30 kaki)*
+> *(Sparkrender menarik napas — karakter Passive Perception tertinggi melihat tenggorokannya mulai bercahaya biru)* "Kalian memaksa ini sendiri!" *(Breath Weapon — Lightning Breath, Recharge 5, DC 12 Dex, 21 (6d6) lightning dalam garis 30 kaki × 5 kaki — stat block 2024 Blue Dragon Wyrmling; gagal save = full damage, berhasil = setengah)*
 
 **Ronde 2 — Internal Micro-Beat:**
 
@@ -509,7 +509,7 @@ Combat dimulai.
 | Paladin | "Sparkrender berbicara tentang haknya dan warisannya. Dan di balik amarah itu ada sesuatu yang kamu kenali: seseorang yang sangat yakin bahwa dunia berutang sesuatu kepadanya." |
 
 **Ronde 3:**
-> *(Jika Sparkrender terkena damage signifikan)* "Ini belum selesai! Aku sudah menghitung bertahun-tahun untuk ini!" *(Claw attack dengan disadvantage pada targetnya yang paling mengganggunya)*
+> *(Jika Sparkrender terkena damage signifikan)* "Ini belum selesai! Aku sudah menghitung bertahun-tahun untuk ini!" *(Rend attack dengan disadvantage pada targetnya yang paling mengganggunya)*
 
 **Ronde 4 — Internal Micro-Beat:**
 
@@ -621,7 +621,7 @@ Combat dimulai.
 - Tiga clasp besar menghubungkan rantai ke ring di lantai
 - Satu action = lepaskan satu clasp
 - Setelah tiga clasp terlepas: Aidron tidak restrained, tapi speed -10 feet sampai rantai dilepas (10 menit)
-- Aidron yang bebas bisa membantu combat: bite attack, claw attack, atau Repulsion Breath untuk push kobold yang ikut (Sparkrender imun terhadap lightning-nya sendiri)
+- Aidron yang bebas bisa membantu combat: Multiattack dua Rend (stat block 2024 Bronze Dragon Wyrmling, +5 to hit, 1d10+3 slashing — nggak ada Bite/Claw terpisah lagi), Lightning Breath (Recharge 5, DC 12 Dex, garis 40 kaki, 16 (3d10)), atau Repulsion Breath (DC 12 Str, cone 30 kaki, push 30 kaki + Prone) untuk push kobold yang ikut (Sparkrender imun terhadap lightning-nya sendiri)
 
 **Dragon Spirit Table — Roll d6 di akhir setiap ronde (Initiative 0):**
 

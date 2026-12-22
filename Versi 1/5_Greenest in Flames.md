@@ -203,7 +203,7 @@ Sekelompok kultis (2 kultis + 6 kobold) menggeledah tepi sungai mencari warga ya
 
 Malam harinya, penjarah mendobrak pintu samping benteng di sisi barat. Escobert menemukan mereka lebih dulu dan berlari membunyikan alarm.
 
-Dua pertarungan berurutan: pertama tiga acolyte + tiga kobold + satu ambush drake yang menjaga ruang siap di balik pintu; setelah direbut, pintunya rusak parah dan butuh **lima kali mending** (5 menit) untuk diperbaiki — atau NPC di benteng yang tahu cantrip itu bisa dipanggil. Sebelum perbaikan selesai, gelombang kedua (dua guard + tiga kultis + tiga kobold) menyerang. Barikade darurat bisa menahan mereka sampai perbaikan selesai, menghindari pertarungan kedua sepenuhnya.
+Dua pertarungan berurutan: pertama tiga acolyte (stat block 2024: Priest Acolyte) + tiga kobold (Kobold Warrior) + satu ambush drake yang menjaga ruang siap di balik pintu; setelah direbut, pintunya rusak parah dan butuh **lima kali mending** (5 menit) untuk diperbaiki — atau NPC di benteng yang tahu cantrip itu bisa dipanggil. Sebelum perbaikan selesai, gelombang kedua (dua guard + tiga kultis + tiga kobold) menyerang. Barikade darurat bisa menahan mereka sampai perbaikan selesai, menghindari pertarungan kedua sepenuhnya.
 
 **Reward:** XP standar.
 
@@ -432,8 +432,8 @@ Party bersiap menuju **Kamp Penjarah** — Raider's Camp.
 
 | NPC | Tipe | Lokasi | Sikap Awal | Catatan |
 |---|---|---|---|---|
-| Sorel | Human, pedagang karavan | Uldoon Trail | Netral | Tidak ikut campur, jadwal di atas segalanya |
-| Dalan | Human, pedagang Uldoon Trail | Pos dagang | Netral → Friendly | Personal Anchor Rogue — momen investasi #1 (utilitas) |
+| Sorel | Human, pedagang karavan | Uldoon Trail | Indifferent | Tidak ikut campur, jadwal di atas segalanya |
+| Dalan | Human, pedagang Uldoon Trail | Pos dagang | Indifferent → Friendly | Personal Anchor Rogue — momen investasi #1 (utilitas) |
 | Linan & Cuth Swift | Commoner | Greenest | Friendly | Keluarga yang diselamatkan di misi pembuka |
 | Tarbaw Nighthill | Human, Gubernur | Greenest Keep | Friendly (terdesak) | Personal Anchor Paladin |
 | Escobert the Red | Dwarf, Castellan | Greenest Keep | Pragmatis, Friendly | Egg Protocol momen #1 — utilitas terowongan |

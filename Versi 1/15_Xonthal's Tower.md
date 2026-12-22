@@ -44,7 +44,7 @@ Desa di tepi labirin pagar legendaris ini sudah lama menghindari menara — siap
 *Rujuk area-area berikut sebagai node yang bisa DM pilih urutan penyajiannya:*
 
 - **Kolam Chuul:** empat chuul menjaga permata garnet mengambang di tengah kolam gelap — bisa dialihkan 5 ronde dengan melempar item ajaib ke air.
-- **Padang Cyclops:** dua cyclops menawarkan "kontes" — lempar batu sejauh mungkin (lewat sihir, bukan kekuatan mentah) untuk memenangkan topaz tersembunyi di dalam batu yang mereka lempar.
+- **Padang Cyclops:** dua cyclops (stat block 2024: Cyclops Sentry) menawarkan "kontes" — lempar batu sejauh mungkin (lewat sihir, bukan kekuatan mentah) untuk memenangkan topaz tersembunyi di dalam batu yang mereka lempar.
 - **Taman Karnivora:** dua belas bunga karnivora (statistik otyugh, kecepatan 0) menjaga mutiara — menyerang bersamaan begitu satu diserang.
 - **Pagoda:** seorang "peracik teh" berjubah sutra sebenarnya **dao** yang menyamar — kettle-nya menyeduh racun mematikan, bukan teh. Permata jade tersembunyi di dalamnya.
 - **Galeri Patung:** baju zirah hidup menyerang berulang, bangkit lagi tiap kali dihancurkan — sesekali menjatuhkan bloodstone.
@@ -68,7 +68,7 @@ Menara ini menggunakan **lingkaran teleportasi**, bukan tangga — level satu ke
 
 **Ruang-ruang atas** dihuni kultis tradisionalis dracolich yang memburu Iskander — mereka bertarung untuk menangkapnya, bukan untuk membela menara. Beberapa ruangan berisi kerangka naga hitam yang dijadikan bahan penelitian dracolich mereka.
 
-**Observatorium:** **Jorgen Pawl** (mage, pemimpin tradisionalis) dan tiga cult fanatic menunggu di balkon — dia memegang **kunci jam pasir** yang dibutuhkan untuk mencapai dungeon di bawah menara.
+**Observatorium:** **Jorgen Pawl** (mage, pemimpin tradisionalis) dan tiga cult fanatic (stat block 2024: Cultist Fanatic) menunggu di balkon — dia memegang **kunci jam pasir** yang dibutuhkan untuk mencapai dungeon di bawah menara.
 
 ---
 
@@ -152,7 +152,7 @@ Para ahli di Waterdeep segera menemukan **mask itu palsu**. Ini menimbulkan kekh
 |---|---|---|---|
 | Iskander | Human, kultis pembelot | Friendly (sudah mati saat ditemukan) | Membawa mask palsu |
 | Jorgen Pawl | Human, dragonsoul/mage | Hostile | Pemimpin tradisionalis dracolich |
-| Taraz sang Adil | Efreeti terperangkap | Netral (licik) | Sebagian besar tawarannya bohong |
+| Taraz sang Adil | Efreeti terperangkap | Indifferent (licik) | Sebagian besar tawarannya bohong |
 | Lennithon | Adult blue dragon | Hostile | Musuh lama dari Greenest |
 
 ---

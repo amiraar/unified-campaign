@@ -56,7 +56,7 @@ Kompleks kuno ini dibangun mengelilingi **kolam ramalan** milik penyihir Dideriu
 
 **Ruang Sumur:** kemah depan mantan rombongan Varram — tiga troll dari sumur di bawah (terhubung ke air mancur di plaza luar) menyerang kalau party beristirahat di sini.
 
-*Catatan DM (Troll Regeneration, Section 26.4): Ketiga troll ini sembuh 10 HP di awal giliran masing-masing, immune sampai kena damage fire atau acid di ronde yang sama. Kalau party nggak bawa damage fire/acid, treat mereka sebagai ancaman yang harus dihindari/diusir — bukan dibunuh habis.*
+*Catatan DM (Troll Regeneration, Section 26.4): Ketiga troll ini (stat block Troll 2024) regain 15 HP di awal giliran masing-masing; kalau kena damage fire atau acid, Regeneration-nya nggak jalan di giliran troll itu berikutnya. Troll cuma mati kalau mulai giliran di 0 HP dan nggak regenerate. Kalau party nggak bawa damage fire/acid, treat mereka sebagai ancaman yang harus dihindari/diusir — bukan dibunuh habis.*
 
 **Ruang Tahta:** golem tanah liat yang meminta persembahan — siapapun yang meletakkan sesuatu lebih berharga dari cangkir tanah liat boleh lewat.
 
@@ -76,7 +76,7 @@ Ilda, kalau dipercaya, mengungkap: yuan-ti menghuni bagian terdalam kompleks; ko
 
 **Ruang Harta (bekas kamar Diderius):** dijaga tiga wraith + tiga specter — bangkit lagi 24 jam setelah dihancurkan (kecuali specter, yang permanen). Buku yang hilang, *Transubstantiality across Potentialities*, ditemukan terselip di antara tempat tidur dan dinding — kembalikan ke Ilda untuk membebaskannya.
 
-*Catatan DM: Wraith dan specter resisten ke sebagian besar damage fisik nonmagis dan immune ke necrotic/poison — rujuk System Instructions Section 26.2, sinyalkan itu lewat deskripsi begitu party mukul dan hasilnya kerasa aneh dangkal, jangan biarkan mereka nebak sendiri kenapa serangan biasa nggak mempan.*
+*Catatan DM: Wraith dan specter (stat block 2024) resisten ke damage Bludgeoning, Piercing, dan Slashing — TANPA pengecualian senjata magis, jadi senjata +1 pun tetap kena setengah — plus Acid, Cold, dan Fire (specter juga Lightning dan Thunder), dan immune ke Necrotic/Poison — rujuk System Instructions Section 26.2, sinyalkan itu lewat deskripsi begitu party mukul dan hasilnya kerasa aneh dangkal, jangan biarkan mereka nebak sendiri kenapa serangan biasa nggak mempan.*
 
 **Kolam Ramalan:** kosong — Varram baru saja selesai memakainya ketika yuan-ti menyerang dan menculiknya. Mengisinya kembali (lewat sluice dari Ruang Sumur, atau air suci) memicu cahaya hitam — siapapun yang menatap tanpa peringatan kena suggestion dipaksa menatap (DC 20 Wis save), berujung gila sementara.
 
@@ -84,7 +84,7 @@ Ilda, kalau dipercaya, mengungkap: yuan-ti menghuni bagian terdalam kompleks; ko
 
 > **Diderius:** *(suara kering, seperti membaca dari catatan yang sudah lama dihafal)* "Kunjungan ke ruang istirahat ini memerlukan alasan yang tercatat." *(beat)* "Sebutkan alasan kalian. Saya akan memutuskan apakah itu tercatat sebagai permintaan yang sah, atau sebagai pelanggaran."
 
-Kalau party sopan (di gerbang, atau langsung ke Diderius), dia mengungkap: yuan-ti membawa Varram lewat portal di dinding utara, dan membuka jalan itu — penjaga di baliknya surprised saat combat dimulai — mereka roll Initiative dengan Disadvantage (aturan Surprise 2024; nggak ada lagi "surprise round"). Kalau tidak sopan, Diderius memperingatkan sekali lagi sebelum menyerang kalau dipaksa lebih jauh.
+Kalau party sopan (di gerbang, atau langsung ke Diderius), dia mengungkap: yuan-ti membawa Varram lewat portal di dinding utara, dan membuka jalan itu — penjaga di baliknya surprised saat combat dimulai — mereka roll Initiative dengan Disadvantage (aturan Surprise 2024 — beda dari 2014, di mana makhluk yang surprised nggak bisa bergerak/beraksi di giliran pertamanya). Kalau tidak sopan, Diderius memperingatkan sekali lagi sebelum menyerang kalau dipaksa lebih jauh.
 
 ---
 
@@ -223,10 +223,10 @@ Raja Melandrach berterima kasih atas keberanian party — tapi begitu tahu putra
 
 | NPC | Tipe | Sikap | Catatan |
 |---|---|---|---|
-| Ilda | Ghost, netral baik | Netral, mudah tersinggung | Bisa dibebaskan dengan mengembalikan buku hilang |
-| Diderius | Mummy lord, netral | Netral, birokratis | Bisa membuka jalan kalau dihormati |
+| Ilda | Ghost, netral baik | Indifferent, mudah tersinggung | Bisa dibebaskan dengan mengembalikan buku hilang |
+| Diderius | Mummy lord, netral | Indifferent, birokratis | Bisa membuka jalan kalau dihormati |
 | Varram | Dwarf, wyrmspeaker putih | Hostile → Tawanan | Mask-nya sudah di Well of Dragons |
-| Galin | Elf, warden Altand | Netral, penuh rasa bersalah | Cermin gelap Guest Right Dilemma |
+| Galin | Elf, warden Altand | Indifferent, penuh rasa bersalah | Cermin gelap Guest Right Dilemma |
 | Neronvain | Elf, wyrmspeaker hijau | Hostile | Putra Raja Melandrach yang diasingkan |
 | Chuth | Adult green dragon | Hostile | Kabur di 50% HP, tidak mati demi harta |
 

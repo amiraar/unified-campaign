@@ -39,7 +39,7 @@ Kalau party berlama-lama di luar atau menjelajahi hutan, mereka berpapasan dua t
 
 **Kandang Anjing Naga (area 2):** dijaga **Trepsin**, troll berlengan empat penyembah Baphomet, pemburu besar fanatik. Dia meminta tanda pengenal kultus — kalau tidak diberikan, dia menyerang. Enam ambush drake di dalam menurut padanya. Altar mengerikan di belakang kandang (tombak babi hutan disusun tripod, bangkai hewan digantung di atasnya, mangkuk dilingkari rune darah) adalah persembahan untuk Baphomet.
 
-*Catatan DM (Troll Regeneration, Section 26.4): Trepsin (dan dua troll patroli di atas) sembuh 10 HP di awal gilirannya, immune sampai kena damage fire atau acid di ronde yang sama. Kalau party nggak bawa damage fire/acid, treat mereka sebagai ancaman yang harus dihindari/diusir — bukan dibunuh habis.*
+*Catatan DM (Troll Regeneration, Section 26.4): dua troll patroli di atas (stat block Troll 2024) regain 15 HP di awal gilirannya; kalau kena damage fire atau acid, Regeneration mereka nggak jalan di giliran berikutnya. Mereka cuma mati kalau mulai giliran di 0 HP dan nggak regenerate. Trepsin pakai sidebar "Four-Armed Troll" di buku sumber (Tyranny of Dragons, Hunting Lodge) — sidebar itu nggak ada di salinan teks repo ini, jadi cek buku aslinya buat angka Trepsin. Kalau party nggak bawa damage fire/acid, treat mereka sebagai ancaman yang harus dihindari/diusir — bukan dibunuh habis.*
 
 ---
 
@@ -56,7 +56,7 @@ Di dalam, pondok ini masih berusaha terasa seperti tempat singgah yang nyaman �
 - **Miresella**, wanita muda dari Baldur's Gate yang kebetulan menemukan operasi kultus. Terluka, ketakutan, tapi bersyukur diselamatkan.
 - **Brother Caemon**, pendeta Amaunator yang diperlakukan baik — Talis mencoba merayunya bergabung, atau menjadikannya korban ritual. Dia sendiri tidak yakin mana yang benar.
 
-**Aula Talis (16):** Talis, dua veteran (Maelgot, Sorvic), dan satu dragonclaw (Kusphia) menunggu di sini.
+**Aula Talis (16):** Talis, dua veteran (Maelgot, Sorvic — stat block 2024: Warrior Veteran), dan satu dragonclaw (Kusphia) menunggu di sini.
 
 > **Talis:** *(sopan, tapi jelas menilai)* "Selamat datang. Anggap kalian tamu saya. Mungkin kita bisa berbisnis."
 
@@ -120,7 +120,7 @@ Eon lalu, raksasa awan membangun benteng terbang ini untuk melawan bangsa naga d
 
 ## II.3 — KAMAR REZMIR
 
-Kalau dia selamat dari Naerytar, Rezmir ada di sini bersama dua guard drake setia. Permadani di depan pintu adalah **rug of smothering** yang menunggu korban.
+Kalau dia selamat dari Naerytar, Rezmir ada di sini bersama dua guard drake setia. Permadani di depan pintu adalah **rug of smothering** (stat block 2024: Animated Rug of Smothering) yang menunggu korban.
 
 Peti terkunci di mejanya menyimpan **Black Dragon Mask**, koleksi pribadi permata dan koin — dan **terikat secara ajaib padanya**: kalau dia mati, isinya teleportasi hilang ke Well of Dragons, lepas dari tangan siapapun yang membunuhnya.
 
@@ -221,11 +221,11 @@ Kehancuran atau perebutan Skyreach Castle menandai akhir babak pertama epik ini.
 
 | NPC | Tipe | Sikap | Catatan |
 |---|---|---|---|
-| Talis the White | Human, Pemakai Ungu | Netral/Hostile, bisa dinegosiasi | Ingin menjatuhkan Varram lewat kegagalan orang lain |
+| Talis the White | Human, Pemakai Ungu | Indifferent/Hostile, bisa dinegosiasi | Ingin menjatuhkan Varram lewat kegagalan orang lain |
 | Trepsin | Troll berlengan empat | Hostile | Penyembah Baphomet, penjaga kandang |
 | Kapten Othelstan | Human, kultus veteran | Hostile | Wakil Rezmir di Parnast |
-| Blagothkus | Cloud giant | Netral, bisa dibujuk | Diam-diam ingin bangkitkan bangsa raksasa |
-| Wiglof & Hulda | Stone giants | Netral | Tamu Blagothkus, waspada pengkhianatan kultus |
+| Blagothkus | Cloud giant | Indifferent, bisa dibujuk | Diam-diam ingin bangkitkan bangsa raksasa |
+| Wiglof & Hulda | Stone giants | Indifferent | Tamu Blagothkus, waspada pengkhianatan kultus |
 | Rezmir | Half-black dragon | Hostile, lebih memilih mati | Peti hartanya teleportasi hilang kalau dia mati |
 | Rath Modar | Human, Red Wizard of Thay | Hostile, tidak defensif dulu | Villain Sympathy Checkpoint — momen Wizard |
 | Sandesyl Morgia | Moon elf vampire | Hostile (malam) | Bekas anggota kultus lama, benci kepemimpinan baru |

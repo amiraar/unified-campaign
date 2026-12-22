@@ -306,7 +306,7 @@ Yang masih masuk akal, dan yang sudah dijanjikan sebelum mereka turun ke gua: Le
 | Leosin Erlanthar | Greenest → Elturel | Friendly | Memberi misi, lalu berangkat duluan |
 | Frulam Mondath | Area 11 (gua) | Hostile, pragmatis | Bisa kabur, tidak akan mati demi kultus |
 | Langdedrosa Cyanwrath | Area 9 (gua) | Hostile, tanpa kompromi kali ini | Mengenali lawan Greenest secara otomatis |
-| Roper | Area 10A | Netral (bisa dinegosiasi) | Sangat berbahaya kalau diserang; bisa didamaikan dengan daging |
+| Roper | Area 10A | Indifferent (bisa dinegosiasi) | Sangat berbahaya kalau diserang; bisa didamaikan dengan daging |
 | Guard Drakes (x2) | Area 10A | Hostile (melindungi telur) | Prioritas: telur dulu, jalan keluar kedua |
 | Kobold penjaga telur (x4) | Area 10B | Hostile | Glue bomb & fire bomb dari jarak jauh |
 

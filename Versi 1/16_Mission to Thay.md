@@ -124,8 +124,8 @@ Kalau misi berhasil, Nyh Ilmichh dan sekelompok Red Wizards Thay loyalis akan ha
 
 | NPC | Tipe | Sikap | Catatan |
 |---|---|---|---|
-| Nyh Ilmichh | Human, Red Wizard | Netral, formal | Utusan Thay |
-| Eseldra Yeth | Human vampire, tharchion | Netral, mengancam secara halus | Bicara atas nama Szass Tam |
+| Nyh Ilmichh | Human, Red Wizard | Indifferent, formal | Utusan Thay |
+| Eseldra Yeth | Human vampire, tharchion | Indifferent, mengancam secara halus | Bicara atas nama Szass Tam |
 
 ---
 

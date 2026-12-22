@@ -27,7 +27,7 @@ Terowongan dari Carnath Roadhouse muncul di tempat tersembunyi semak dan pohon. 
 
 Hari pertama: berjalan kaki lewat rawa kusut. Jejak lizardfolk yang membawa kontraband bisa diikuti — medan sulit, tapi arahnya jelas. Setelah tujuh mil, party mencapai kemah setengah jalan: empat gubuk anyaman, platform batu untuk api, tiga kano cadik.
 
-Kalau tiba sebelum senja, kemah kosong dan aman dijelajahi. Menjelang matahari terbenam, sembilan lizardfolk mendayung tiga kano — mereka dalam perjalanan dari Castle Naerytar ke roadhouse mengambil kontraband. Kalau party memasang api unggun, asapnya tercium dari jauh dan lizardfolk mendekat lebih waspada; kalau tidak, mereka bisa disergap.
+Kalau tiba sebelum senja, kemah kosong dan aman dijelajahi. Menjelang matahari terbenam, sembilan lizardfolk mendayung tiga kano — mereka dalam perjalanan dari Castle Naerytar ke roadhouse mengambil kontraband. *Catatan DM (stat 2024): 9 Lizardfolk Geomancer (CR 2, 450 XP) = 4.050 XP. Budget DMG 2024 untuk 5 karakter level 6: Low 3.000 / Moderate 5.000 / High 7.000 — antara Low dan Moderate, dan bisa jadi lebih ringan kalau party berhasil menyergap.* Kalau party memasang api unggun, asapnya tercium dari jauh dan lizardfolk mendekat lebih waspada; kalau tidak, mereka bisa disergap.
 
 Lizardfolk ini tidak mau bernegosiasi atau bicara — mereka diperintahkan elf yang mengomando Castle Naerytar untuk membunuh atau menangkap orang asing di rawa, tidak pernah diajak bicara. Tapi kepatuhan mereka lahir dari rasa takut, bukan pengabdian sejati seperti kultis Cult of the Dragon — begitu benar-benar tertangkap dan terpisah dari komando sang elf, keberanian mereka rontok lebih cepat dari yang terlihat. Kalau ditangkap dan diikat, **DC 13 Intimidation atau DC 16 Persuasion** melonggarkan lidah mereka (disadvantage kalau tidak diikat — mereka menganggap party terlalu lembek).
 
@@ -87,7 +87,7 @@ Kalau party sengaja mendekati Pharblex secara terpisah dari Borngray (bukan lewa
 
 ## II.2 — MENDEKATI KASTIL
 
-Snapjaw tahu posisi enam penjaga lizardfolk sekitar setengah mil dari kastil. Kalau dipercaya penuh, dia bisa membujuk mereka bergabung dalam pemberontakan (**DC 10 Charisma** untuk Snapjaw — gagal berarti mereka tidak bertindak tapi tidak mengganggu; hasil 5 ke bawah berarti mereka justru menyerang Snapjaw sendiri karena dianggap gegabah). Kalau belum ada trust, dia bilang party adalah kultis baru — semua lolos tanpa masalah.
+Snapjaw tahu posisi enam penjaga lizardfolk (stat 2024: Lizardfolk Geomancer, CR 2 — enam = 2.700 XP kalau sampai bertarung) sekitar setengah mil dari kastil. Kalau dipercaya penuh, dia bisa membujuk mereka bergabung dalam pemberontakan (**DC 10 Charisma** untuk Snapjaw — gagal berarti mereka tidak bertindak tapi tidak mengganggu; hasil 5 ke bawah berarti mereka justru menyerang Snapjaw sendiri karena dianggap gegabah). Kalau belum ada trust, dia bilang party adalah kultis baru — semua lolos tanpa masalah.
 
 Tanpa Snapjaw, **passive Perception 15+** mencium asap kayu; lizardfolk melempar Stealth dengan advantage untuk mendeteksi party lebih dulu.
 
@@ -272,11 +272,11 @@ Party melangkah ke lingkaran, mengucap kata itu, dan dunia rawa yang lembap meng
 
 | NPC | Tipe | Sikap | Catatan |
 |---|---|---|---|
-| Snapjaw | Lizardfolk | Netral → Friendly | Potensi sekutu jangka panjang, butuh trust dibangun |
+| Snapjaw | Lizardfolk | Indifferent → Friendly | Potensi sekutu jangka panjang, butuh trust dibangun |
 | Dralmorrer Borngray | Elf, Pemakai Ungu | Hostile, bertarung sampai mati | Membenci bullywug, tapi kerja sama demi kultus |
 | Pharblex Spattergoo | Bullywug, dukun | Hostile, oportunis | Bisa berkhianat kalau situasi kultus jelas kalah |
 | Rezmir | Half-black dragon, wyrmspeaker | Hostile, menghindari pertarungan | Kabur lewat portal, jangan biarkan mati di sini |
-| Azbara Jos | Human, Red Wizard of Thay | Netral, informatif | Benang menuju Rath Modar |
+| Azbara Jos | Human, Red Wizard of Thay | Indifferent, informatif | Benang menuju Rath Modar |
 
 ### DC Kunci Chapter Ini
 

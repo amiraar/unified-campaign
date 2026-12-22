@@ -186,7 +186,7 @@ Party direkrut sebagai pengawal gerobak lewat **High Road Charter Company**, dip
 
 Perjalanan 200 mil menyusuri pesisir kasar antara Sword Mountains dan laut. Malam ketujuh, konvoi berkemah di bukit dengan pemandangan pertama **Mere of Dead Men** — rawa dingin dipenuhi pohon, semak, tanah berlumpur, air tergenang, dan alang-alang membentang sejauh mata memandang.
 
-**Encounter opsional (roll d20/hari, +2 di hari 8-10):** 15+ = bandit manusia, troll, orc+ogre, ogre ganda, lizardfolk, giant frog, bullywug. NPC pengawal lain menangani ancaman tambahan di luar pandangan party — roll 1d4-2 untuk jumlah pengawal NPC yang gugur di pertarungan lain.
+**Encounter opsional (roll d20/hari, +2 di hari 8-10):** 15+ = bandit manusia, troll, orc+ogre (orc = stat block 2024 Tough, dideskripsikan sebagai orc — MM 2024 nggak punya stat block "Orc"), ogre ganda, lizardfolk (Lizardfolk Geomancer, lihat SI Section 32), giant frog, bullywug. NPC pengawal lain menangani ancaman tambahan di luar pandangan party — roll 1d4-2 untuk jumlah pengawal NPC yang gugur di pertarungan lain.
 
 ---
 
@@ -208,7 +208,7 @@ Di lantai ruang kuat, sebuah pintu jebakan tersamar (**DC 10 Perception**) mengh
 
 - Mengamati bongkar muat: Bog Luck mengarahkan peti dari Greenfields ke gudang — semuanya berakhir di ruang kuat.
 - **Gristle Pete**, koki pemarah yang tidur di atas ruang kuat, mengeluh soal "tikus" yang berisik di malam-malam tertentu — sebenarnya lizardfolk mengangkut kontraband.
-- Menggeledah ruang kuat langsung (**DC 10 Dex** dengan thieves' tools untuk kuncinya) — berisiko bertemu lizardfolk kalau dilakukan tengah malam (tiga lizardfolk per dua karakter).
+- Menggeledah ruang kuat langsung (**DC 10 Dex** dengan thieves' tools untuk kuncinya) — berisiko bertemu lizardfolk kalau dilakukan tengah malam (tiga lizardfolk per dua karakter). *Catatan DM (stat 2024): lizardfolk = **Lizardfolk Geomancer** (CR 2, 450 XP, 33 HP, AC 13). Untuk 5 karakter itu 7–8 Geomancer = 3.150–3.600 XP. Budget DMG 2024 untuk party 5 orang: level 5 = Low 2.500 / Moderate 3.750 / High 5.500; level 6 = Low 3.000 / Moderate 5.000 / High 7.000 — jadi ini antara Low dan Moderate. Jumlahnya tetap sesuai buku; kurangi kalau party lagi lemah.*
 - Mendengarkan lewat dinding kamar kultis: kata-kata "ruang kuat," "terowongan," "lizardfolk," "Bog Luck" tertangkap sayup-sayup.
 - Menggeledah kamar kultis menemukan kantung berisi enam permata dan perhiasan kecil (1.400 gp total) — kultus punya pencuri di antara mereka sendiri, seorang half-elf bernama **Larion Keenblade**, yang bisa dibujuk membantu kalau didekati sendirian.
 - **Wump**, bocah kandang kuda termuda, curiga ada sesuatu yang aneh soal barang yang perlu dikunci — meski tidak tahu soal kultus.
@@ -262,13 +262,13 @@ Dengan jaringan penyelundupan Carnath Roadhouse terbongkar, party sekarang tahu 
 |---|---|---|---|---|
 | Ontharr Frume | Human, paladin Torm | Elturel | Friendly | Order of the Gauntlet |
 | Ackyn Selebon | Human, pedagang | Baldur's Gate | Friendly | Kontak Frume |
-| Azbara Jos | Human, Red Wizard of Thay | Karavan | Netral (menyamar) | Benang Wizard ke Rath Modar |
-| Jamna Gleamsilver | Gnome, Zhentarim | Karavan | Netral (agenda sendiri) | Benang Rogue |
+| Azbara Jos | Human, Red Wizard of Thay | Karavan | Indifferent (menyamar) | Benang Wizard ke Rath Modar |
+| Jamna Gleamsilver | Gnome, Zhentarim | Karavan | Indifferent (agenda sendiri) | Benang Rogue |
 | Carlon Amoffel | Human, mata-mata Harper | Trade Way | Friendly | Kontak Waterdeep untuk nanti |
 | Bog Luck | Half-orc, superintenden | Carnath Roadhouse | Hostile (tersembunyi) | Anggota kultus, kunci ruang kuat |
-| Larion Keenblade | Half-elf, pencuri kultus | Carnath Roadhouse | Netral (bisa dibujuk) | Bisa jadi informan |
+| Larion Keenblade | Half-elf, pencuri kultus | Carnath Roadhouse | Indifferent (bisa dibujuk) | Bisa jadi informan |
 | Wump | Human, bocah kandang | Carnath Roadhouse | Friendly | Curiga tapi tidak tahu apa-apa |
-| Gristle Pete | Human, koki | Carnath Roadhouse | Netral | Sumber petunjuk tidak sadar |
+| Gristle Pete | Human, koki | Carnath Roadhouse | Indifferent | Sumber petunjuk tidak sadar |
 
 ---
 

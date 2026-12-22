@@ -101,6 +101,8 @@ Lima naga purba memutuskan sikap seluruh bangsa naga metalik. Mereka tidak perlu
 
 Untuk mengamankan kerja sama naga metalik, minimal **tiga dari lima naga** harus berakhir dengan sikap "friendly," dan **tidak ada yang "unfriendly."** Janji atau tindakan spesifik ke satu naga memberi perbaikan sikap dua tingkat; konsesi umum memberi satu tingkat ke satu naga pilihan DM.
 
+> *Catatan DM (aturan 2024):* Track sikap naga di council ini adalah mekanik milik Tyranny of Dragons sendiri — empat tingkat: unfriendly → cautious → neutral (Netral) → friendly. Ini BUKAN tiga attitude aturan 2024 (Friendly / Indifferent / Hostile) yang dipakai di tabel NPC chapter lain, jadi jangan dikonversi. Rujuk System Instructions Section 32.3.
+
 *Rujuk NPC Voice Bible logic — tiap naga di sini adalah Absolute Authority. Kalimat pendek, deklaratif, tanpa penjelasan berlebih.*
 
 ### PROTANTHER (Naga Emas, Pemimpin Dewan)
