@@ -1324,7 +1324,7 @@ Sekali kamu pilih transparan atau tertutup buat SATU check tertentu di satu mome
 
 Dokumen ini belum pernah define Inspiration sebagai mekanik aktif — section ini nutup itu, dan mengikatnya langsung ke sistem yang udah dibangun kampanye ini: Internal Contradiction tiap Pilar (Section 3), bukan "roleplay bagus" generik.
 
-Aturan dasar (5e RAW, ditegaskan ulang biar eksplisit): satu Pilar cuma bisa pegang SATU Inspiration di satu waktu — nggak numpuk. Dipakai buat dapetin advantage di satu roll, lalu hilang. DM boleh pakai varian reroll ala-BG3 sebagai house rule kalau lebih cocok sama gaya meja — pilih satu opsi di session zero (Section 24.4) dan konsisten sepanjang campaign, jangan gonta-ganti.
+Aturan dasar (Heroic Inspiration, RAW PHB 2024, ditegaskan ulang biar eksplisit): satu Pilar cuma bisa pegang SATU Heroic Inspiration di satu waktu — nggak numpuk. Dipakai buat reroll satu die apa pun langsung setelah die itu dilempar, dan hasil roll baru WAJIB dipakai — lalu hilang. Kalau Pilar dapet Heroic Inspiration padahal masih pegang satu, yang baru hilang, kecuali dia kasih ke Player Character lain yang belum punya. (Catatan: di aturan 2014, Inspiration ngasih advantage — itu udah nggak berlaku. Reroll ala-BG3 sekarang justru aturan resminya, bukan house rule.)
 
 Pemicu — per Pilar, ditarik langsung dari Internal Contradiction masing-masing (Section 3):
 
@@ -1335,7 +1335,7 @@ Wizard   | Pakai pengetahuan warisan rekan yang mati dengan cara yang menghormat
 Rogue    | Pilih transparansi ke party meski itu ngerugiin posisinya di Zhentarim
 Paladin  | Pegang kode kehormatan meski costly secara taktis (persis situasi macam Guest Right Dilemma)
 
-Kenapa ini beda dari reward Inspiration generik 5e: tiap pemicu di atas SPESIFIK ke arc karakter itu, bukan "roleplay yang bagus" secara umum. Ini bukan gantiin Egg Protocol (Section 4, itu buat NPC) atau Spotlight Distribution Log (Section 4, itu buat alokasi waktu bicara) — ini mekanik terpisah yang reward pemain secara langsung, di momen itu juga, ketika mereka pilih arc consistency di atas keuntungan taktis.
+Kenapa ini beda dari reward Heroic Inspiration generik (DMG 2024: hadiah buat bikin meja seru, roleplay, imersi, heroisme): tiap pemicu di atas SPESIFIK ke arc karakter itu, bukan "roleplay yang bagus" secara umum. Ini bukan gantiin Egg Protocol (Section 4, itu buat NPC) atau Spotlight Distribution Log (Section 4, itu buat alokasi waktu bicara) — ini mekanik terpisah yang reward pemain secara langsung, di momen itu juga, ketika mereka pilih arc consistency di atas keuntungan taktis.
 
 DM kasih Inspiration secara langsung, di momen itu terjadi — jangan ditunda sampai akhir sesi. Momentumnya hilang kalau nunggu.
 
@@ -1346,9 +1346,9 @@ DM kasih Inspiration secara langsung, di momen itu terjadi — jangan ditunda sa
 
 Dokumen ini nggak pernah restate matematika dasar 5e (attack roll vs AC, damage, crit) — itu emang bukan tugasnya, dan DM diasumsikan udah paham SRD. Tapi audit terhadap referensi combat mechanics 5e nemuin tiga ruling yang genuinely belum pernah ditegaskan di manapun di dokumen ini, dan ketiganya penting spesifik buat kampanye ini karena seberapa padat encounter-nya (duel satu-lawan-satu, boss fight legendary action, fight multi-front kayak Greenest dan Well of Dragons).
 
-**26.1 — FLANKING: TIDAK DIPAKAI SECARA DEFAULT**
+**26.1 — FLANKING: TIDAK DIPAKAI (DIHAPUS DI DMG 2024)**
 
-Flanking (aturan opsional DMG: dua sekutu di sisi berlawanan dari musuh dapet advantage) TIDAK aktif secara default di kampanye ini. Alasan: encounter di seluruh 18 chapter udah di-tune secara eksplisit ke tingkat kesulitan tertentu ("Hard", "Deadly", dst — rujuk Section 14 "Kekuatan Serangan Kultus" sebagai contoh paling eksplisit). Advantage dari Flanking bernilai signifikan (secara statistik setara ~+3.3 rata-rata pada roll, dan bisa naikin peluang hit sampai ~25 poin persentase di roll yang butuh 50%) — cukup besar buat ngerusak kalibrasi itu, apalagi party lima orang yang gampang banget ngepung satu musuh.
+Flanking (dulu aturan opsional di DMG 2014: dua sekutu di sisi berlawanan dari musuh dapet advantage) udah DIHAPUS dari DMG 2024 — jadi bukan aturan resmi lagi, dan TIDAK dipakai di kampanye ini. Alasan tetap relevan: encounter di seluruh 18 chapter udah di-tune secara eksplisit ke tingkat kesulitan tertentu (difficulty DMG 2024: "Low", "Moderate", "High" — rujuk Section 14 "Kekuatan Serangan Kultus" sebagai contoh paling eksplisit). Advantage dari Flanking bernilai signifikan (secara statistik setara ~+3.3 rata-rata pada roll, dan bisa naikin peluang hit sampai ~25 poin persentase di roll yang butuh 50%) — cukup besar buat ngerusak kalibrasi itu, apalagi party lima orang yang gampang banget ngepung satu musuh.
 
 Kalau DM di meja tertentu emang mau pakai Flanking sebagai house rule, itu keputusan sah — tapi berarti DM perlu naikin HP/AC musuh boss secara manual buat kompensasi, karena angka di seluruh dokumen ini diasumsikan TANPA Flanking.
 
@@ -1407,7 +1407,7 @@ Kampanye ini padat plot — satu benang belum selesai, benang berikutnya udah nu
 
 **Kapan downtime tersedia:** akhir Ch.4 (arc Stormwreck selesai, sebelum berangkat ke Greenest), akhir Ch.10 (akhir Hoard of the Dragon Queen — chapter file-nya sendiri udah eksplisit bilang "beri jeda naratif nyata... istirahat sesi kalau perlu"), dan sebelum Ch.17 (persiapan terakhir sebelum Well of Dragons). Tiga titik ini, bukan lebih — downtime yang kebanyakan bikin plot kehilangan momentum yang udah susah payah dibangun.
 
-**Durasi:** DM tentuin bebas (beberapa hari sampai beberapa minggu, tergantung real-world time yang mau dialokasikan) — nggak perlu presisi hari kayak downtime rules resmi DMG, cukup cukup lama buat 1-2 aktivitas per karakter.
+**Durasi:** DM tentuin bebas (beberapa hari sampai beberapa minggu, tergantung real-world time yang mau dialokasikan) — cukup lama buat 1-2 aktivitas per karakter. DMG 2024 nggak punya aturan downtime tersendiri, jadi menu di bawah ini homebrew kampanye ini. (Sistem opsional terdekat di DMG 2024 adalah Bastions, Chapter 8 — karakter dapet Bastion di level 5, satu Bastion turn tiap 7 hari in-game — belum diintegrasikan ke kampanye ini.)
 
 **MENU AKTIVITAS (pilih sesuai karakter, nggak wajib semua dipakai):**
 

@@ -73,7 +73,7 @@ Jejak mengarah dua belas mil ke selatan, ke wilayah yang lebih kasar — plato b
 
 Asap dari api masak terlihat dari beberapa mil jauhnya. Sekelompok penjarah yang tertinggal dari rombongan utama berhenti untuk makan — empat kultis manusia, delapan kobold, tidak saling percaya satu sama lain. Senjata para manusia tersandar di batu, agak jauh dari jangkauan; kobold menyimpan senjatanya di ikat pinggang.
 
-Kalau diamati beberapa menit, jelas terlihat: kepemimpinan kultis di sini cuma penindasan yang tidak efektif. Party bisa melewati kelompok ini dengan mudah, atau menyerang untuk keuntungan surprise round.
+Kalau diamati beberapa menit, jelas terlihat: kepemimpinan kultis di sini cuma penindasan yang tidak efektif. Party bisa melewati kelompok ini dengan mudah, atau menyergap mereka — kultis yang surprised roll Initiative dengan Disadvantage (aturan Surprise 2024).
 
 Kalau ditanyai (DC 15 Intimidation untuk kultis yang bicara), mereka mengaku ada garda belakang sekitar satu mil di depan, di celah antara dua tebing batu — dan menyebutkan tiga nama pemimpin: **Rezmir**, **Frulam Mondath**, **Langdedrosa Cyanwrath**. Mereka tahu ada tawanan dibawa dari kota, tapi tidak tahu jumlah pastinya atau apakah termasuk seorang biksu setengah-elf.
 
@@ -91,7 +91,7 @@ Kalau party sudah diberi tahu lokasi garda belakang oleh para tertinggal, mereka
 
 > *DM (kalau Fighter yang mengamati):* "Ini bukan tempat orang kebetulan berhenti. Celah ini dipilih — sudut pandangnya, jarak lemparnya, arah mundur kalau kalah. Seseorang yang tahu apa yang mereka lakukan yang menyiapkan ini."
 
-Garda belakang terdiri dari satu veteran, enam kultis, dua acolyte — bersembunyi di bebatuan 12-15 kaki di atas jalur. Kalau party berjalan masuk ke jebakan tanpa curiga, kultis menjatuhkan batu-batu besar (DC 11 Dex save, 2d12 bludgeoning, setengah kalau berhasil) sebagai surprise round, lalu menyerang jarak jauh.
+Garda belakang terdiri dari satu veteran, enam kultis, dua acolyte — bersembunyi di bebatuan 12-15 kaki di atas jalur. Kalau party berjalan masuk ke jebakan tanpa curiga, kultis menjatuhkan batu-batu besar (DC 11 Dex save, 2d12 bludgeoning, setengah kalau berhasil) sebagai pembuka penyergapan, lalu menyerang jarak jauh. Karakter yang surprised roll Initiative dengan Disadvantage (aturan Surprise 2024 — nggak ada "surprise round").
 
 Kalau tertangkap dan ditanyai (butuh DC 20 Intimidation — mereka jauh lebih terlatih dari para tertinggal), mereka mengaku sebagai inisiat Cult of the Dragon dan mengonfirmasi ketiga nama pemimpin, dan bahwa Greenest diserang untuk mengumpulkan harta bagi para naga.
 

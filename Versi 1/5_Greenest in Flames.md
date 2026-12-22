@@ -137,7 +137,7 @@ Wanita itu adalah **Linan Swift**; suaminya **Cuth** sudah terluka parah. Kalau 
 
 Setelah diselamatkan, Linan menjelaskan: satu-satunya tempat aman adalah **benteng** di tengah kota. Untuk sampai ke sana, karakter harus melewati tiga kelompok penjarah (masing-masing 1d6 kobold + 1d4 kultis). Mereka bisa bertarung, menyelinap, mundur, atau membluff.
 
-*Catatan DM: Malam ini penuh gelombang kobold/kultis identik (kelompok penjarah di sini, plus gelombang di Sally Port dan Kuil Chauntea nanti). Rujuk System Instructions Section 23.3 (Combat Speed Protocol) — group initiative dan static damage untuk kobold-kobold ini menjaga tempo malam yang harus terasa genting, bukan macet di mekanik. Simpan roll manual penuh untuk Cyanwrath dan Lennithon. Malam ini juga penuh momen party ngepung satu grup kecil — rujuk Section 26.1: Flanking TIDAK aktif secara default, encounter-encounter ini udah di-tune tanpa itu.*
+*Catatan DM: Malam ini penuh gelombang kobold/kultis identik (kelompok penjarah di sini, plus gelombang di Sally Port dan Kuil Chauntea nanti). Rujuk System Instructions Section 23.3 (Combat Speed Protocol) — group initiative dan static damage untuk kobold-kobold ini menjaga tempo malam yang harus terasa genting, bukan macet di mekanik. Simpan roll manual penuh untuk Cyanwrath dan Lennithon. Malam ini juga penuh momen party ngepung satu grup kecil — rujuk Section 26.1: Flanking nggak dipakai (udah dihapus di DMG 2024), encounter-encounter ini udah di-tune tanpa itu.*
 
 Setiap kali mereka mundur dari satu kelompok, 1d6 warga sipil lagi bergabung mengikuti mereka menuju benteng — dan tiap empat warga tambahan, satu kelompok penjarah lagi harus dilewati.
 
@@ -193,7 +193,7 @@ Escobert menunjukkan sebuah terowongan sempit dari ruang bawah tanah benteng men
 
 Terowongan penuh sarang laba-laba dan dua kawanan tikus yang menyerang bila terganggu. Di ujung sungai, gerbang besi berkarat — DC 10 Dex (dengan kunci) atau DC 20 (tanpa kunci) untuk membuka; gagal 5 atau lebih besar mematahkan kunci/alat pencuri di dalam gembok, memaksa DC 15 Str untuk mendobrak.
 
-Sekelompok kultis (2 kultis + 6 kobold) menggeledah tepi sungai mencari warga yang bersembunyi. Kalau karakter keluar dengan diam-diam, mereka bisa menyergap; kalau gagal, pertarungan biasa; kalau gerbang didobrak paksa, penjarah mendengar dan menyiapkan surprise round untuk mereka.
+Sekelompok kultis (2 kultis + 6 kobold) menggeledah tepi sungai mencari warga yang bersembunyi. Kalau karakter keluar dengan diam-diam, mereka bisa menyergap; kalau gagal, pertarungan biasa; kalau gerbang didobrak paksa, penjarah mendengar dan menyiapkan penyergapan — karakter yang surprised roll Initiative dengan Disadvantage (aturan Surprise 2024).
 
 **Reward:** XP standar + akses terowongan rahasia untuk sisa chapter (roll d6 tiap kali dipakai: 1 = ketahuan & diserang, 2 = terlihat tapi tidak diserang langsung — disergap nanti).
 
@@ -253,7 +253,7 @@ Di antara barang jarahan yang tertinggal di kilang setelah pertarungan — **Fra
 
 *Catatan DM:* Kalau Rogue sudah punya Fragmen 1 dari Seagrow Caves, dia langsung mengenali kode ini — konfirmasi bahwa CROWN-7 bukan kebetulan, melainkan jaringan logistik yang membentang dari Stormwreck sampai ke sini. Kalau belum, kode ini jadi hanging mystery sampai chapter berikutnya. Jangan jelaskan lebih jauh ke pemain — biarkan mereka menyimpulkan sendiri.
 
-**Reward:** XP standar + 50 XP bonus per karakter jika mereka menyadari itu jebakan sebelum masuk, atau 25 XP jika menyadari cukup cepat untuk mencegah surprise round.
+**Reward:** XP standar + 50 XP bonus per karakter jika mereka menyadari itu jebakan sebelum masuk, atau 25 XP jika menyadari cukup cepat untuk nggak surprised (nggak kena Disadvantage pada Initiative).
 
 ---
 

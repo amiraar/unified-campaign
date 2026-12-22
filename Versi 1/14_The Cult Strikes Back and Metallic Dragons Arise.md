@@ -27,7 +27,7 @@ Dua wyrmspeaker tumbang dalam satu rentang perjalanan — Varram tertangkap atau
 
 **Timing:** setelah pertarungan sebelumnya menguras sumber daya party, tapi sebelum mereka sempat Long Rest.
 
-**Kekuatan kultus:** dragonclaw, dragonwing, dragonfang, half-blue dragon gladiator, atau young blue dragon — susun jadi encounter "hard" sesuai jumlah party.
+**Kekuatan kultus:** dragonclaw, dragonwing, dragonfang, half-blue dragon gladiator, atau young blue dragon — susun jadi encounter difficulty "Moderate" (DMG 2024) sesuai jumlah party — XP budget = angka Moderate di tabel XP Budget per Character × jumlah karakter.
 
 Serangan ini bisa terjadi di penginapan (kultis menyamar sebagai tamu, menyerang begitu mengepung) atau di jalan (penyergapan, atau menyusul diam-diam sampai party berkemah malam). Naga (kalau ada) jarang masuk bangunan — memakai breath weapon lewat jendela.
 
@@ -45,7 +45,7 @@ Serangan ini **pasti gagal** — kultus meremehkan kekuatan party. Pastikan seti
 
 **Lokasi:** tempat dramatis dengan banyak saksi — kuil besar, istana, pasar ramai, taman kerajaan.
 
-**Kekuatan kultus:** dipimpin dragonsoul, didukung dragonwing, mezzoloth, nycaloth, bahkan adult black dragon — susun jadi encounter "deadly."
+**Kekuatan kultus:** dipimpin dragonsoul, didukung dragonwing, mezzoloth, nycaloth, bahkan adult black dragon — susun jadi encounter difficulty "High" (DMG 2024) — XP budget = angka High di tabel XP Budget per Character × jumlah karakter.
 
 Naga (kalau ada) merobek atap untuk menebar teror maksimal; nycaloth tak terlihat menyerang mengejutkan; mezzoloth memakai cloudkill tanpa peduli korban sipil di sekitarnya.
 
@@ -59,7 +59,7 @@ Yugoloth (mezzoloth/nycaloth) adalah tentara bayaran tanpa loyalitas ke kultus �
 
 **Kalau party kalah/mati:** ini bukan akhir cerita. Order of the Gauntlet, Harper, atau Emerald Enclave punya penyembuh yang bisa membangkitkan mereka — dan kultus yang mengira party sudah mati justru membuka celah kejutan untuk serangan balik nanti.
 
-**Reward:** XP standar untuk encounter deadly ini. Level up masih disimpan untuk Serangan Ketiga.
+**Reward:** XP standar untuk encounter High ini. Level up masih disimpan untuk Serangan Ketiga.
 
 ---
 
@@ -190,9 +190,11 @@ Kalau kesepakatan tercapai, Otaaryliakkarnos kembali ke Waterdeep mengabarkan ha
 
 | Serangan | Kekuatan | Tingkat Kesulitan |
 |---|---|---|
-| Pertama | Dragonclaw/wing/fang, half-blue dragon gladiator, atau young blue dragon | Hard |
-| Kedua | Dragonsoul (pemimpin), dragonwing, mezzoloth, nycaloth, adult black dragon | Deadly |
-| Ketiga | Young red dragon (skuadron), kultis, half-dragon, Red Wizard | Deadly+ |
+| Pertama | Dragonclaw/wing/fang, half-blue dragon gladiator, atau young blue dragon | Moderate |
+| Kedua | Dragonsoul (pemimpin), dragonwing, mezzoloth, nycaloth, adult black dragon | High |
+| Ketiga | Young red dragon (skuadron), kultis, half-dragon, Red Wizard | High+ (melebihi XP budget High) |
+
+*Catatan aturan 2024:* DMG 2024 cuma punya tiga tingkat difficulty — Low, Moderate, High — dan nggak punya "Hard"/"Deadly" atau multiplier jumlah monster. "High+" di atas berarti sengaja melebihi budget High; DMG 2024 nggak punya tier di atas High, jadi ini keputusan desain kampanye, bukan aturan resmi.
 
 ### Dewan Naga Quick Reference
 
