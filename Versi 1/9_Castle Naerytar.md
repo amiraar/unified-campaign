@@ -5,7 +5,7 @@
 
 ## CATATAN DM — SEBELUM MULAI
 
-Ini adalah titik akhir jalur yang sudah dilacak sejak Seagrow Caves — CROWN-7, empat kali disebut, empat kali mengarah ke satu nama: **Naerytar**. Chapter ini adalah payoff itu. Rujuk Emotional Memory Log setiap kali nama itu disebut sebelumnya.
+Ini adalah titik akhir jalur yang sudah dilacak sejak Seagrow Caves — CROWN-7, muncul empat kali (tiga dokumen kultus: Seagrow Caves, kilang Greenest, kamp penjarah; satu lewat kertas Zhentarim di pos Dalan), dan jalur itu akhirnya punya nama: **Naerytar** — disebut eksplisit di manifest kamp penjarah (Ch.6) dan catatan Mondath di Dragon Hatchery (Ch.7). Chapter ini adalah payoff itu. Rujuk Emotional Memory Log setiap kali nama itu disebut sebelumnya.
 
 **Tiga hal yang DM jaga di chapter ini:**
 
@@ -60,7 +60,7 @@ Di bawah kastil, dia menemukan **portal** yang terhubung ke pondok berburu terbe
 **Tiga faksi tidak stabil beroperasi di sini:**
 
 - **Cult of the Dragon** — dipimpin **Dralmorrer Borngray**, elf Pemakai Ungu, anggota Eldreth Valuuthra (supremasis elf yang ingin menghapus manusia dari Faerûn). Dia setia ke kultus dan merindukan hari Naerytar tidak lagi jadi tugasnya.
-- **Bullywug** — dipimpin **Pharblex Spattergoo**, dukun bullywug langka. Berharap Rezmir menyerahkan kastil ke tangannya kalau Tiamat kembali. Membenci Borngray, tapi belum berani bergerak.
+- **Bullywug** — dipimpin **Pharblex Spattergoo**, dukun bullywug langka. Berharap Rezmir menyerahkan kastil ke tangannya kalau Sang Ratu kembali. Membenci Borngray, tapi belum berani bergerak.
 - **Lizardfolk (Scaly Death)** — tanpa pemimpin sejak Pharblex membunuh dukun mereka. Direkrut lewat janji Rezmir soal hadiah dari Voaraghamanthar. Membenci bullywug yang menindas mereka, tapi belum berani memberontak.
 
 > **Dralmorrer Borngray:** *(nada dingin, tidak repot menyembunyikan jijiknya, kalau party bertemu dan sempat bicara dengannya sebelum pertarungan)* "Saya menjaga tempat ini untuk tujuan yang lebih besar dari manusia yang memerintah saya menjaganya." *(beat)* "Itu satu-satunya alasan saya masih di sini."
@@ -103,7 +103,7 @@ Selama party tidak bersikap mencurigakan dan (idealnya) ditemani Snapjaw atau me
 
 ## II.4 — DI DALAM KASTIL
 
-Di dalam, kastil ini terasa seperti tiga rumah tangga yang dipaksa berbagi satu atap — bau forge lizardfolk berbaur dengan asap dupa Tiamat dari kapel kayu, dan di ruang penyortiran, suara kultis menghitung jarahan tidak pernah benar-benar berhenti siang atau malam. Berikut lokasi-lokasi yang paling penting secara naratif; mainkan sisanya secara longgar sesuai arah eksplorasi party.
+Di dalam, kastil ini terasa seperti tiga rumah tangga yang dipaksa berbagi satu atap — bau forge lizardfolk berbaur dengan asap dupa Sang Ratu dari kapel kayu, dan di ruang penyortiran, suara kultis menghitung jarahan tidak pernah benar-benar berhenti siang atau malam. Berikut lokasi-lokasi yang paling penting secara naratif; mainkan sisanya secara longgar sesuai arah eksplorasi party.
 
 **Barbican & Ward Luar-Dalam:** gerbang dijaga bullywug (kewaspadaan rendah kecuali ada keributan). Ward dalam dipatroli tiga guard drake yang menyerang siapapun yang tidak dikenal.
 
@@ -118,6 +118,8 @@ Dua belas kultis inisiat bekerja di sini siang hari, diawasi empat dragonclaw. K
 *Catatan DM: Dua belas kultis inisiat identik — kandidat kuat buat Combat Speed Protocol (System Instructions Section 23.3). Simpan roll manual penuh buat empat dragonclaw dan siapapun yang dikirim sebagai bala bantuan bernama.*
 
 > *Catatan DM — PAYOFF CROWN-7:* Di antara barang yang sedang disortir, party menemukan buku catatan pengiriman — daftar kode CROWN-7 lengkap dengan tujuan-tujuan sebelumnya (Seagrow Caves, Greenest, kamp penjarah) dan konfirmasi bahwa **titik ini adalah tujuan akhir jalur logistik yang sudah dilacak Rogue sejak awal**. Beri momen ini ruang — biarkan Rogue (dan pemain yang memainkannya) merasakan bahwa benang yang dia tarik sejak Stormwreck akhirnya sampai ke ujungnya.
+>
+> Satu baris di halaman-halaman paling awal buku itu tidak cocok dengan pola sisanya: kiriman bertanda **"SS — reagen penyelaras"** yang berasal dari Seagrow Caves tidak pernah dicatat "disimpan" di Naerytar. Setiap entri itu diberi cap **"teruskan — jangan dibuka"** dan dikirim lewat portal di bawah kastil ke Pondok Berburu (Ch.10), lalu ke Well of Dragons. Rogue mungkin tidak tahu artinya. Wizard dan Cleric yang membaca Fragmen Kultus #1 di Ch.2 bisa mengenali singkatan itu: *Spark Sharruth*. Jangan jelaskan lebih — payoff-nya di Ch.17 (II.1, Benang Stormwreck). Kalau Rogue nanti memutus jalur ini total di dilema di bawah, kiriman SS susulan tidak pernah sampai ke Well of Dragons; catat itu untuk Ch.17.
 
 ### MOMEN ROGUE — TRAGIC TRIGGER PILAR 4: DILEMA CROWN-7
 
@@ -133,7 +135,7 @@ Apapun keputusan Rogue, ini adalah retakan pertama dalam Internal Contradiction-
 
 *Catatan DM: Kalau Rogue pilih transparansi/biarkan jalur sipil hidup meski itu ngerugiin posisinya di Zhentarim — ini kandidat kuat buat Inspiration (System Instructions Section 25.2).*
 
-**Chapel (1L):** kuil kayu untuk Tiamat, diukir lizardfolk (mirip lizardfolk lebih dari naga). Kompartemen tersembunyi di bawah kepala naga hitam berisi **dagger of venom** (**DC 15 Investigation**).
+**Chapel (1L):** kuil kayu untuk Sang Ratu, diukir lizardfolk (mirip lizardfolk lebih dari naga). Kompartemen tersembunyi di bawah kepala naga hitam berisi **dagger of venom** (**DC 15 Investigation**).
 
 **Forge & Ready Room Lizardfolk (1H/1I/2H):** Borngray mencoba mengajarkan metalurgi ke lizardfolk untuk membangun kebanggaan mereka — hasilnya buruk, tapi mereka menikmati kehangatan forge. Gudang senjata rahasia lizardfolk (pedang, belati, tombak baru) tersembunyi di bawah tumpukan senjata karatan di area 2H — bukti mereka lebih siap memberontak dari yang terlihat.
 

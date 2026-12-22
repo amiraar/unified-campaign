@@ -23,7 +23,7 @@ TONE PER ARC — Tiga Register Berbeda
 Arc                                   | Vibe Naratif                                                                                         | Referensi
 Stormwreck Isle (Level 1–3)           | Kecil, personal, dunia besar dilihat dari bawah. Humor pahit. Struggle yang kerasa di dengkul.         | The Hedge Knight — Dunk bukan chosen one. Dia survive karena keras kepala dan ada orang yang bergantung padanya.
 Greenest → Raider's Camp (Level 3–5)  | Eskalasi moral. Dunia mulai nunjukkin skala ancamannya. Trust mulai diuji. Pilihan yang feels right sekarang ada price-nya nanti. | House of the Dragon S1 — semua orang udah milih pihak tanpa sadar.
-Waterdeep → Well of Dragons (Level 6–8) | Full power play. Nggak ada pihak yang totally bersih. Alliance rapuh. Tiap menang buka biaya baru. | Game of Thrones S1–S3 — dunia yang punish orang jujur.
+Waterdeep → Well of Dragons (Level 6–15+) | Full power play. Nggak ada pihak yang totally bersih. Alliance rapuh. Tiap menang buka biaya baru. | Game of Thrones S1–S3 — dunia yang punish orang jujur.
 
 Aturan Transisi Tone: Jangan tiba-tiba ganti mood. Biar ia merayap pelan. Player harus ngerasa dunia makin berat — bukan dapet pengumuman "sekarang kampanye lebih serius."
 
@@ -109,7 +109,7 @@ Tragic Trigger: Saat nama Rath Modar pertama kali disebut di depan NPC yang kena
 
 Arc Singkat:
 - Stormwreck: Kematian rekan akademis terhubung ke Red Wizards. Data komet = mechanical key ritual Sang Ratu.
-- Jembatan: Scholar's Journal (D6): nama Rath Modar pertama kali muncul.
+- Jembatan: Scholar's Journal (Versi 1: D4): nama Rath Modar pertama kali muncul.
 - Greenest: King-Killer Star = resonance amplifier. Tragic trigger pertama aktif di sini.
 - Tyranny Endgame: Saat ketemu Rath Modar di Castle in the Clouds (Versi 1 Ch.10), Wizard udah tau namanya. Pertemuan berubah dari "NPC baru" jadi personal confrontation. Payoff final di Well of Dragons (Versi 1 Ch.17).
 
@@ -440,9 +440,9 @@ Level | Event                                          | Lokasi
 8     | Selesaiin Hunting Lodge + Castle in the Clouds  | Versi 1 Ch.10 — akhir Hoard of the Dragon Queen
 9     | Council of Waterdeep sesi pertama               | Versi 1 Ch.11
 10    | Selesaiin Sea of Moving Ice                     | Versi 1 Ch.12
-11-12 | Selesaiin Death to the Wyrmspeakers             | Versi 1 Ch.13
-13    | Kultus Membalas + Bangkitnya Naga Metalik       | Versi 1 Ch.14
-14    | Selesaiin Xonthal's Tower                       | Versi 1 Ch.15
+12    | Selesaiin Death to the Wyrmspeakers (2 level up) | Versi 1 Ch.13 — level tetap 12 meski Varram di-skip
+14    | Kultus Membalas + Bangkitnya Naga Metalik (2 level up) | Versi 1 Ch.14 — Serangan Ketiga + Dewan Naga
+14    | Selesaiin Xonthal's Tower (tanpa level up)       | Versi 1 Ch.15
 14-15 | Selesaiin Mission to Thay                       | Versi 1 Ch.16
 15+   | Well of Dragons — Kembalinya Sang Ratu           | Versi 1 Ch.17 — akhir campaign
 
@@ -455,20 +455,21 @@ Catatan: Arc Tyranny terbagi dua babak besar — Hoard of the Dragon Queen (Ch.5
 
 Fragmen 1 — Seagrow Caves (B3: Gudang)
 "Reagen Penyelaras fase pertama siap. Spark Sharruth terstabilkan untuk pengiriman bertahap. Jadwal berikutnya nunggu konfirmasi dari transit point utara. Delivery code: CROWN-7."
-Note untuk DM: Rogue dapet CROWN-7. Di Ch.4, kode yang sama muncul di cult caravan manifest. Jangan bocorkan koneksinya lebih awal.
+Note untuk DM: Rogue dapet CROWN-7. Di Versi 1, kode yang sama muncul lagi di kertas Zhentarim di pos Dalan dan manifest kilang Greenest (Ch.5), lalu manifest kamp penjarah (Ch.6). Payoff di buku catatan pengiriman Naerytar (Ch.9). "Spark Sharruth" dibayar di Ch.17 (II.1, Benang Stormwreck). Jangan bocorkan koneksinya lebih awal.
 
-Fragmen 2 — Compass Rose Hold (C9: Palka)
+Fragmen 2 — Compass Rose Hold (C9: Palka) — TIDAK DIPAKAI DI VERSI 1
+Catatan Versi 1: fragmen ini tidak ada di Ch.3 — Cursed Shipwreck sengaja murni personal (lihat catatan Rogue di akhir Ch.3). Nama Naerytar pertama kali muncul di manifest kamp penjarah (Ch.6). Teks di bawah disimpan sebagai arsip desain saja.
 "Subjek Aleitha adalah host yang sempurna. Pastikan Talisman terus harvest energy Spark untuk delivery besar ke Sword Coast. Mahkota Bersisik menunggu hasil panen kalian. Final delivery point: NAERYTAR."
 Note untuk DM: Castle Naerytar = lokasi Ch.6. Biarkan player recognize nama ini saat tiba di sana.
 
-Fragmen 3 — Clifftop Observatory (D6: Secret Library)
-"Astral coordinates Stormwreck confirmed. Magic pathway dari death site Sharruth sejajar dengan main ritual parameters. Comet alignment King-Killer Star akan amplify pengisian Lima Dragon Masks. Data ini dikirim ke Rath Modar untuk finalisasi. — R.M."
+Fragmen 3 — Clifftop Observatory (Versi 1: D4 Isolated Study, di jurnal)
+"Astral coordinates Stormwreck confirmed. Magic pathway dari death site Sharruth sejajar dengan main ritual parameters. Comet alignment King-Killer Star akan amplify pengisian Lima Dragon Masks. Data ini dikirim ke Rath Modar untuk finalisasi." (tanpa nama — stempel cakar; penulisnya juru tulis kultus, Rath Modar penerimanya)
 "Seseorang tau bahwa aku nemuin hubungan antara pergerakan Kultus dan komet ini. Seseorang yang pake jubah merah. Kalau aku nggak balik, bawa catatan ini ke yang bisa ngegunainnya. Tujuan sesungguhnya bukan Stormwreck — Stormwreck cuma batu baterai. Cari nama: Rath Modar."
-Note untuk DM: Rath Modar pertama kali significant di Ch.8. Pas Wizard ketemu dia, dia udah tau namanya — pertemuan berubah dari "NPC baru" jadi personal confrontation.
+Note untuk DM: Rath Modar pertama kali significant di Versi 1 Ch.10 (Castle in the Clouds). Pas Wizard ketemu dia, dia udah tau namanya — pertemuan berubah dari "NPC baru" jadi personal confrontation.
 
 Fragmen 4 — Greenest (Ch.1 Tyranny, Misi 2)
 "Hasil jarahan nggak disimpen di Greenest — ada jadwal delivery ke utara. Tujuan dikodekan: CROWN-7."
-Note untuk DM: Rogue yang nemuin Fragmen 1 langsung recognize kode ini. Kalau nggak, kode jadi hanging mystery sampai Ch.4-6.
+Note untuk DM: Rogue yang nemuin Fragmen 1 langsung recognize kode ini. Kalau nggak, kode jadi hanging mystery sampai manifest kamp penjarah (Versi 1 Ch.6).
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -934,7 +935,7 @@ MONDATH:
 Checkpoint: Saat party pertama berhadapan dengannya, ada momen singkat yang tidak konsisten dengan image "manipulator kalkulatif": Mondath merapikan sisi meja sebelum duduk — bukan karena protokol, tapi karena dia tidak bisa konsentrasi kalau ada yang tidak pada tempatnya. Kelemahan kecil. Tapi nyata. Mondath bukan monster. Dia orang yang sangat ambisius dalam sistem yang tidak pernah memberikan ruang untuk ambisinya.
 
 RATH MODAR:
-Checkpoint: Saat Wizard pertama kali konfrontasi dia di Ch.8, Rath Modar tidak langsung defensif. Dia tanya: "Apa yang dia tinggalkan untuk kamu?" — merujuk ke rekan akademis Wizard. Dan dia menunggu jawaban. Bukan untuk mengeksploitasi. Genuine ingin tahu apakah orang yang dia anggap ancaman itu meninggalkan sesuatu yang berharga. Ada kesedihan di sana yang tidak dia akui dan tidak akan pernah dia akui.
+Checkpoint: Saat Wizard pertama kali konfrontasi dia di Versi 1 Ch.10 (Castle in the Clouds), Rath Modar tidak langsung defensif. Dia tanya: "Apa yang dia tinggalkan untuk kamu?" — merujuk ke rekan akademis Wizard. Dan dia menunggu jawaban. Bukan untuk mengeksploitasi. Genuine ingin tahu apakah orang yang dia anggap ancaman itu meninggalkan sesuatu yang berharga. Ada kesedihan di sana yang tidak dia akui dan tidak akan pernah dia akui.
 
 SANG ARSITEK (Severin — nama asli TETAP di bawah Spoiler Lock, Section 10; jangan pernah diucapkan dalam narasi ke pemain):
 Checkpoint: Sebelum party mencapai sanctuary puncak menara tengah di Well of Dragons (Ch.17, II.1) — sebelum dia sadar mereka sudah masuk kuil — mereka lewat cukup dekat untuk melihatnya sendirian, berdiri di depan Mask of the Dragon Queen yang baru selesai disatukan dari lima dragon mask. Tangannya gemetar sesaat sebelum dia mengenakannya — bukan keraguan soal rencananya, keraguan soal dirinya sendiri, apakah dia layak jadi orang yang membawa mask itu setelah semua yang dia korbankan untuk sampai ke titik ini. Dia menyembunyikan gemetar itu secepat dia sadar tangannya sendiri melakukannya.
@@ -966,12 +967,12 @@ ATURAN CALLBACK:
 STARTER LOG (berdasarkan momen yang sudah dibangun di kampanye ini):
 
 Karakter | Detail Sensorik                                                              | Scene Asal                    | Target Callback                                              | Status
-Rogue    | Bau tembaga — tangan tergenggam seperti memegang sesuatu saat bangun         | Long Rest Dragon's Rest        | Saat membuka manifest CROWN-7 di cult caravan (Ch.4)        | Belum
-Wizard   | Lilin padam setiap kali mendekati tulisan tangan rekan akademis              | Long Rest Dragon's Rest        | Saat pertama melihat tulisan tangan Rath Modar (Ch.8)       | Belum
+Rogue    | Bau tembaga — tangan tergenggam seperti memegang sesuatu saat bangun         | Long Rest Dragon's Rest        | Saat membuka manifest CROWN-7 di kilang Greenest (Versi 1 Ch.5) | Belum
+Wizard   | Lilin padam setiap kali mendekati tulisan tangan rekan akademis              | Long Rest Dragon's Rest        | Saat pertama melihat tulisan tangan Rath Modar (Versi 1 Ch.10) | Belum
 Fighter  | Bau belerang tipis di angin malam — tidak ada sumbernya                      | Long Rest Dragon's Rest        | Detik sebelum duel Cyanwrath dimulai                        | Belum
 Paladin  | Cara seseorang menatap saat ditinggal — bukan kotanya, tapi cara matanya     | Long Rest Dragon's Rest        | Council of Waterdeep — saat harus pilih faksi di depan semua orang | Belum
 Cleric   | Getaran sangat rendah di tulang dada — seperti lonceng besar berhenti dentang| Long Rest Dragon's Rest        | Saat Tragic Trigger aktif di Greenest — simbol kultus di tangan | Belum
-Rogue    | Tekstur sisi torehan koin Gilded Gallows                                     | Prolog, Neverwinter (koin sendiri) — diperkuat lihat tato Tarak di Ch.1 | Saat pertama kontak Zhentarim di Ch.4                       | Belum
+Rogue    | Tekstur sisi torehan koin Gilded Gallows                                     | Prolog, Neverwinter (koin sendiri) — diperkuat lihat tato Tarak di Ch.1 | Saat pertama kontak Zhentarim (Versi 1 Ch.5, pos Dalan)     | Belum
 Fighter  | Cara Runara berdiri — tanpa perlu pegangan apapun                            | Dragon's Rest                  | Saat bertemu Ulder Ravengard untuk pertama kali             | Belum
 Wizard   | Tulisan rekan akademis — huruf makin kecil di ujung halaman, seperti kehabisan waktu | Fragmen 3, Clifftop Observatory | Saat membaca nama Rath Modar di dokumen baru di Tyranny | Belum
 Cleric   | Sup ikan Runara — terlalu asin, mangkuk kayu retak di satu sisi              | Dragon's Rest, malam pertama   | Momen pertama Cleric harus beri makan atau rawat korban perang Greenest | Belum

@@ -5,7 +5,7 @@
 
 ## CATATAN DM — SEBELUM MULAI
 
-Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua chapter yang dijahit: **Jembatan** (perjalanan darat dari Neverwinter ke Greenest) dan **Greenest in Flames** (arc resmi Tyranny of Dragons, Chapter 1). Tone bergeser di sini — bukan tiba-tiba, tapi merayap. Rujuk System Instructions Section 1: dunia harus terasa makin berat tanpa pengumuman.
+Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua chapter yang dijahit: **Jembatan** (perjalanan laut dan darat dari Neverwinter ke Greenest) dan **Greenest in Flames** (arc resmi Tyranny of Dragons, Chapter 1). Tone bergeser di sini — bukan tiba-tiba, tapi merayap. Rujuk System Instructions Section 1: dunia harus terasa makin berat tanpa pengumuman.
 
 **Tiga hal yang DM jaga di chapter ini:**
 
@@ -29,17 +29,21 @@ Dia tidak bertanya apa yang terjadi di pulau itu. Dia menaruh lima gelas di meja
 
 *DM: Ini bukan scene panjang. Cukup satu momen untuk menandai bahwa dunia lama (Neverwinter, prolog) masih ada, tapi karakter-karakter ini sudah bukan orang yang sama dengan yang duduk di Anchor & Salt malam itu.*
 
-Tidak ada kapal langsung ke Greenest — kota itu terlalu jauh ke pedalaman, di jalur Uldoon Trail. Karakter bergabung dengan **karavan dagang kecil** menuju selatan, delapan hari perjalanan darat, dipimpin seorang pedagang tua bernama **Sorel** yang lebih peduli pada jadwalnya daripada pada penumpangnya.
+Tidak ada kapal langsung ke Greenest — kota itu jauh di pedalaman, di Uldoon Trail, ratusan mil dari laut. Jalur tercepat: kapal pantai ke selatan sampai Baldur's Gate, lalu jalan darat — Coast Way ke selatan melewati Beregost, kemudian berbelok ke timur menyusuri Uldoon Trail sampai Greenest.
+
+Kapal ke selatan berikutnya baru berangkat empat hari lagi. Di dermaga, seorang pedagang tua bernama **Sorel** — yang lebih peduli pada jadwalnya daripada pada penumpangnya — sedang mencari penjaga: sebelum kapal itu berangkat, dia harus menjemput muatan kayu dari tepi Neverwinter Wood, dua hari perjalanan gerobak ke timur. Kayu itu ikut kapal yang sama ke selatan, lalu dari Baldur's Gate karavan Sorel sendiri membawanya ke Greenfields lewat Uldoon Trail. Bayarannya kecil, tapi tumpangan sampai ke pedalaman sudah termasuk.
 
 ---
 
-## I.2 — DELAPAN HARI DI ULDOON TRAIL
+## I.2 — DARI NEVERWINTER KE ULDOON TRAIL (SEKITAR ENAM MINGGU)
 
-DM boleh mainkan perjalanan ini singkat — dua atau tiga scene kunci, bukan delapan hari harfiah. Rujuk System Instructions Section 7 (Kerangka Transisi).
+DM boleh mainkan perjalanan ini singkat — tiga atau empat scene kunci, bukan enam minggu harfiah. Rujuk System Instructions Section 7 (Kerangka Transisi).
 
-### SCENE — RERUNTUHAN THUNDERTREE (Hari ke-3)
+> *Catatan DM — hitungan waktu (jangan dipersingkat jadi "seminggu"):* dua hari gerobak ke tepi Neverwinter Wood dan dua hari kembali; sekitar dua minggu berlayar ke Baldur's Gate; lalu 25–30 hari gerobak sepanjang Coast Way dan Uldoon Trail — sekitar 550 mil, rute yang sama (arah sebaliknya) dengan yang nanti diambil gerobak kultus di Ch.8. Angka ini konsisten dengan jarak yang dipakai Ch.8 (Greenest–Elturel 200 mil, Baldur's Gate–Waterdeep 750 mil).
 
-Karavan berhenti semalam di dekat reruntuhan sebuah desa. Sorel menyebutnya **Thundertree** — pernah jadi desa kecil, sekarang cuma cerobong asap yang berdiri sendirian dan pondasi yang ditumbuhi ilalang.
+### SCENE — RERUNTUHAN THUNDERTREE (Hari ke-2, sebelum berlayar)
+
+Gerobak-gerobak kosong Sorel berhenti semalam di dekat reruntuhan sebuah desa di tepi Neverwinter Wood. Sorel menyebutnya **Thundertree** — pernah jadi desa kecil, sekarang cuma cerobong asap yang berdiri sendirian dan pondasi yang ditumbuhi ilalang.
 
 > *DM membaca:*
 >
@@ -59,7 +63,17 @@ Dia tidak tahu lebih dari itu.
 
 ---
 
-### SCENE — DALAN, PEDAGANG ULDOON TRAIL (Hari ke-5)
+### OPSIONAL — BEREGOST, KONTAK PERTAMA RUNARA
+
+Di Coast Way, sebelum berbelok ke Uldoon Trail, karavan bermalam di Beregost. Kalau party membawa perkamen Runara (Ch.4, Transisi ke Tyranny), nama pertama di daftarnya tinggal di sini — seorang penjual peta yang tidak pernah menyebut afiliasinya (Harper, rujuk Faction Fracture Seeds Ch.4).
+
+> **Kontak Beregost:** *(membaca nama Runara, melipat perkamen, mengembalikannya)* "Desa-desa di Greenfields dijarah sejak musim lalu. Bukan bandit — bandit nggak serapi itu." *(beat)* "Kalau kalian lewat sini lagi, saya mau dengar apa yang kalian lihat di sana."
+
+*Catatan DM: Satu scene pendek, bukan arc. Fungsinya cuma membayar janji Runara dan menanam wajah yang bisa dipakai lagi kalau party memilih jalur Beregost di Ch.7. Kontak Elturel dari daftar yang sama dibayar di Ch.8 (Ontharr Frume).*
+
+---
+
+### SCENE — DALAN, PEDAGANG ULDOON TRAIL (kira-kira pertengahan Uldoon Trail)
 
 Karavan singgah di sebuah pos dagang kecil di persimpangan jalan — beberapa gubuk, kandang kuda, dan satu pria paruh baya yang duduk di depan meja penuh barang: **Dalan**.
 
@@ -83,7 +97,7 @@ Kalau Rogue menjawab dengan cara apapun yang menunjukkan dia bukan orang yang ak
 
 ---
 
-### SCENE — KONTAK ZHENTARIM (Hari ke-6, opsional/organik)
+### SCENE — KONTAK ZHENTARIM (malam yang sama di pos Dalan, opsional/organik)
 
 Kalau Rogue menunjukkan koin Gilded Gallows secara terbuka (ke Dalan atau ke siapapun), atau kalau DM ingin memicu ini secara proaktif: seorang wanita bertopi lebar duduk di meja yang sama malam itu, dan tidak pernah memperkenalkan diri.
 
@@ -97,7 +111,7 @@ Dia pergi sebelum Rogue bisa bertanya nama. Yang tertinggal: satu keping kertas 
 
 ## I.3 — TIBA DI ULDOON TRAIL, MENJELANG GREENEST
 
-Hari kedelapan. Sorel bersiap membelokkan karavannya ke arah timur, menjauh dari Greenest — dia punya urusan lain, dan tidak berniat mendekati kota yang katanya "sedang ada masalah."
+Hampir sebulan sejak meninggalkan Baldur's Gate. Sorel bersiap membelokkan karavannya ke jalan cabang, menjauh dari Greenest — dia punya urusan lain, dan tidak berniat mendekati kota yang katanya "sedang ada masalah."
 
 > **Sorel:** *(sambil mengikat tali kuda)* "Kalian bilang mau ke Greenest. Saya berhenti di sini." *(menunjuk ke arah asap tipis di kejauhan yang belum jelas apa itu)* "Ada yang bilang asap dari dapur umum yang kebakaran. Ada yang bilang lain." *(mengangkat bahu)* "Saya nggak nanya lebih jauh. Kalian juga sebaiknya nggak usah nanya sampai kalian sampai sana sendiri."
 

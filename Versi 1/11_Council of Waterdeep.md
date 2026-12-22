@@ -5,7 +5,7 @@
 
 ## CATATAN DM — SEBELUM MULAI
 
-Ini adalah pintu masuk ke **Rise of Tiamat** — separuh kedua epik ini. Skalanya melompat drastis: dari kastil terbang satu ke seluruh Sword Coast yang harus bersatu. Chapter ini bukan dungeon crawl — ini **hub politik** yang akan dikunjungi ulang empat kali sepanjang sisa campaign, tiap kali dengan taruhan yang lebih besar.
+Ini adalah pintu masuk ke **Rise of Tiamat** — separuh kedua epik ini. Skalanya melompat drastis: dari kastil terbang satu ke seluruh Sword Coast yang harus bersatu. Chapter ini bukan dungeon crawl — ini **hub politik** yang bersidang empat kali sepanjang sisa campaign (sesi pertama di file ini, Bagian III–IV; sesi kedua sampai keempat di Bagian V), tiap kali dengan taruhan yang lebih besar.
 
 **Tiga hal yang DM jaga di chapter ini:**
 
@@ -23,7 +23,7 @@ Kalau Skyreach Castle jatuh atau direbut, party kembali ke Waterdeep dengan cara
 
 > **Gagak (dengan suara Leosin):** "Leosin Erlanthar mengirim selamat sehangat-hangatnya! Tolong pakai hadiah yang dibawa burung ini untuk menemui saya di Waterdeep secepatnya."
 
-Dari udara pegunungan yang tajam dan sunyi total di Skyreach Castle, lingkaran teleportasi melemparkan mereka langsung ke tengah kebisingan yang nyaris memekakkan telinga: pedagang berteriak, roda gerobak berderit di atas batu, ribuan orang yang tidak tahu dan tidak peduli apa yang baru saja party lakukan di atas awan. Waterdeep tidak berhenti untuk siapapun — dan untuk pertama kalinya sejak Neverwinter, mereka berdiri di kota yang benar-benar besar, kota yang membuat Greenest terasa seperti dusun. Beri waktu sebentar sebelum melangkah lebih jauh — DM: ini act break nyata (rujuk catatan penutup Ch.10). Biarkan pemain bernapas, beli makanan panas yang bukan sup ikan Runara, sebelum dunia mendorong mereka ke arah berikutnya.
+Dari udara pegunungan yang tajam dan sunyi total di Skyreach Castle, lingkaran teleportasi melemparkan mereka langsung ke tengah kebisingan yang nyaris memekakkan telinga: pedagang berteriak, roda gerobak berderit di atas batu, ribuan orang yang tidak tahu dan tidak peduli apa yang baru saja party lakukan di atas awan. Waterdeep tidak berhenti untuk siapapun. Terakhir kali mereka di sini, mereka cuma penjaga karavan yang menyamar dan lewat semalam di belakang gerobak kultus (Ch.8). Sekarang, untuk pertama kalinya, mereka berdiri di kota sebesar ini sebagai orang yang dipanggil — kota yang membuat Greenest terasa seperti dusun. Beri waktu sebentar sebelum melangkah lebih jauh — DM: ini act break nyata (rujuk catatan penutup Ch.10). Biarkan pemain bernapas, beli makanan panas yang bukan sup ikan Runara, sebelum dunia mendorong mereka ke arah berikutnya.
 
 ---
 
@@ -132,7 +132,7 @@ Di antara para delegasi, seorang tiefling anggun bernama **Rian Nightshade** dip
 
 Kalau Wizard membawa surat-surat dari kamar Rath Modar (Ch.10) ke Leosin atau Ontharr Frume, mereka menerimanya dengan serius — bukti fisik keterlibatan Red Wizards jadi amunisi diplomatik penting untuk sesi-sesi council berikutnya.
 
-> *Catatan DM:* 1.000 XP untuk party (rujuk Ch.10). Ini juga menanam benih untuk **Mission to Thay** nanti — sesi council ketiga/keempat akan meminta party menjadi utusan ke Thay sendiri.
+> *Catatan DM:* 1.000 XP untuk party (rujuk Ch.10). Ini juga menanam benih untuk **Mission to Thay** nanti — setelah sesi ketiga, begitu mask palsu Xonthal's Tower terbongkar, utusan Thay menghubungi council dan party diminta jadi utusan ke Thay sendiri (Ch.16 Bagian I; reaksi faksi dibahas di sesi keempat, Bagian V).
 
 ---
 
@@ -149,6 +149,80 @@ Dua benang utama terbuka dari sesi pertama ini:
 > "Kalian sudah berdiri di depan orang-orang paling berkuasa di Sword Coast, dan mereka mendengarkan. Bukan karena kalian punya gelar atau pasukan — karena kalian sudah membuktikan diri di tempat-tempat yang tidak ada satupun dari mereka berani datangi sendiri. Tapi kekuasaan yang mereka tawarkan datang dengan harga: sekarang setiap keputusan kalian jadi bahan pertimbangan politik, bukan cuma pertahanan diri."
 
 *Karakter naik ke level 9.*
+
+---
+
+## BAGIAN V — SESI COUNCIL KEDUA, KETIGA, DAN KEEMPAT
+
+*Council of Waterdeep bersidang empat kali sepanjang Rise of Tiamat. Sesi pertama ada di Bagian III–IV di atas. Tiga sesi berikutnya dijalankan DI ANTARA chapter lain — bukan sebagai chapter sendiri — tiap kali party kembali ke Waterdeep. Tiap sesi punya dua fungsi: **follow-up** (faksi menilai hasil chapter sebelumnya) dan **setup** (benang ke chapter berikutnya). Semua penilaian masuk ke Faction Scorecard di bawah; total di sesi keempat menentukan pasukan di Ch.17 (I.3).*
+
+*Tidak ada level up di sesi-sesi ini — level up tetap mengikuti chapter masing-masing.*
+
+---
+
+### SESI KEDUA — SERANGAN NAGA MENINGKAT
+
+**Kapan:** setelah Sea of Moving Ice (Ch.12) dan perburuan Varram (Ch.13 Bagian I) — atau setelah party memutuskan tidak mengejar Varram (Ch.13, Percabangan Nyata).
+
+**Wajah baru:** Laeral Silverhand sekarang duduk di kepala meja sebagai Open Lord Waterdeep; Dagult Neverember duduk di sisi kanannya, bersama seorang wanita yang diperkenalkan sebagai **Elia** (lihat setup Naga Metalik di bawah). Delegasi melaporkan serangan naga di wilayah masing-masing — biarkan terasa bahwa situasinya memburuk di semua tempat sekaligus.
+
+**Follow-up — Varram (Ch.13 Bagian I):**
+- *Varram dibawa hidup-hidup:* sebagian besar delegasi puas. Connerad Brawnanvil menuntut Varram diadili menurut hukum dwarf. Delaan Winterhound (Emerald Enclave) justru tidak senang — menurutnya tawanan seperti itu cuma mengundang upaya penyelamatan.
+- *Varram dibunuh party:* Harper kecewa karena dia tidak diinterogasi dulu; Connerad kecewa karena dia tidak diadili.
+- *Party tidak mengejar Varram:* catat rasa hormat yang lebih rendah sesuai Ch.13 (Percabangan Nyata) — delegasi mendengar kabar "wyrmspeaker putih tewas di tangan yuan-ti" dari mata-mata Harper, bukan dari party.
+
+**Follow-up — Sea of Moving Ice (Ch.12):** kalau Maccath diselamatkan dan properti Hosttower dikembalikan, **Arcane Brotherhood** mulai duduk di council sejak sesi ini (isi baris "(belum hadir)" di Scorecard). Semua senang — kecuali Ontharr Frume, yang tahu Brotherhood tidak pernah mengawasi pengetahuan apa yang dikejar anggotanya. Dia tidak kehilangan rasa hormat ke party karena ini, tapi juga tidak bertambah.
+
+**Setup — Neronvain (Ch.13 Bagian II):** Delaan melaporkan serangan naga di Misty Forest. Raja Melandrach menepisnya — serangan sudah berhenti sejak elf-nya memperkuat patroli. Dari sini Delaan mendekati party (Ch.13 II.1). *Kalau party sudah menyelesaikan Neronvain sebelum sesi ini (Ch.13 membolehkan urutan bebas), lewati setup ini dan pindahkan follow-up Neronvain dari sesi ketiga ke sini.*
+
+**Setup — Naga Metalik (Ch.14 Bagian II):** Elia adalah naga perak **Otaaryliakkarnos** dalam wujud manusia. Dia membawa undangan ke dewan naga metalik, dan delegasi menunjuk party sebagai duta. Karena Elia hanya mau menerbangkan party kalau mereka berangkat segera (Ch.14 II.1), Dewan Naga biasanya dijalankan sebelum Neronvain.
+
+---
+
+### SESI KETIGA — MENGHITUNG KEMENANGAN
+
+**Kapan:** setelah Neronvain (Ch.13 Bagian II) dan Dewan Naga (Ch.14 Bagian II).
+
+**Follow-up — Neronvain (Ch.13 Bagian III):** seluruh council lega serangan di Misty Forest berhenti. Ini momen Raja Melandrach muncul lagi setelah reveal putranya (payoff Emotional Memory Log Ch.13). Dia tidak membahasnya — sesuai catatan Ch.13, dia tidak akan pernah membicarakan putranya secara terbuka lagi.
+
+> **Raja Melandrach:** *(tanpa menatap siapapun)* "Misty Forest berterima kasih." *(beat)* "Hanya itu yang akan saya katakan soal Misty Forest."
+
+Mulai sesi ini dia tidak lagi menghalangi negosiasi. Dia juga tidak keberatan party merekrut Red Wizards, raksasa, atau bahkan iblis — asal mereka ditempatkan di depan barisan elf-nya saat perang.
+
+**Follow-up — Naga Metalik: TAGIHAN KONSESI (Ch.14 II.3 dan tabel Dewan Naga):** inilah "sesi berikutnya" yang dijanjikan Ch.14. Tagih setiap janji yang party buat atas nama faksi lain:
+- *Permintaan maaf elf soal Dracorage mythal (Protanther):* Melandrach memenuhinya karena kehormatan menuntut begitu — dan membenci party karena memaksanya.
+- *Permintaan maaf dwarf dan pengembalian kulit naga (Otaaryliakkarnos):* Connerad tidak senang. Menurutnya, tradisi dragonmoot dwarf menyelamatkan banyak nyawa, dan naga yang terluka di sana pasti sedang berbuat ulah.
+- *Bagian harta kultus:* tiap bagian yang dijanjikan mengurangi rasa hormat satu faksi, dalam urutan Ch.14 II.3 (Neverember, Connerad, Melandrach, Laeral, Ravengard, Delaan, Remallia Haventree, Isteval).
+- *Semua dragon mask diserahkan ke naga metalik (Ileuthra):* kalau party memegang Black Dragon Mask dari Ch.10, janji ini berarti mask itu tidak boleh diklaim faksi manapun setelah perang. Catat siapa yang kecewa.
+- *Kalau Dewan Naga gagal:* Elia sudah pergi dari Waterdeep (Ch.14 II.4), dan kursi kosongnya terasa di sini.
+
+Kalau naga metalik setuju membantu, semua delegasi terkesan — bahkan yang faksinya harus membayar konsesi.
+
+**MOMEN PALADIN — SIAPA YANG DILINDUNGI:** kalau naga metalik bergabung, party yang membagi naga ke faksi-faksi. Naga untuk anggota Lords' Alliance menjaga ibu kota delegasi itu; naga untuk Harper dipakai mengumpulkan intel; Order of the Gauntlet mengirimnya ke Elturel; Emerald Enclave mengirimnya ke Grandfather Tree. Party juga boleh menugaskan naga ke wilayah tertentu — tiap naga menghentikan serangan drakonik dalam radius 100 mil. Ini payoff Emotional Memory Log Ch.6: panggil roti keras yang dibagi Corwin, potongan kecil untuk dirinya sendiri, saat Paladin ikut menentukan wilayah mana yang tidak dapat perlindungan. Hasil pembagian ini dihitung di sesi keempat.
+
+**Setup — Xonthal's Tower (Ch.15):** pesan pembelotan Iskander sampai ke party (lewat kontak Zhentarim, surat, atau pesan bisikan — Ch.15 Bagian I), dan council menilai risikonya sepadan.
+
+*Tawaran Thay (Ch.16) belum datang di sesi ini — sesuai Ch.16 Bagian I, Nyh Ilmichh baru menghubungi council setelah mask palsu Xonthal's Tower terbongkar.*
+
+---
+
+### SESI KEEMPAT — PERSIAPAN SERANGAN
+
+**Kapan:** setelah Xonthal's Tower (Ch.15) dan Mission to Thay (Ch.16), tepat sebelum Ch.17.
+
+Ratusan naga chromatic terlihat di sekitar Well of Dragons. Ini pertemuan terakhir para pemimpin faksi dengan party. Di akhir sesi, tiap delegasi mengambil keputusan akhir soal dukungan mereka.
+
+**Follow-up — Xonthal's Tower (Ch.15): KECURIGAAN MATA-MATA:** sejak mask palsu terbongkar (Ch.15 Bagian VI), delegasi saling curiga. Kecurigaan paling mudah jatuh ke **Dala Silmerhelve**, yang sejak sesi pertama menolak menyebut sumber infonya soal Draakhorn (Bagian II di atas). Kalau naga perunggu **Nymmurh** bersikap friendly ke party di Dewan Naga, dia bisa menjamin Dala secara diam-diam lewat party — sumber Dala memang dia. Kalau tidak, Dala tetap dicurigai sampai akhir, dan Harper menarik sebagian kepercayaannya. Jangan pernah mengonfirmasi mata-mata yang sebenarnya — kultus cukup punya Red Wizard yang sanggup membuat duplikat (Ch.15 Bagian I).
+
+**Follow-up — kepemilikan Xonthal's Tower (MOMEN ROGUE):** di sela sesi, Rian Nightshade minta bertemu party secara privat. Zhentarim ingin menara itu dan mau membeli klaim party (yang didapat lewat penaklukan) seharga 50.000 gp, plus *potion of greater healing*, *potion of frost giant strength*, dan *spell scroll of earthquake*. Harganya bisa naik sampai 25.000 gp lagi kalau party membantu mengatur syarat dukungan Zhentarim yang disetujui faksi lain. Keputusan ini mewarnai epilog Rogue (Ch.17).
+
+**Follow-up — Thay (Ch.16), kalau aliansi tercapai:** Harper, Melandrach, dan Neverember terkesan dengan diplomasinya. Sir Isteval, Connerad, dan Order of the Gauntlet menolak bahkan untuk membuka dialog dengan Red Wizards. Laeral dan Ravengard menganggap Thay tidak bisa ditebak tapi perlu. **Cleric** ada di tengahnya — Ontharr Frume menatapnya, bukan party, saat Order menyatakan keberatan. Apapun sikap Cleric di sini masuk ke epilog Order of the Gauntlet (Ch.17).
+
+**Follow-up — pembagian naga metalik (dari sesi ketiga):** faksi yang tidak mendapat naga menderita parah akibat serangan kultus, dan sebagian delegasinya menyalahkan party. Hanya Isteval, Connerad, dan Harper yang tetap menghormati party apapun pembagiannya.
+
+**MOMEN FIGHTER — RENCANA SERANGAN:** Ulder Ravengard meminta Fighter (kalau kesan dari sesi pertama bertahan) memaparkan rencana penempatan pasukan untuk Well of Dragons. Ini yang dimaksud Ch.17 I.3: "Biarkan party merasa mereka membantu merencanakan penempatan pasukan."
+
+**Hasil akhir:** jumlahkan kesan tiap faksi dari Faction Fracture Seeds semua chapter sejak Ch.11 plus empat sesi ini. Faksi dengan dukungan penuh hadir di Ch.17 I.3. Faksi yang gagal diyakinkan tidak hadir — dan ketidakhadiran itu harus terasa di sana.
 
 ---
 

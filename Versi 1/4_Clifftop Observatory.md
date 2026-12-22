@@ -348,9 +348,11 @@ Tidak ada roll yang diperlukan. Lanjutkan ke D4 atau D5.
 
 *Jauh di bagian belakang jurnal, di antara halaman-halaman catatan astronomi, ada halaman yang tertulis dalam gaya yang sangat berbeda — tergesa-gesa, tulisannya tidak serapi sisanya. Tintanya lebih muda dari halaman sekitarnya:*
 
-> *"Data koordinat astral Stormwreck terkonfirmasi. Jalur sihir dari situs kematian Sharruth sejajar dengan parameter ritual utama. Penyelarasan komet King-Killer Star akan memperkuat pengisian Lima Masker Naga. Data ini dikirim ke Rath Modar untuk finalisasi. — R.M."*
+> *"Data koordinat astral Stormwreck terkonfirmasi. Jalur sihir dari situs kematian Sharruth sejajar dengan parameter ritual utama. Penyelarasan komet King-Killer Star akan memperkuat pengisian Lima Masker Naga. Data ini dikirim ke Rath Modar untuk finalisasi."* — *tanpa nama; cuma stempel cakar lima jari di pojok halaman.*
 
 *Dan di bawahnya, tulisan tangan yang berbeda — lebih kecil, lebih terburu-buru:*
+
+> *Catatan DM — dua tangan, dua penulis:* Memo pertama adalah laporan kultus yang dicegat (penulisnya juru tulis kultus, bukan Rath Modar — Rath Modar adalah *penerima* data itu). Catatan kedua di bawahnya adalah tulisan rekan akademis Wizard, yang menyelipkan memo curian itu ke jurnal ini. Payoff data ini ada di Ch.10 (catatan pinggir Rath Modar di Skyreach) dan Ch.17 (II.1, Benang Stormwreck).
 
 > *"Seseorang tahu bahwa aku menemukan hubungan antara pergerakan Kultus dan komet ini. Seseorang yang memakai jubah merah. Kalau aku tidak kembali, bawa catatan ini ke yang bisa menggunakannya. Tujuan sesungguhnya bukan Stormwreck — Stormwreck hanya batu baterai. Cari nama: Rath Modar."*
 

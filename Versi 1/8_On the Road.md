@@ -37,6 +37,8 @@ Perjalanan 200 mil ke Elturel memakan enam hari berkuda. DM boleh mainkan ini si
 
 Kalau party bertanya soal Leosin, tidak ada yang mengenalnya (kecuali dia belum lama berangkat). Kalau bertanya soal **Ontharr Frume**, siapapun menunjukkan mereka ke markas informal fraksinya — sebuah tavern bernama **A Pair of Black Antlers**.
 
+> *Catatan DM — kontak Elturel dari perkamen Runara (Ch.4):* Nama kedua di perkamen itu adalah **Ontharr Frume**. Kalau party menunjukkan perkamen itu (atau menyebut nama Runara) di depannya, dia berhenti tertawa sesaat. **Ontharr:** "Runara? Dari pulau itu?" *(menatap perkamen lebih lama dari perlu)* "Dia nggak pernah kasih nama saya ke sembarang orang." *(beat)* "Oke. Berarti kalian nggak perlu buktiin apa-apa lagi ke saya malam ini." Party otomatis mendapat kesan baik untuk adegan "Malam itu" di bawah. Frume tidak tahu wujud asli Runara — jangan biarkan dia membocorkannya.
+
 ---
 
 ## I.3 — ONTHARR FRUME
@@ -87,7 +89,7 @@ Malam itu, Frume memastikan party dilengkapi pakaian dan perlengkapan baru — m
 
 ## II.1 — BALDUR'S GATE
 
-Perjalanan sungai berlangsung tanpa insiden. Baldur's Gate adalah pusat dagang sibuk di atas tebing menghadap pelabuhan alami — terbagi tiga: Upper City (elit), Lower City (pedagang), Outer City (buruh, di luar tembok).
+Perjalanan sungai berlangsung tanpa insiden. Ini kali kedua party melihat Baldur's Gate — yang pertama cuma sekilas dari dermaga ke Outer City, waktu mereka pindah dari kapal ke karavan Sorel dalam perjalanan ke Greenest (Ch.5). Kali ini mereka harus benar-benar tinggal. Baldur's Gate adalah pusat dagang sibuk di atas tebing menghadap pelabuhan alami — terbagi tiga: Upper City (elit), Lower City (pedagang), Outer City (buruh, di luar tembok).
 
 Gerobak, hewan tunggang, bahkan anjing dilarang masuk kota — jalan-jalannya terlalu sempit dan licin. Itu sebabnya kota ini jadi pusat dagang sibuk: barang harus dibongkar di Outer City, dibawa lewat kota dengan kuli, lalu dimuat ulang ke gerobak lain di sisi utara.
 

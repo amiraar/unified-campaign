@@ -249,7 +249,7 @@ Yang masih masuk akal, dan yang sudah dijanjikan sebelum mereka turun ke gua: Le
 
 **Level up narasi:**
 
-> "Gua ini nggak punya treasure besar yang mengubah hidup kalian. Yang berubah adalah pemahaman kalian: musuh ini nggak cuma menyerang dan mundur. Mereka membangun sesuatu — pelan, sabar, terkoordinasi lewat rute yang sudah kalian lacak empat kali sekarang. Naerytar bukan lagi nama asing."
+> "Gua ini nggak punya treasure besar yang mengubah hidup kalian. Yang berubah adalah pemahaman kalian: musuh ini nggak cuma menyerang dan mundur. Mereka membangun sesuatu — pelan, sabar, terkoordinasi lewat rute yang sudah kalian lacak dari satu dokumen ke dokumen berikutnya. Naerytar bukan lagi nama asing."
 
 *Karakter naik ke level 5 (kalau belum di Ch.6).*
 
