@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 1 → 2, setelah Tarak menerima Ruby Morel.
+- **Inti:** Tarak butuh jamur Ruby Morel dari gua myconid. Pemimpin myconid, Sinensa, tidak sadar karena asap dari gua kristal. Buka sumbernya, Sinensa bangun, jamurnya didapat.
+- **Harus kejadian:** Fragmen Kultus #1 dengan kode CROWN-7 di B3 (VI). Dua fume drake dan kristal oranye di B6 (IX). Sinensa bangun dan memberi Ruby Morel (X).
+- **Boleh dilewati:** Gurita di B1 bisa dilewati dengan umpan makanan bau; XP-nya sama. Semua beat perjalanan pulang (XI) — pilih satu atau dua.
+- **Pilihan yang ngubah cerita:** Fragmen dibawa pulang atau tidak. Kalau terlewat, kode CROWN-7 muncul lagi di Ch.5 dan Ch.6.
+- **DC kunci:** Violet fungi: Perception/Nature 12. Ruby Morel: Nature 12. Sarang stirge: Nature 15. Kristal oranye: Nature/Perception 10. Fume drake meledak saat mati: Con 11.
+- **Kalau mentok:** Myconid bicara lewat Rapport Spores dan bisa menunjuk ke B6. Short Rest bisa di B4. Long Rest di dalam B6 butuh Con save 13.
+- **Catat:** Siapa yang pegang Fragmen #1, siapa yang tahu artinya, dan apa yang Rogue katakan ke party.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah **eskalasi pertama**. Dragon's Rest mengajarkan karakter tentang dunia kecil yang personal. Seagrow Caves mengajarkan bahwa dunia kecil itu duduk di atas sesuatu yang jauh lebih besar — dan sesuatu yang besar itu sedang bocor.
@@ -15,7 +28,7 @@ Chapter ini adalah **eskalasi pertama**. Dragon's Rest mengajarkan karakter tent
 
 **Tone benchmark chapter ini:** *Bayangan masalah global pertama kali terasa bukan lewat naga yang terbang, tapi lewat jamur yang membusuk dan ikan yang mati terdampar tanpa bekas luka.*
 
-**Internal Micro-Beat reminder:** Di setiap ronde genap combat, satu kalimat sensory per karakter paling relevan. Bukan narasi panjang. Hanya satu kalimat.
+**Micro-Beat (opsional):** satu kalimat sensorik untuk satu karakter, maksimal sekali per ronde, cuma kalau tempo combat butuh. Daftar di bawah adalah menu — rujuk System Instructions Section 4.
 
 ---
 
@@ -144,14 +157,14 @@ Ketika mereka memasuki terowongan air atau mencoba menuruni tangga ke B1:
 
 **Mekanis:** Spore Servant Octopus, statistik di Appendix B Stormwreck Isle.
 
-**Combat Micro-Beats (ronde genap):**
+**Combat Micro-Beats (opsional, pilih satu):**
 
 *Ronde 2 — pilih karakter paling relevan:*
 - Kepada Cleric: *"Air masuk ke mantelmu dari bawah. Berat basah yang tidak kamu perhitungkan."*
 - Kepada Fighter: *"Salah satu tentakel lewat cukup dekat untuk kamu rasakan tekanan airnya di wajahmu."*
 - Kepada Wizard: *"Spora dari tubuhnya mengapung ke arahmu — terlalu kecil untuk dihindari, terlalu banyak untuk diabaikan."*
 - Kepada Rogue: *"Kamu di posisi terbaik — tapi lantai batu di bawah air lebih licin dari yang terlihat."*
-- Kepada Paladin: *"Satu detik kamu berpikir tentang siapa yang membuat makhluk ini. Tidak ada waktu untuk menyesali itu sekarang."*
+- Kepada Paladin: *"Di bawah jamur yang menutupi kepalanya masih kelihatan mata gurita — keruh, tidak berkedip, tidak mengikuti gerakanmu."*
 
 *Ronde 4 — jika combat masih berlanjut:*
 > *(ke karakter dengan HP terendah)* "Kamu sudah berdiri di air dingin cukup lama sampai jari-jari kakimu mati rasa."
@@ -287,9 +300,9 @@ Jika pemain menghabiskan lebih dari satu menit di gudang, atau bergerak lebih da
 
 *Sprout melarikan diri ke B4. Mereka tidak bodoh.*
 
-**Setelah stirge:*
+**Setelah stirge:**
 
-> "Ruangan itu sunyi lagi. Tapi kamu sadar sesuatu: myconid sprout yang berlari tadi sudah jauh. Dan bau belerang di sini lebih kuat dari di pintu masuk."
+> "Ruangan itu sunyi lagi. Tapi ada yang berubah: myconid sprout yang berlari tadi sudah jauh. Dan bau belerang di sini lebih kuat dari di pintu masuk."
 
 ---
 
@@ -307,11 +320,11 @@ Jika pemain menghabiskan lebih dari satu menit di gudang, atau bergerak lebih da
 
 *Jika ada karakter yang duduk diam cukup lama untuk merasakan:*
 
-> "Ada sesuatu yang memancar dari empat myconid yang dalam meld itu — bukan pesan, bukan gambar yang bisa diartikan. Lebih seperti nada. Seperti suara satu not yang sangat rendah yang kamu tidak dengar tapi rasakan di tulang selangkangmu. Bukan menyakitkan. Tapi berat — berat dengan cara yang membuatmu sadar bahwa ada sesuatu di dunia yang lebih tua dari apapun yang pernah kamu temui."*
+> "Ada sesuatu yang memancar dari empat myconid yang dalam meld itu — bukan pesan, bukan gambar yang bisa diartikan. Lebih seperti nada. Seperti suara satu not yang sangat rendah yang kamu tidak dengar tapi rasakan di tulang selangkamu. Bukan menyakitkan. Tapi berat — berat dengan cara yang membuatmu sadar bahwa ada sesuatu di dunia yang lebih tua dari apapun yang pernah kamu temui."*
 
 *Jika pemain bertanya kepada Agric tentang kondisi koloni — melalui Rapport Spore:*
 
-> "Gambat datang: pemimpin. Sinensa. Dia terbaring, ungu-hitam di tepinya. Dan sumber. Arah barat, lebih dalam, bau yang kamu sudah kenal. Di bawah. Di bawah semuanya."
+> "Gambar datang: pemimpin. Sinensa. Dia terbaring, ungu-hitam di tepinya. Dan sumber. Arah barat, lebih dalam, bau yang kamu sudah kenal. Di bawah. Di bawah semuanya."
 
 ---
 
@@ -371,7 +384,7 @@ Begitu Enok selesai menyampaikan Rapport Spore soal kristal yang tersumbat, dia 
 
 > "Mereka muncul dari antara kristal — kamu tidak melihat mereka datang karena mereka adalah asap hijau yang berbentuk seperti naga kecil. Gerakan mereka seperti asap terbalik: bukan mengalir, tapi menghendaki."
 
-**Combat Fume Drake — Micro-Beats:**
+**Combat Fume Drake — Micro-Beats (opsional, pilih satu):**
 
 *Ronde 2:*
 - Kepada Fighter atau Paladin yang paling depan: *"Hawa panas dari tubuhnya terasa di balik pelindungmu."*
@@ -461,15 +474,17 @@ Begitu Enok selesai menyampaikan Rapport Spore soal kristal yang tersumbat, dia 
 
 ## BAGIAN XI: PERJALANAN PULANG — MOMEN KARAKTER
 
-*Ini bukan dimainkan dengan panjang. Tapi DM sisipkan satu atau dua beat kecil.*
+*Ini bukan dimainkan dengan panjang. Pilih satu atau dua beat kecil. Tiap beat berisi satu fakta atau detail dari DM, lalu satu pertanyaan ke pemain — jawabannya milik pemain (Batas Narasi, System Instructions Section 4).*
 
 ---
 
 **Jika Rogue membawa Fragmen Kultus:**
 
-Setengah jalan pulang, Rogue punya satu momen untuk memikirkan ini sendirian:
+Setengah jalan pulang, beri Rogue satu fakta dan satu pertanyaan:
 
-> "CROWN-7. Kamu sudah punya kode itu di kepalamu sejak kamu membacanya di gudang. Dan sekarang, dengan jarak antara kamu dan gua itu, kamu bisa mulai merasakan beratnya. Ini bukan kode lokal. Format ini — cara dia ditulis, cara dokumennya dibuat — ini format organisasi yang beroperasi lintas wilayah. Pertanyaannya bukan *apa* ini. Pertanyaannya adalah *seberapa besar* ini."
+> "CROWN-7. Kode itu bukan kode lokal. Format ini — cara dia ditulis, cara dokumennya dibuat — format organisasi yang beroperasi lintas wilayah."
+>
+> *"Kamu sekarang memegang ini, dan yang lain belum tentu tahu artinya. Apa yang kamu lakukan?"*
 
 *DM tidak perlu mengatakan ini ke pemain lain kecuali Rogue memilih untuk berbagi.*
 
@@ -487,7 +502,9 @@ Setengah jalan pulang, Rogue punya satu momen untuk memikirkan ini sendirian:
 
 Di perjalanan pulang, waktu yang cukup untuk duduk dan diam:
 
-> "Nama *Sharruth* yang datang dari Rapport Spore Sinensa tadi — kamu sudah dengar itu sebelumnya. Atau lebih tepatnya, kamu sudah *rasakan* sebelumnya, dalam doa-doa yang kadang tidak terasa seperti kamu yang mengucapkan tapi seperti kamu yang diucapi. Ada yang lebih tua dari naga manapun yang pernah kamu pelajari tertidur di bawah pulau ini. Dan Bahamut — tuhan yang kamu layani — punya hubungan langsung dengan apa yang mengurungnya di sana."
+> "Nama *Sharruth* di Rapport Spore Sinensa tadi cocok dengan yang diajarkan kuilmu: sesuatu yang sangat tua dikurung di bawah laut, dan yang mengurungnya bekerja atas nama Bahamut. Kalau nama itu masih punya berat di pulau ini, berarti kurungannya masih ada — atau masih perlu ada."
+>
+> *"Biasanya kamu berdoa jam segini. Malam ini, kamu berdoa? Dan kalau iya, soal apa?"*
 
 *DM tidak menjelaskan lebih. Biarkan ini menjadi beban yang dibawa sendiri.*
 
@@ -495,13 +512,19 @@ Di perjalanan pulang, waktu yang cukup untuk duduk dan diam:
 
 **Jika Paladin merasakan sesuatu setelah membersihkan gua dari violet fungi dan membantu Sinensa:**
 
-> "Ada satu momen tadi — ketika Sinensa akhirnya duduk dan Rapport Spore-nya menjangkau seluruh gua — di mana kamu merasakan sesuatu yang tidak ada dalam buku sumpahmu. Bukan perintah. Bukan tugas. Sesuatu yang lebih sederhana dan lebih sulit dari itu: pilihan yang sudah dibuat oleh orang lain, yang mungkin tidak sempurna, tapi yang dibuat dari tempat yang kamu kenali."
+> "Waktu Sinensa akhirnya duduk, dua penjaganya tidak bersorak. Mereka cuma berhenti berjaga — untuk pertama kalinya sejak kalian datang."
+>
+> *"Kamu juga punya seseorang yang kamu tinggalkan di Neverwinter. Apa orang itu kepikiran di jalan pulang ini, atau nggak sama sekali?"*
 
-*Bukan tentang Sinensa. Tentang seseorang lain yang dibiarkan di Neverwinter. Tapi kamu belum siap untuk kata-kata itu sekarang.*
+*Catatan DM: jawaban apapun sah, termasuk "nggak". Kalau pemain menjawab, tambahkan ke catatan Personal Anchor Paladin dari Prolog.*
 
 ---
 
-> "Rekan akademismu pernah menyebut Sharruth sekali, dalam surat yang sudah kamu baca berkali-kali. Bukan sebagai legenda — sebagai *variabel*. 'Jika dia masih ada, seluruh kalkulasi berubah.' Kamu ingat kalimat itu sekarang dengan cara yang tidak pernah kamu rasakan relevan sebelumnya."
+**Jika Wizard mendengar nama Sharruth (dari Fragmen Kultus atau Rapport Spore):**
+
+> "Rekan akademismu pernah menyebut Sharruth sekali, dalam surat yang kamu bawa. Bukan sebagai legenda — sebagai *variabel*. 'Jika dia masih ada, seluruh kalkulasi berubah.'"
+>
+> *"Waktu pertama kali baca kalimat itu, kamu kira maksudnya apa?"*
 
 ---
 
@@ -549,7 +572,7 @@ Tarak menunggu di kebunnya. Sudah sore, cahaya mulai keemasan. Dia tidak berlari
 
 *Setelah chapter ini selesai — setelah Crystal Cave dibuka, setelah kembali ke Dragon's Rest, setelah Tarak menerima Ruby Morel — berikan level up ke 2.*
 
-*Cara DM menyampaikannya — per karakter, bukan satu narasi generik:*
+*Tanya dulu ke tiap pemain: "Setelah gua itu, apa yang berubah dari caramu bertarung, berdoa, atau belajar?" Pakai versi mereka. Teks di bawah cuma cadangan buat pemain yang minta DM yang narasiin:*
 
 **Cleric:**
 > "Kamu tidur lebih dalam dari yang pernah kamu rasakan sejak meninggalkan Neverwinter. Dan di tengah kedalaman itu, bukan mimpi — hanya keheningan. Keheningan yang terasa seperti sesuatu sedang memutuskan untuk percaya kepadamu. Kamu bangun dan tangan kananmu terasa lebih pasti dari kemarin."
@@ -581,7 +604,7 @@ Detail dari chapter ini yang masuk ke Emotional Memory Log:
 | Karakter | Detail Sensorik | Kapan Dipanggil Lagi |
 |---|---|---|
 | Semua | Bau belerang yang tidak hilang sepenuhnya setelah gua dibuka | Setiap kali encounter yang berhubungan dengan Sharruth atau Draakhorn di Tyranny |
-| Semua | "Nada" dari myconid meld — berat di tulang selangkang, bukan sesuatu yang didengar | Saat Paladin pertama menyaksikan corruption skala besar di kota — sama beratnya, beda sumbernya |
+| Semua | "Nada" dari myconid meld — berat di tulang selangka, bukan sesuatu yang didengar | Saat Paladin pertama menyaksikan corruption skala besar di kota — sama beratnya, beda sumbernya |
 | Cleric | Cara Sinensa siuman — sangat perlahan, seperti sesuatu yang telah berbaring sangat lama menemukan kembali cara gravitasi bekerja | Saat Cleric harus membangunkan seseorang dari kondisi putus asa — ingat betapa lama proses itu |
 | Rogue | Kulit kering tua di B3, tali yang diikat dengan presisi — bau tinta dan format kode profesional | Saat dokumen Cultus of the Dragon muncul lagi — bau dan tekstur yang sama |
 | Wizard | "Gambar yang lebih baru, lebih gelap: akar sakit, kolom basalt yang terasa panas dari dalam" — dari Rapport Spore Sinensa | Saat membaca catatan rekan akademis di D4 Observatory — kata 'Sharruth' yang tadinya legenda sekarang sudah ada wujudnya |

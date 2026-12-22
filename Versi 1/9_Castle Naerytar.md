@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 6 → 7, saat portal aktif.
+- **Inti:** Kastil di tengah rawa jadi titik transit harta kultus. Tiga kelompok di dalamnya saling benci. Party bisa memecah mereka, lalu mengikuti Rezmir lewat portal.
+- **Harus kejadian:** Buku catatan CROWN-7 dengan cap "SS" dan dilema Rogue (II.4). Rezmir dan Azbara Jos lolos ke portal (III.1). Party ikut lewat portal (IV).
+- **Boleh dilewati:** Observatorium, chapel, dan sebagian gua. Snapjaw bisa dilewati, tapi pemberontakannya jadi jauh lebih sulit.
+- **Pilihan yang ngubah cerita:** Pharblex dibujuk, sehingga bullywug menyerang dari belakang. Jalur CROWN-7 diputus, dibiarkan, atau dibagi — berpengaruh ke tiga permukiman dan ke Ch.17.
+- **DC kunci:** Lizardfolk tawanan: Intimidation 13 / Persuasion 16. Pharblex: Persuasion 16 / Deception 14. Snapjaw ke penjaga gerbang: Cha 10. Lemari Rezmir: 20/20, lalu Dex 15. Dagger of venom: Investigation 15.
+- **Kalau mentok:** Snapjaw menawarkan jalan masuk. Regalia dari Ch.7 bisa dipakai menyamar. Portal ada di area 13, di gua bawah kastil.
+- **Catat:** Pilihan Rogue soal CROWN-7, siapa yang pegang buku catatan, faksi kastil mana yang masih hidup.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Ini adalah titik akhir jalur yang sudah dilacak sejak Seagrow Caves — CROWN-7, muncul empat kali (tiga dokumen kultus: Seagrow Caves, kilang Greenest, kamp penjarah; satu lewat kertas Zhentarim di pos Dalan), dan jalur itu akhirnya punya nama: **Naerytar** — disebut eksplisit di manifest kamp penjarah (Ch.6) dan catatan Mondath di Dragon Hatchery (Ch.7). Chapter ini adalah payoff itu. Rujuk Emotional Memory Log setiap kali nama itu disebut sebelumnya.
@@ -227,7 +240,7 @@ Kalau pertarungan pecah sebelum percakapan ini selesai, satu-satunya perhatian J
 
 Berbeda dari Rezmir dan Jos, Borngray dan Pharblex punya segalanya untuk dipertaruhkan di sini — kekalahan berarti Borngray kehilangan pangkatnya yang susah payah diraih, dan Pharblex kehilangan basis untuk memerintah rawa setelah kultus pergi. Meski saling membenci, mereka bertarung bersama begitu pertempuran meletus, sambil membeli waktu untuk Rezmir dan Jos kabur.
 
-*Catatan DM: KECUALI party udah berhasil bujuk Pharblex duan (Percabangan Nyata di II.1) — kalau itu terjadi, Pharblex TIDAK bertarung buat Borngray, dan bullywug malah nyerang dari belakang. Cek itu dulu sebelum fight ini jalan.*
+*Catatan DM: KECUALI party udah berhasil bujuk Pharblex duluan (Percabangan Nyata di II.1) — kalau itu terjadi, Pharblex TIDAK bertarung buat Borngray, dan bullywug malah nyerang dari belakang. Cek itu dulu sebelum fight ini jalan.*
 
 Pertahanan terbaik mereka adalah mundur bertarung lewat kastil turun ke gua-gua, di mana lorong sempit dan giant frog menguntungkan mereka.
 
@@ -259,7 +272,7 @@ Party melangkah ke lingkaran, mengucap kata itu, dan dunia rawa yang lembap meng
 |---|---|---|
 | Rogue | Buku catatan CROWN-7 di Great Hall — payoff penuh jalur yang dilacak sejak Seagrow Caves | Council of Waterdeep — saat menyampaikan bukti ini ke faksi-faksi besar |
 | Wizard | Azbara Jos melepas topi, memperlihatkan tato — gestur kepercayaan yang disengaja | Saat pertama bertemu Rath Modar langsung (Ch.10) |
-| Semua | Rezmir bicara langsung untuk pertama kalinya — datar, tidak terancam, "kalian baru saja membuang waktu" | Konfrontasi final dengannya di endgame |
+| Semua | Rezmir bicara langsung untuk pertama kalinya — datar, tidak terancam, "Ambil apa yang kalian mau." | Konfrontasi final dengannya di endgame |
 | Semua | Command word "Draezir" dan sensasi berpindah dari rawa lembap ke udara pegunungan dingin | Setiap kali portal serupa muncul lagi di campaign |
 
 ## CATATAN DM — FACTION FRACTURE SEEDS (Castle Naerytar)
@@ -286,7 +299,7 @@ Party melangkah ke lingkaran, mengucap kata itu, dan dunia rawa yang lembap meng
 
 | Area | Aksi | DC |
 |---|---|---|
-| Interogasi lizardfolk tawanan | Intimidation/Persuasion | 10/15 |
+| Interogasi lizardfolk tawanan | Intimidation/Persuasion | 13/16 |
 | Snapjaw membujuk penjaga gerbang | Charisma (Snapjaw) | 10 |
 | Temukan dagger of venom di chapel | INT (Investigation) | 15 |
 | Lemari regalia Rezmir — deteksi jebakan | WIS (Perception) | 20 |

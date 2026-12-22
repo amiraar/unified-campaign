@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 9 → 10.
+- **Inti:** Mencari Maccath, satu-satunya orang yang tahu soal Draakhorn, di gunung es milik naga putih Arauthator.
+- **Harus kejadian:** Bertemu Maccath (III). Tahu bahwa Draakhorn dibawa kultus enam bulan lalu (III). Keputusan soal Arauthator (IV).
+- **Boleh dilewati:** Random encounter laut. Duel Orcaheart, kalau Bonecarver sudah mau bicara.
+- **Pilihan yang ngubah cerita:** Arauthator dibunuh atau diusir; dua-duanya membebaskan Ice Hunters. Properti Hosttower dikembalikan atau tidak: menentukan apakah Arcane Brotherhood ikut council.
+- **DC kunci:** Kecurangan duel: Perception 15. Ikan beracun: Perception 13 / Investigation 16, lalu Con 15. Membujuk Bonecarver: Persuasion 15. Ammunition of Slaying: Con 17.
+- **Kalau mentok:** Bonecarver tahu jalan masuk ke gua es. Maccath tahu letak sarang. Arauthator kabur di 100 HP atau kurang kalau lawannya tiga orang atau lebih.
+- **Catat:** Nasib Arauthator, Ice Hunters, Marfulb, dan Maccath. Berikutnya: Varram, atau sesi kedua council.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah jeda skala yang disengaja — dari politik ruang dewan ke kesunyian mutlak lautan es di utara Spine of the World. Ini tentang keberanian yang tidak ada saksinya, dan tentang penindasan yang sudah berlangsung lama sebelum party datang.

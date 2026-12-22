@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 14–15. Akhir campaign.
+- **Inti:** Dua pasukan bertemu di Well of Dragons. Sementara mereka bertempur, party masuk ke kuil untuk menghentikan ritual Sang Arsitek.
+- **Harus kejadian:** Sampai di kuil (I). Ritual lima Red Wizard selama sepuluh ronde (II.1). Penutup arc Wizard, dengan Rath Modar atau penggantinya (II.2). Menang atau kalah (III), lalu epilog tiap karakter (IV).
+- **Boleh dilewati:** Sang Ratu tidak harus muncul: ritual yang dihentikan juga kemenangan. Jangan mainkan pertempuran besar kotak per kotak.
+- **Pilihan yang ngubah cerita:** Lima hal yang melemahkan Sang Ratu (II.3): ritual terputus dua ronde berturut-turut; mask gabungan dihancurkan atau dibawa keluar; Black Dragon Mask sudah diamankan di Ch.10; kuil rusak parah; pengorbanan tawanan dihentikan.
+- **DC kunci:** Bersembunyi: Nature/Survival 17. Terowongan lama: Investigation/Perception 16. Tekanan Draakhorn: Str 18. Kristal Spark Sharruth: Arcana/Religion 15; AC 15, 40 HP (20 kalau CROWN-7 diputus).
+- **Kalau mentok:** Menghancurkan kristal melumpuhkan kapel merah dua ronde, jadi hitungan ritual kembali ke nol. Naergoth bisa diajak bekerja sama.
+- **Catat:** SEBELUM main: baca lagi semua Emotional Memory Log, Faction Scorecard, dan nasib Rezmir, Rath Modar, Galvan, serta CROWN-7.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Ini adalah akhir dari segalanya — chapter yang harus membuat siapapun yang memainkannya tidak akan pernah melupakannya. Setiap benang yang ditanam sejak Prolog di Neverwinter, setiap NPC yang party temui, setiap pilihan sulit tanpa jawaban bersih — semuanya berkumpul di sini.
@@ -232,6 +245,8 @@ Ini tidak harus mengakhiri campaign. Party mungkin selamat untuk melanjutkan per
 # BAGIAN IV — EPILOG: LIMA PILAR
 
 *DM: Ini bagian TERPENTING dari chapter ini. Jangan terburu-buru. Beri tiap pilar momen penutup yang layak — memanggil kembali NPC Anchor, Tragic Trigger, dan Shadow Line mereka masing-masing.*
+
+*Buka tiap epilog dengan pertanyaan ke pemainnya: "Setelah semua ini, karaktermu ada di mana, dan sama siapa?" Teks di bawah berisi apa yang NPC dan dunia tawarkan sebagai jawaban. Arti semuanya buat karakter itu, pemain yang menentukan (Batas Narasi, System Instructions Section 4) — jangan bacakan kalimat seperti "dia akhirnya menyadari" sebagai narasi.*
 
 ### CLERIC — ORDER OF THE GAUNTLET
 

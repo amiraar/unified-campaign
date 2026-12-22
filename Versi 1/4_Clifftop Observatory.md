@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 2 → 3.
+- **Inti:** Aidron, naga perunggu muda, hilang lima hari. Sparkrender, naga biru muda, menahannya di observatorium untuk sebuah ritual. Party masuk dengan moonstone key.
+- **Harus kejadian:** Aidron bebas (VIII). Jurnal di D4 dengan catatan Rath Modar dan rekan Wizard (VI). Runara membuka wujud aslinya, memberi sisik dan nama di Beregost dan Elturel (X). Alasan tiap karakter pergi ke Greenest (XII).
+- **Boleh dilewati:** Kobold di D3 bisa diajak bicara. Combat Sparkrender bisa dihindari. Ritual (IX) cuma jalan kalau syaratnya terpenuhi.
+- **Pilihan yang ngubah cerita:** Jalur menghadapi Sparkrender: menyelinap, bicara, atau melawan (VII). Dia kabur di 10 HP atau kurang, jadi bisa muncul lagi.
+- **DC kunci:** Kobold D3: Intimidation 13 / Persuasion 15. Rune jurnal: Perception 15, Arcana 11. Menyelinap di D5: Stealth 14, setengah party. Bicara dengan Sparkrender: Cha 12. Rasi Dragon of Dawn: Investigation 10. Napas petir: Dex 12.
+- **Kalau mentok:** Mek dan Minn tahu soal observatorium. Alur aus di dasar patung menunjukkan patungnya bisa diputar. Short Rest bisa di D3.
+- **Catat:** Nasib Sparkrender, siapa yang pegang jurnal dan sisik Runara, apakah rahasia Runara dijaga. Downtime 1 dari 3.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah klimaks arc Stormwreck Isle. Bukan karena pertarungannya paling besar — meski itu juga ada — tapi karena di sinilah semua yang terasa seperti serpihan di chapter-chapter sebelumnya mulai membentuk sesuatu yang bisa dikenali.
@@ -498,22 +511,22 @@ Combat dimulai.
 **Ronde 1:**
 > *(Sparkrender menarik napas — karakter Passive Perception tertinggi melihat tenggorokannya mulai bercahaya biru)* "Kalian memaksa ini sendiri!" *(Breath Weapon — Lightning Breath, Recharge 5, DC 12 Dex, 21 (6d6) lightning dalam garis 30 kaki × 5 kaki — stat block 2024 Blue Dragon Wyrmling; gagal save = full damage, berhasil = setengah)*
 
-**Ronde 2 — Internal Micro-Beat:**
+**Ronde 2 — Micro-Beat (opsional):**
 
-*Setelah semua giliran ronde 2 selesai, sebelum ronde 3:*
+*Setelah semua giliran ronde 2 selesai, pilih satu karakter, bukan semua (System Instructions Section 4):*
 
 | Karakter | Micro-Beat |
 |---|---|
 | Cleric | "Di antara petir dan suara pertarungan, kamu mendengar sesuatu — sangat pelan, dari bawah lantai. Bukan erangan. Lebih seperti sesuatu yang mengetuk dari sisi lain batu." |
-| Wizard | "Peta bintang di lantai — di antara semua chaos ini, kamu tiba-tiba melihat sesuatu yang tidak kamu perhatikan sebelumnya: orbit King-Killer Star melewati tepat di atas titik di mana kamu berdiri sekarang." |
-| Fighter | "Kamu sudah membaca pola serangan Sparkrender sejak ronde pertama. Dia predictable. Kamu tau langkah berikutnya sebelum dia melakukannya. Pertanyaannya: apakah yang lain akan bergerak bersamamu atau tidak?" |
+| Wizard | "Peta bintang di lantai — dari posisimu sekarang garisnya kelihatan jelas: orbit King-Killer Star melewati tepat di atas titik di mana kamu berdiri sekarang." |
+| Fighter | "Sparkrender mengulang pola yang sama: mundur satu langkah, tarik napas, baru menyerang. Bahunya turun sedikit tiap kali dia akan maju." |
 | Rogue | "Dari sudut matamu, kamu melihat satu titik di kubah kaca yang retak — celah yang cukup besar untuk seseorang yang tahu cara bergerak. Rute alternatif jika situasi memburuk." |
-| Paladin | "Sparkrender berbicara tentang haknya dan warisannya. Dan di balik amarah itu ada sesuatu yang kamu kenali: seseorang yang sangat yakin bahwa dunia berutang sesuatu kepadanya." |
+| Paladin | "Sparkrender berbicara tentang haknya dan warisannya. Suaranya pecah sekali, di kata 'warisan', dan dia menaikkan volumenya untuk menutupinya." |
 
 **Ronde 3:**
 > *(Jika Sparkrender terkena damage signifikan)* "Ini belum selesai! Aku sudah menghitung bertahun-tahun untuk ini!" *(Rend attack dengan disadvantage pada targetnya yang paling mengganggunya)*
 
-**Ronde 4 — Internal Micro-Beat:**
+**Ronde 4 — Micro-Beat (opsional):**
 
 *Satu kalimat, pilih yang paling relevan dengan kondisi battle saat ini:*
 - "Lantai di bawah kaki kananmu retak tipis setiap kali Sparkrender mendarat."

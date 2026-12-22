@@ -66,7 +66,7 @@ Why it works. Turns a mechanical toggle into an identity marker. Best deployed a
 
 Description. Matt Colville introduced "action-oriented monsters" in a 2019 YouTube video (later formalized in MCDM's Flee, Mortals!, PDF released July 31, 2023; hardcover Sept. 1, 2023 — a 393-page book with 339 stat blocks whose Kickstarter raised $2,084,118 from 27,009 backers). These bosses get "villain actions" — legendary-action-like moves keyed to rounds. Sly Flourish summarizes the improvisational arc as Position → Escape → Explode, plus boosted HP.
 
-Why it (indirectly) supports player expression. By giving the DM structured, dramatic beats, it raises the theatrical stakes of a fight, inviting players to match that energy with their own narration. It also pairs with HP-shifting: Sly Flourish advises shaving a monster's HP so a beaten-up player lands the satisfying kill, or "minionizing" a monster so it drops next hit — which manufactures more HDYWTDT moments.
+Why it (indirectly) supports player expression. By giving the DM structured, dramatic beats, it raises the theatrical stakes of a fight, inviting players to match that energy with their own narration. It also pairs with HP-shifting: Sly Flourish advises shaving a monster's HP so a beaten-up player lands the satisfying kill, or "minionizing" a monster so it drops next hit — which manufactures more HDYWTDT moments. *Campaign note: we don't use HP-shifting. System Instructions 31 forbids secretly lowering a monster's HP to hand out a killing blow. Real minions with low HP are fine if you built them that way before the session.*
 
 ## The pacing-vs-immersion balance (the core practical tension)
 
@@ -91,7 +91,7 @@ Stage 2 — Add player-narrated defense with a hard trigger. Introduce "how do y
 
 Stage 3 — Layer in spell flavor and fail-forward on signature moments (first casts, crit-fails), plus a one-time class-flavor prompt per PC ("show me what your rage/smite/focus looks like") that you then reuse.
 
-Stage 4 — Upgrade the DM side. Build one action-oriented boss with Position/Escape/Explode villain actions to raise the theatrical ceiling, and use HP-shifting to engineer satisfying finishing blows for players who have been unlucky.
+Stage 4 — Upgrade the DM side. Build one action-oriented boss with Position/Escape/Explode villain actions to raise the theatrical ceiling. The sources add HP-shifting here so unlucky players get finishing blows; in this campaign, give them the spotlight another way (narrated defense, a signature prompt, a scene outside combat).
 
 Benchmarks that should change your approach:
 

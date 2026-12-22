@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 7 → 8. Akhir babak pertama.
+- **Inti:** Portal membawa party ke pondok berburu Talis. Harta kultus ada di kastil terbang di dekat desa Parnast. Naik, lalu hentikan kiriman itu.
+- **Harus kejadian:** Urusan dengan Talis (I.3). Naik ke Skyreach Castle (II.2). Percakapan Rath Modar dan Wizard (II.4). Nasib kastilnya (III).
+- **Boleh dilewati:** Trepsin dan sebagian ruangan pondok. Sandesyl. Combat melawan Glazhael; dia bisa dipuji atau disuap, dan kabur di bawah 40 HP.
+- **Pilihan yang ngubah cerita:** Bersekutu, melawan, atau menangkap Talis. Blagothkus diajak berbalik. Rezmir dilumpuhkan tanpa dibunuh: cuma dengan itu Black Dragon Mask tidak hilang (penting di Ch.17).
+- **DC kunci:** Info Talis: Persuasion 15 beruntun, berhenti saat gagal. Rune zirah elf: Perception 20, Con 15. Warga Parnast: Persuasion 18. Sandi: "Sang Ratu, Ibu dan Kekuatan Kami".
+- **Kalau mentok:** Kalau Talis mati tanpa bicara: surat di barangnya, atau "warga desa" yang mengantar suplai (I.4).
+- **Catat:** Rath Modar, Rezmir, Talis, Blagothkus: hidup atau mati. Siapa yang pegang Black Dragon Mask, surat, dan lembar koordinat. Downtime 2 dari 3.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Ini adalah chapter penutup **Hoard of the Dragon Queen** — separuh pertama dari epik ini. Setelah chapter ini, party naik ke level 8 dan babak berikutnya (**Rise of Tiamat**, dimulai di Council of Waterdeep) membuka skala yang jauh lebih besar. Perlakukan akhir chapter ini sebagai **act break** yang nyata — beri ruang untuk napas sebelum eskalasi berikutnya.

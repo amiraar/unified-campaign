@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 8 → 9 setelah sesi pertama. Sesi 2–4 tidak memberi level.
+- **Inti:** Tanduk Draakhorn berbunyi dan naga di mana-mana gelisah. Faksi-faksi Sword Coast duduk satu meja, dan party jadi orang yang mereka dengar.
+- **Harus kejadian:** Dua pertanda (II). Sesi pertama dan momen tiap karakter (III). Dua arah: Varram dan Lautan Es (IV).
+- **Boleh dilewati:** Momen karakter yang tidak dipancing pemainnya bisa dipindah ke sesi berikutnya.
+- **Pilihan yang ngubah cerita:** Ke Ch.12 dulu atau Ch.13 Bagian I dulu. Kepada siapa party membuka informasi mereka.
+- **DC kunci:** Tidak ada DC tetap. Reaksi delegasi mengikuti catatan faksi.
+- **Kalau mentok:** Remallia dan Leosin menunjuk ke Varram; Dala menunjuk ke Lautan Es.
+- **Catat:** Faction Scorecard setelah tiap sesi. Jadwal: sesi 2 setelah Ch.12 dan Varram; sesi 3 setelah Neronvain dan Dewan Naga; sesi 4 setelah Ch.15 dan Ch.16.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Ini adalah pintu masuk ke **Rise of Tiamat** — separuh kedua epik ini. Skalanya melompat drastis: dari kastil terbang satu ke seluruh Sword Coast yang harus bersatu. Chapter ini bukan dungeon crawl — ini **hub politik** yang bersidang empat kali sepanjang sisa campaign (sesi pertama di file ini, Bagian III–IV; sesi kedua sampai keempat di Bagian V), tiap kali dengan taruhan yang lebih besar.
@@ -19,7 +32,7 @@ Ini adalah pintu masuk ke **Rise of Tiamat** — separuh kedua epik ini. Skalany
 
 ## BAGIAN I — KEMBALI KE WATERDEEP
 
-Kalau Skyreach Castle jatuh atau direbut, party kembali ke Waterdeep dengan cara apapun yang masuk akal (jalan kaki, menumpang, atau — kalau DM ingin mempercepat — seekor gagak pembawa pesan dari jaringan sekutu Leosin di Emerald Enclave menemui mereka di manapun mereka berada, membawa **spell scroll of teleport** dan sigil lingkaran teleportasi permanen di Waterdeep.
+Kalau Skyreach Castle jatuh atau direbut, party kembali ke Waterdeep dengan cara apapun yang masuk akal (jalan kaki, menumpang, atau — kalau DM ingin mempercepat — seekor gagak pembawa pesan dari jaringan sekutu Leosin di Emerald Enclave menemui mereka di manapun mereka berada, membawa **spell scroll of teleport** dan sigil lingkaran teleportasi permanen di Waterdeep).
 
 > **Gagak (dengan suara Leosin):** "Leosin Erlanthar mengirim selamat sehangat-hangatnya! Tolong pakai hadiah yang dibawa burung ini untuk menemui saya di Waterdeep secepatnya."
 

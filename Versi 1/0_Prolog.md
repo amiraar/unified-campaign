@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 1. Belum ada combat.
+- **Inti:** Malam sebelum berlayar, di warung Anchor & Salt, Neverwinter. Lima orang asing berbagi ruangan, satu gangguan kecil, lalu subuh datang.
+- **Harus kejadian:** Tiap karakter punya momen masuk dan propertinya kelihatan (Bagian II). Pelaut mabuk (III). Kalimat Orryn soal orang yang "nggak pernah benar-benar pulang", kalau ada yang mengejarnya (V). Berangkat dengan kapten Brek (VI).
+- **Boleh dilewati:** Percakapan panjang antar karakter. Encounter laut ringan di dua hari pelayaran. Blank Naratif Fighter kalau pemainnya belum siap.
+- **Pilihan yang ngubah cerita:** Belum ada. Yang ditentukan di sini adalah versi pemain soal properti mereka.
+- **DC kunci:** Tidak ada.
+- **Kalau mentok:** Orryn menyebut kapal yang berangkat subuh. Kalau tetap sepi, langsung lompat ke subuh.
+- **Catat:** Properti tiap karakter (terutama kalau diganti), jawaban lima pertanyaan di dek, siapa yang Paladin tinggalkan, asal-usul Thundertree Fighter.
+
+---
+
 ## CATATAN DM
 
 Prolog ini berlangsung di **Pelabuhan Neverwinter**, malam sebelum keberangkatan ke Stormwreck Isle. Fungsinya tiga: memperkenalkan kelima karakter satu sama lain, menanam benih internal contradiction masing-masing, dan membangun dunia kecil Tier 1 — besi berkarat, angin asin, orang-orang yang membawa beban yang tidak mereka umumkan.
@@ -11,11 +24,11 @@ Prolog ini berlangsung di **Pelabuhan Neverwinter**, malam sebelum keberangkatan
 
 **Tiga hal yang DM jaga di prolog ini:**
 
-1. **Tidak ada karakter yang menjelaskan dirinya sendiri.** Pengenalan terjadi lewat tindakan kecil, bukan percakapan "kenalannya" — cara duduk, cara memesan minuman, cara merespons insiden mabuk, apa yang dilakukan dengan tangan saat tidak ada yang dikatakan.
+1. **Kenalan lewat tindakan kecil, bukan pidato latar belakang.** Tanya pemain soal hal kecil — duduk di mana, pesan apa, ngapain waktu ada orang mabuk — bukan "ceritakan karaktermu". Kalau pemain tetap mau memperkenalkan diri, biarkan.
 
 2. **Orryn tahu lebih dari yang dia katakan.** Dia orang pelabuhan — dia sudah melihat terlalu banyak orang pergi ke tempat berbahaya untuk peduli lagi. Tapi ada sesuatu tentang Dragon's Rest yang masih membuatnya menahan informasi. Biarkan itu terasa, jangan jelaskan.
 
-3. **Subtext mendahului teks.** Setiap dialog di bagian ini harus punya sesuatu yang *tidak* dikatakan yang lebih penting dari yang dikatakan. Kalau satu NPC atau karakter bicara dan tidak ada yang tersembunyi di balik kata-katanya — potong kalimat itu.
+3. **Subtext mendahului teks.** Setiap dialog NPC di bagian ini harus punya sesuatu yang *tidak* dikatakan yang lebih penting dari yang dikatakan. Kalau satu NPC bicara dan tidak ada yang tersembunyi di balik kata-katanya — potong kalimat itu.
 
 **Tone benchmark:** Dunk beli zirahnya bekas dari penjual kuda.
 
@@ -39,29 +52,44 @@ Malam ini, hujan ringan. Suara air mengenai atap kayu. Sesekali, derit tali kapa
 
 ## BAGIAN II: PERKENALAN — LIMA MOMEN MASUK
 
-Pemain tidak masuk bersama. Masing-masing masuk dengan cara yang mencerminkan karakter mereka. DM memainkan tiap momen secara singkat sebelum lanjut ke interaksi.
+Pemain tidak masuk bersama. Tiap karakter dapat satu momen masuk yang pendek, dan pemainnya yang memainkannya. DM pegang ruangan; pemain pegang karakternya (Batas Narasi, System Instructions Section 4).
+
+**Urutannya:**
+
+1. Tanya ke meja: *"Siapa yang sudah ada di sini sejak tadi sore? Siapa yang masuk paling akhir, waktu hujan sudah turun?"* Urutan masuk mengikuti jawaban mereka.
+2. Untuk tiap karakter, tanya: *"Pintu itu terbuka dan kamu masuk. Orang di ruangan ini lihat apa?"* Lalu: *"Kamu duduk di mana, dan pesan apa?"*
+3. Tambahkan **properti** karakternya (di bawah) sebagai hal yang bisa dilihat orang lain. Propertinya sudah disepakati di session zero (Section 24.4).
+4. Orryn atau ruangan bereaksi satu kali. Lanjut ke karakter berikutnya.
+
+Dua atau tiga menit per karakter cukup. Kalau pemain bingung, tawarkan satu kalimat dari kolom "Kalau pemain bingung" — tawarkan, bukan bacakan sebagai kejadian.
 
 ---
 
 ### CLERIC (Dwarf — "Banish a Shadow of Death")
 
-Masuk pertama. Sudah di sana sejak satu jam lalu, duduk di meja dekat dinding, cangkir di depannya hampir tidak disentuh. Jubahnya bersih tapi kainnya tipis untuk cuaca seperti ini — bukan jubah tentara, bukan jubah pendeta besar. Jubah orang yang baru berhenti jadi sesuatu dan belum jadi sesuatu yang lain.
+**Properti (dipanggil lagi nanti):**
+- Selembar kertas, terlipat dua, tepiannya lusuh karena sering dibuka-tutup.
+- Tanda kecil di pergelangan tangan: bekas luka lama berbentuk bintang, tanda resimen. Dia pernah jadi tentara.
+- Jubah yang bersih, tapi kainnya tipis untuk cuaca seperti ini.
 
-Di tangannya: selembar kertas, terlipat dua, tepian sudah lusuh karena sering dibuka-tutup. Dia tidak membacanya. Hanya menaruh tangan di atasnya.
+**Tanya ke pemain:** *"Kertas itu ada di mana malam ini — di tangan, di saku, di meja? Seberapa sering kamu membukanya?"*
 
-> *Jika pemain lain memperhatikan: ada tanda kecil di pergelangan tangannya — bekas luka lama, bentuk bintang, tanda resimen. Dia pernah jadi tentara. Bukan petualang.*
+**Reaksi ruangan:** Bartender — seorang manusia setengah baya bernama **Orryn** — mengisi ulang cangkirnya tanpa ditanya, dan tidak mencoba mengobrol.
 
-Bartender — seorang manusia setengah baya bernama **Orryn** — sudah tahu lebih baik dari mencoba percakapan. Dia isi ulang cangkir tanpa ditanya. Cleric tidak berterima kasih, tapi juga tidak menolak.
+**Kalau pemain bingung:** duduk dekat dinding, cangkirnya hampir tidak disentuh, satu tangan di atas kertas itu.
 
 ---
 
 ### FIGHTER (Elf — "Determine Your Destiny")
 
-Masuk melalui pintu samping, bukan pintu utama. Basah karena hujan. Langsung duduk di bangku bar, meletakkan tas dengan hati-hati — bukan hati-hati karena isinya rapuh, tapi karena kebiasaan. Orang yang terbiasa tahu di mana barang-barangnya berada setiap saat.
+**Properti (dipanggil lagi nanti):**
+- Kapak kecil di pinggang. Bukan senjata prajurit; alat tukang kayu yang diasah terlalu sering. Dulu dia tukang kayu pelabuhan.
 
-Memesan bir dengan satu kata. Ketika Orryn meletakkan gelasnya, Fighter melihat ke arah pintu sebentar — bukan karena menunggu seseorang, tapi karena kebiasaan mengecek keluar masuk. Bekas tukang kayu pelabuhan yang tidak pernah benar-benar berhenti waspada.
+**Tanya ke pemain:** *"Kamu pernah kerja di pelabuhan ini. Kamu lewat pintu yang mana — pintu utama, atau pintu samping yang dipakai buruh? Ada yang kamu kenali?"*
 
-> *Ada kapak kecil di pinggangnya — bukan senjata prajurit, bukan senjata petualang. Senjata tukang kayu yang dipertajam terlalu sering.*
+**Reaksi ruangan:** Orryn melirik kapak itu sebentar, lalu meletakkan gelas di depannya. "Tukang?" Hanya itu.
+
+**Kalau pemain bingung:** masuk dari pintu samping, basah karena hujan, duduk di bar, pesan bir dengan satu kata.
 
 > *Catatan DM — latar resmi Fighter (lembar karakter Stormwreck):* orang tua Fighter dulu tinggal di **Thundertree**, desa di timur Neverwinter, di tepi Neverwinter Wood. Saat Mount Hotenow meletus tiga puluh tahun lalu, mereka mengungsi — mungkin sambil menggendong Fighter yang masih bayi, tergantung umur karakternya — lalu berpindah dari desa ke desa sebagai buruh. Jangan angkat ini di prolog. Cukup tanyakan ke pemain secara pribadi: Fighter ingat desa itu sendiri, atau cuma tahu dari cerita orang tuanya? Jawabannya dipakai di Ch.5 (Reruntuhan Thundertree).
 
@@ -69,39 +97,52 @@ Memesan bir dengan satu kata. Ketika Orryn meletakkan gelasnya, Fighter melihat 
 
 ### WIZARD (Elf — "Discover Lost Knowledge")
 
-Masuk terakhir dari tiga yang pertama. Membawa tas besar yang terlalu berat untuk perjalanan biasa. Langsung mencari meja dengan cahaya terbaik — tidak ada, jadi dia memindahkan lilin dari meja kosong ke mejanya tanpa meminta izin.
+**Properti (dipanggil lagi nanti):**
+- Sepucuk surat, amplop sudah terbuka, lipatannya tidak rapi karena sudah dibaca puluhan kali.
+- Tas besar yang terlalu berat untuk perjalanan biasa, dan sebuah buku catatan.
 
-Membuka buku. Bukan membaca — menulis catatan di margin dengan tulisan kecil yang padat. Sesekali mengangkat kepala, melihat ke arah yang tidak jelas, lalu menulis lagi.
+**DM dan pemain Wizard tahu isi suratnya — petunjuk tentang Clifftop Observatory, ditulis oleh rekan akademis yang sekarang sudah mati.** Pemain lain tidak tahu ini kecuali mereka bertanya di dalam cerita.
 
-Di atas meja: sepucuk surat, amplop sudah terbuka, terlipat tidak rapi seperti sudah dibaca puluhan kali. **DM tahu isinya — petunjuk tentang Clifftop Observatory, ditulis oleh rekan akademis yang sekarang sudah mati.** Pemain lain tidak tahu ini kecuali mereka bertanya.
+**Tanya ke pemain:** *"Cahaya di sini jelek. Cuma ada dua lilin. Kamu tetap buka buku catatanmu? Suratnya ikut keluar?"*
+
+**Reaksi ruangan:** Kalau Wizard mengambil lilin dari meja lain, Orryn melihat, dan tidak bilang apa-apa.
+
+**Kalau pemain bingung:** mencari meja paling terang, menulis catatan kecil di margin buku, surat itu di sebelahnya.
+
+*Catatan DM: insiden di Bagian III butuh buku catatan yang terbuka di meja. Kalau Wizard memilih tidak membukanya, pelaut mabuk itu menumpahkan minuman ke tas atau mejanya.*
 
 ---
 
 ### ROGUE (Halfling — "Find the Lost Fortune")
 
-Sudah ada di dalam sebelum semua orang lain. Entah kapan masuknya — tidak ada yang melihat. Duduk di pojok dengan pandangan ke seluruh ruangan, minum sesuatu yang bukan bir, bermain lempar koin ke atas dengan satu tangan.
+**Properti (dipanggil lagi nanti):**
+- Satu koin dengan ukiran yang tidak biasa. Bukan koin Neverwinter, bukan koin biasa. Ini koin Gilded Gallows, tanda keanggotaan — sudah lama tidak dipakai, tapi belum dibuang.
 
-Ketika orang-orang masuk satu per satu, Rogue memperhatikan. Bukan dengan cara yang mencolok. Hanya dengan cara orang yang terbiasa menghitung.
+**Tanya ke pemain:** *"Koin itu kelihatan atau kamu simpan? Dan dari tempatmu duduk, kamu bisa lihat apa saja?"*
 
-> *Jika ada pemain yang memperhatikan: koin yang dilempar-lempar itu punya ukiran yang tidak biasa. Bukan koin Neverwinter. Bukan koin biasa. DM catat ini — itu koin Gilded Gallows, tanda keanggotaan, sudah lama tidak dipakai tapi belum dibuang.*
+**Reaksi ruangan:** Kalau koinnya kelihatan, karakter yang memperhatikan boleh tahu ukirannya aneh. Artinya tidak dijelaskan kecuali Rogue sendiri yang bilang.
+
+**Kalau pemain bingung:** duduk di pojok dengan pandangan ke seluruh ruangan, minum sesuatu yang bukan bir, melempar koin itu dengan satu tangan. Kalau pemainnya mau, Orryn boleh bilang dia tidak ingat kapan Rogue masuk.
 
 ---
 
 ### PALADIN (Human — "Rejuvenating Pilgrimage")
 
-Masuk di tengah-tengah. Berdiri di pintu sebentar — bukan karena ragu, tapi karena dia terbiasa menilai ruangan sebelum masuk. Sumpah Bahamut tidak mengajarkan ketidaksabaran.
+**Properti (dipanggil lagi nanti):**
+- Luka kecil di buku jari, baru beberapa hari. Bukan luka pertempuran.
+- Sumpah Bahamut, dan seseorang di Neverwinter yang urusannya belum selesai.
 
-Memilih meja di tengah, bukan di sudut. Duduk dengan punggung tegak. Memesan makanan, bukan minuman. Ketika makanannya datang — sup ikan yang terlalu asin, karena Orryn tidak punya yang lain malam ini — dia makan tanpa komentar.
+**Tanya ke pemain (boleh secara pribadi):** *"Luka itu dari apa?"* — dan *"Kalau ada yang tanya malam ini, kamu bilang apa?"*
 
-> *Ada luka kecil di buku jarinya, baru beberapa hari. Bukan luka pertempuran — luka orang yang memukul sesuatu dari frustasi. Temboknya, mungkin. Paladin tidak bicara tentang Neverwinter kalau tidak ditanya. Tapi ada sesuatu yang dia tinggalkan di sana yang belum selesai.*
+**Reaksi ruangan:** Kalau Paladin pesan makan, yang datang sup ikan yang terlalu asin, karena Orryn tidak punya yang lain malam ini. *"Kamu makan?"*
+
+**Kalau pemain bingung:** pilih meja di tengah, bukan di sudut. Lukanya dari memukul tembok karena frustrasi.
 
 ---
 
 ## BAGIAN III: MOMEN PERTAMA ANTAR KARAKTER
 
-Tidak ada perkenalan formal. Mereka tidak duduk bersama dan berkata "hei, kita semua pergi ke pulau yang sama, yuk kenalan."
-
-Yang terjadi adalah ini:
+Tidak ada perkenalan formal. Yang mempertemukan mereka adalah satu gangguan kecil.
 
 ---
 
@@ -113,18 +154,22 @@ Pelaut itu tidak minta maaf. Malah tertawa.
 
 > **Pelaut:** *(tawa kasar)* "Eh, awas buku ajaib lu, tuan—"
 
-Wizard tidak bergerak langsung. Tapi tangannya menutup buku itu dengan cara yang sangat terkontrol — terlalu terkontrol untuk orang yang tidak marah.
+Tanya Wizard dulu: *"Tintanya sudah sampai tepi halaman. Kamu ngapain?"* Lalu lihat ke pemain lain dan diam sebentar.
 
-**Ini adalah momen DM biarkan pemain bereaksi.** Tidak perlu pertarungan. Tidak perlu drama besar. Tapi ini adalah tes kecil pertama — siapa yang peduli, siapa yang tidak, dan *bagaimana* mereka peduli.
+**Biarkan pemain bereaksi.** Tidak perlu pertarungan. Tidak perlu drama besar. Diam dan tidak ikut campur juga reaksi. Yang menarik: siapa yang bergerak, siapa yang tidak, dan bagaimana caranya.
 
-Beberapa kemungkinan organik:
+**Cara pelaut menanggapi:**
 
-- **Fighter** bisa berdiri dari bar, hanya berdiri, tidak berkata apa-apa. Kadang postur cukup.
-- **Rogue** bisa dengan santai memindahkan dompet pelaut itu dari sakunya — bukan karena butuh uangnya, tapi karena kebiasaan, atau karena ingin punya leverage kalau perlu.
-- **Paladin** kemungkinan besar yang berbicara langsung kepada pelaut, bukan dengan kekerasan, dengan cara orang yang sudah lama terbiasa menegakkan sesuatu.
-- **Cleric** mungkin tidak bergerak sama sekali. Bukan karena tidak peduli — tapi karena dia sedang mempertimbangkan apakah ini urusannya.
+| Kalau karakter… | Pelaut itu… |
+|---|---|
+| Berdiri atau mendekat tanpa bicara | Tawanya mengecil. Dia baru sadar ruangan ini melihatnya. |
+| Menegur dengan tenang | Menggerutu, "Iya, iya," dan mengelap meja dengan lengan bajunya — tintanya makin melebar. |
+| Mengancam atau mendorong | Mundur, menabrak bangku, lalu mencari temannya. Temannya pura-pura tidak kenal. |
+| Mengincar dompetnya | DC-nya passive Perception pelaut itu; dia mabuk, jadi kena Disadvantage (−5). Isinya cuma beberapa keping tembaga. |
+| Menolong Wizard membereskan meja | Kehilangan penonton, lalu pergi sendiri. |
+| Tidak melakukan apa-apa | Tertawa sekali lagi, lalu jatuh tertidur di meja sebelah. |
 
-> *DM: Biarkan momen ini selesai secara alami. Pelaut itu bukan musuh. Dia hanya orang mabuk. Setelah insiden selesai — apapun hasilnya — ada satu detik keheningan di ruangan itu. Dan dalam keheningan itu, untuk pertama kalinya, kelima orang ini sadar bahwa mereka semua memperhatikan hal yang sama.*
+> *DM: Biarkan momen ini selesai secara alami. Pelaut itu bukan musuh. Dia hanya orang mabuk. Setelah selesai — apapun hasilnya — ada satu detik ruangan itu sunyi, cuma suara hujan di atap. Lalu tanya ke satu pemain: "Dari semua orang di ruangan ini, siapa yang barusan kamu perhatikan?"*
 
 ---
 
@@ -138,35 +183,25 @@ Siapa yang berbicara pertama bergantung pada pemain. Tapi DM bisa gunakan **Orry
 
 Bukan pertanyaan. Bukan undangan. Hanya informasi yang dia keluarkan ke udara.
 
-> *DM: Pausing. Siapa yang merespons?*
+> *DM: berhenti di situ. Siapa yang merespons?*
 
 ---
 
-### PERCAKAPAN YANG MUNGKIN TERJADI
+### KALAU PEMAIN BICARA KE ORRYN
 
-Berikut adalah dialog-dialog yang bisa DM gunakan sebagai panduan — bukan skrip, tapi *register* dan *subtext* masing-masing karakter. Sesuaikan dengan pemain.
+Semua baris di bawah milik Orryn. Pilih yang cocok dengan yang pemain katakan.
 
----
-
-**Jika Rogue yang pertama bicara:**
-
-> **Rogue:** *(tanpa mengangkat mata dari koinnya)* "Bukan ke selatan. Ke barat, ke laut lepas."
+**Ada yang tahu, atau menebak, kapal itu sebenarnya ke mana:**
 
 > **Orryn:** *(berhenti)* "...Lu tahu ke mana kapal itu pergi?"
 
-> **Rogue:** "Cukup tahu."
+*Info untuk pemain Rogue, dikasih sebelum adegan ini kalau dia mau: Rogue sudah cari tahu. Kapal itu sebenarnya ke barat, ke laut lepas. Mau dibagi ke yang lain atau disimpan sendiri, terserah dia.*
 
-*Subtext: Rogue sudah melakukan riset. Dia tahu lebih banyak dari yang dia akui. Ini adalah sinyal kecil untuk pemain lain bahwa orang ini menyimpan informasi sebagai komoditas.*
-
----
-
-**Jika Paladin merespons Orryn:**
-
-> **Paladin:** "Apakah kamu tahu berapa lama perjalanannya?"
+**Ada yang tanya soal perjalanan:**
 
 > **Orryn:** "Dua hari kalau cuaca bagus. Tiga kalau tidak." *(mengangkat bahu)* "Ke pulau itu? Biasanya tidak bagus."
 
-> **Paladin:** "Kenapa?"
+**Ada yang tanya kenapa:**
 
 > **Orryn:** *(sedikit ragu, lalu)* "Orang bilang macam-macam tentang pulau itu. Saya tidak tahu yang mana yang benar."
 
@@ -174,57 +209,16 @@ Berikut adalah dialog-dialog yang bisa DM gunakan sebagai panduan — bukan skri
 
 ---
 
-**Jika Fighter yang memulai ke Wizard, setelah insiden pelaut:**
+### KALAU PEMAIN BICARA SATU SAMA LAIN
 
-> **Fighter:** *(duduk sebentar di kursi dekat meja Wizard, tidak ditanya)* "Rusak?"
+DM diam. Ini adegan mereka. Kalau percakapannya macet, masukkan satu hal kecil, lalu mundur lagi:
 
-> **Wizard:** *(tanpa mengangkat mata)* "Tidak."
+- **Fighter dan Wizard:** kursi di dekat meja Wizard kosong, dan ada kain lap kering di bar di depan Fighter. *"Ada yang mau pakai?"*
+- **Cleric, kalau belum ada yang menyapa:** Orryn memindahkan lilin terakhir yang masih bagus ke meja yang lebih dekat ke orang-orang lain. Meja Cleric jadi gelap. *"Kamu tetap di situ, atau pindah?"*
+- **Rogue, kalau ada yang bertanya sejak kapan dia di sini:** gelasnya sudah setengah kosong, dan lingkaran basah di mejanya sudah kering. *"Kamu jawab apa?"*
+- **Paladin:** Orryn mengambil mangkuk sup itu dan melihat buku jarinya. "Tembok atau orang?" Lalu dia tunggu jawabannya, atau tidak.
 
-> **Fighter:** "Bagus."
-
-*Hening sebentar.*
-
-> **Fighter:** "Kamu pergi besok juga?"
-
-> **Wizard:** *(sekarang mengangkat mata)* "Ya."
-
-> **Fighter:** "Ke pulau itu?"
-
-> **Wizard:** "Ada urusan di sana."
-
-> **Fighter:** "Semua orang punya urusan."
-
-*Bukan pertanyaan. Bukan judging. Hanya observasi dari orang yang terbiasa hidup di antara orang-orang yang tidak menjelaskan diri mereka.*
-
-*Jeda. Fighter tidak pergi langsung. Dia minum satu teguk, meletakkan gelas, baru berdiri.*
-
-*DM: Ini adalah saat pertama dua karakter ini berbagi ruang secara sadar. Fighter yang tidak bertanya — dan Wizard yang tidak menawarkan. Itu sendiri sudah menjadi awal dari sesuatu.*
-
----
-
-**Momen Cleric — jika tidak ada yang menyapa:**
-
-DM bisa memainkan ini secara fisik, bukan verbal. Cleric masih duduk sendiri. Di antara percakapan yang mulai terjadi di meja lain, dia melihat ke arah kertas terlipat di tangannya sekali lagi.
-
-Lalu melipatnya kembali. Memasukkan ke dalam jubahnya.
-
-Berdiri. Membawa cangkirnya. Duduk di meja yang lebih dekat ke orang-orang lain — bukan *bersama* mereka, tapi tidak *jauh* dari mereka lagi.
-
-*Itu saja. DM tidak perlu mendeskripsikan lebih. Pemain yang memperhatikan akan mencatat.*
-
----
-
-**Momen Rogue — jika ada yang menyadari dia sudah ada sebelum semua orang masuk:**
-
-*Rogue tidak menjelaskan ini kecuali ditanya langsung. Tapi jika ditanya:*
-
-> **Rogue:** *(tanpa berhenti melempar koin)* "Saya tiba lebih awal."
-
-*Jika ditanya berapa lama:*
-
-> **Rogue:** *(melirik ke gelas yang sudah setengah kosong, lalu ke orang yang bertanya)* "Cukup lama untuk tahu bahwa kamu juga sendirian waktu masuk."
-
-*Bukan ancaman. Bukan ramah. Hanya fakta yang dikembalikan dengan cara yang membuat jelas: dia memperhatikan hal-hal.*
+*Kalau dua karakter cuma saling bertukar tiga kata lalu diam, itu cukup. Jangan paksa mereka jadi akrab malam ini.*
 
 ---
 
@@ -236,7 +230,7 @@ Orryn meletakkan segelas terakhir di meja — tidak ada yang memesan, tapi dia l
 
 > **Orryn:** "Kalian semua pergi ke Dragon's Rest?"
 
-Jeda. Tidak ada yang langsung menjawab.
+Jeda. Kalau ada pemain yang menjawab, Orryn cuma mengangguk.
 
 > **Orryn:** *(mengelap gelas, tanpa diminta)* "Kapal ke sana cuma berangkat dua kali sebulan." *(berhenti sebentar, melirik ke arah pelabuhan)* "Jarang penuh."
 
@@ -256,7 +250,7 @@ Dia tidak melanjutkan. Dia tidak menjelaskan apa reputasinya. Dia hanya menaruh 
 
 *Catatan DM: Orryn tidak tahu detail lebih lanjut. Sampaikan dialog ini dengan wajar, tanpa dramatisasi berlebihan.*
 
-> *Catatan DM — Shadow Line Orryn:* Kalimat *"Ada orang-orang yang pergi ke laut dan tidak balik. Ada orang-orang yang balik tapi nggak pernah benar-benar pulang"* adalah Shadow Line. Ucapkan dengan nada datar biasa, bukan seperti orang sedang memberi ramalan. Tujuannya agar kalimat ini baru terasa maknanya nanti di arc Tyranny. DM tidak perlu menggarisbawahi kalimat ini ke pemain.
+> *Catatan DM — Shadow Line Orryn:* Kalimat *"Ada orang-orang yang pergi ke pulau itu dan tidak balik. Ada orang-orang yang balik tapi nggak pernah benar-benar pulang"* adalah Shadow Line. Ucapkan dengan nada datar biasa, bukan seperti orang sedang memberi ramalan. Tujuannya agar kalimat ini baru terasa maknanya nanti di arc Tyranny. DM tidak perlu menggarisbawahi kalimat ini ke pemain.
 
 ---
 
@@ -266,11 +260,11 @@ Pagi, sebelum matahari benar-benar naik. Pelabuhan masih sepi kecuali aktivitas 
 
 Kapal sudah siap. Kapten — seorang manusia pendiam bernama **Brek**, wajahnya lebih banyak diam daripada bicara — hanya menunjuk ke bawah dek ketika semua orang naik. Tidak ada briefing. Tidak ada sambutan.
 
-Saat kapal mulai bergerak meninggalkan dermaga, satu dari dua pelaut yang menogayuh berbicara ke belakangnya sendiri, setengah bergumam:
+Saat kapal mulai bergerak meninggalkan dermaga, satu dari dua pelaut yang mendayung berbicara ke belakangnya sendiri, setengah bergumam:
 
 > **Pelaut:** "...angin dari timur laut. Bagus. Atau tidak bagus. Tergantung."
 
-Tidak ada yang bertanya tergantung apa.
+Kalau ada yang bertanya tergantung apa, dia cuma mengangkat bahu.
 
 ---
 
@@ -278,9 +272,9 @@ Tidak ada yang bertanya tergantung apa.
 
 *DM lirik ke masing-masing pemain — secara bergantian, tidak semua sekaligus — dan tanya satu pertanyaan. Pilih yang paling sesuai dengan karakter:*
 
-- *Ke Cleric:* "Surat itu yang kamu pegang tadi malam — masih ada di sakumu?"
+- *Ke Cleric:* "Kertas terlipat itu — sekarang kamu simpan di mana?"
 - *Ke Fighter:* "Kapak kecil di pinggangmu. Kamu pakai setiap hari sebelum ini. Apa bedanya sekarang?"
-- *Ke Wizard:* "Kamu sudah baca surat dari rekanmu lebih dari satu kali semalam. Apa yang kamu cari yang pertama kali kamu baca masih tidak kamu temukan?"
+- *Ke Wizard:* "Surat dari rekanmu sudah kamu baca puluhan kali. Apa yang kamu cari di situ dan masih belum ketemu?"
 - *Ke Rogue:* "Koin itu masih ada di tanganmu?"
 - *Ke Paladin:* "Seseorang yang kamu tinggalkan di Neverwinter — apakah mereka tahu kamu pergi?"
 
@@ -310,11 +304,13 @@ Yang mereka tahu: ada dermaga reyot di depan mereka, ada jalan menanjak ke klost
 
 ## CATATAN DM — EMOTIONAL MEMORY LOG (Prolog)
 
+*Kalau pemain mengganti properti atau memainkannya dengan cara lain, ganti baris di tabel ini dengan versi mereka.*
+
 Detail sensorik dari Prolog yang harus masuk ke Emotional Memory Log. DM catat ini dan update log setelah session Prolog selesai.
 
 | Karakter | Detail Sensorik | Kapan Dipanggil Lagi |
 |---|---|---|
-| Rogue | Koin Gilded Gallows — tekstur sisi torehannya, terasa hangat dari gesekan terus-menerus | Saat pertama kontak langsung dengan Zhentarim (Jamna Gleamsilver) di Ch.8/On the Road |
+| Rogue | Koin Gilded Gallows — tekstur sisi torehannya, terasa hangat dari gesekan terus-menerus | Saat pertama kontak Zhentarim di pos Dalan, Ch.5 (kalau scene itu dilewati: Jamna Gleamsilver, Ch.8) |
 | Wizard | Surat yang terlipat tidak rapi karena sudah dibaca puluhan kali — tepian sudah lusuh | Saat pertama melihat tulisan tangan rekan akademisnya di D4 Observatory |
 | Cleric | Kertas terlipat dua di meja — tangan di atasnya, tidak membacanya, hanya menahan | Saat Tragic Trigger aktif di Greenest — saat harus memilih antara doktrin dan nyawa |
 | Fighter | Kapak kecil di pinggang — senjata tukang kayu yang dipertajam terlalu sering | Saat duel Cyanwrath — sebelum memutuskan menerima tawaran doa atau tidak |
@@ -322,7 +318,7 @@ Detail sensorik dari Prolog yang harus masuk ke Emotional Memory Log. DM catat i
 
 ## CATATAN DM — FACTION FRACTURE SEEDS (Prolog)
 
-Prologi ini adalah sebelum faksi besar hadir. Tapi ada satu seed yang perlu ditanam:
+Prolog ini adalah sebelum faksi besar hadir. Tapi ada satu seed yang perlu ditanam:
 
 - **Rogue dan koin Gilded Gallows**: Gilded Gallows adalah jaringan kriminal kecil — tapi punya koneksi ke Zhentarim. Koin yang Rogue bawa bukan kebetulan dia belum buang. Ini adalah tanda keanggotaan yang sudah tidak aktif tapi belum dilepas. Di arc Tyranny, Zhentarim akan mengenali tanda ini sebelum Rogue memperkenalkan diri. Itu adalah momen fault line pertama: antara siapa Rogue *dulu* dan siapa dia *sekarang*.
 - **Order of the Gauntlet dan Cleric**: Tanda resimen di pergelangan tangan Cleric — bekas tentara. Order of the Gauntlet akan melihat tanda ini. Apakah Cleric masih mewakili sesuatu yang dikenal Order, atau dia sudah jadi sesuatu yang lain? Fault line ini terbuka di Greenest.

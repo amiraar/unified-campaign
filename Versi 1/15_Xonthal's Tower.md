@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 14 (tidak naik).
+- **Inti:** Iskander, wakil komandan Menara Xonthal, mau membelot dan menawarkan Blue Dragon Mask. Party harus menembus labirin dan menara untuk mencapainya.
+- **Harus kejadian:** Iskander terlihat di balkon (II). Party menemukan jasadnya dan topeng itu (IV). Lennithon menyerang desa (V). Topengnya terbukti palsu di Waterdeep (VI).
+- **Boleh dilewati:** Sebagian ruang menara. Pilih node labirin yang cocok; yang dibutuhkan lima permata.
+- **Pilihan yang ngubah cerita:** Melindungi desa dari Lennithon atau tidak. Taraz dibebaskan atau tidak.
+- **DC kunci:** Mengenali Lennithon: passive Perception 14. Sisanya ikut stat block.
+- **Kalau mentok:** Party selalu bisa keluar dari labirin lewat Jam Matahari. Kunci jam pasir ada di Jorgen Pawl, di observatorium (simbol bintang).
+- **Catat:** Nasib Lennithon (kabur di 75 HP), keadaan desa, siapa yang dicurigai jadi mata-mata. Iskander mati bukan karena party lambat.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah teka-teki dan tragedi sekaligus. Party akan menyelamatkan seseorang yang sudah mati sebelum mereka tiba, mengejar mask yang ternyata palsu, dan berhadapan lagi dengan wajah lama — Lennithon, naga biru dari Greenest. Ini adalah pengingat pahit: tidak semua misi berakhir dengan kemenangan bersih.

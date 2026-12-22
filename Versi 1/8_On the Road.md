@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 5 → 6.
+- **Inti:** Leosin dan Ontharr Frume mengirim party menyusup ke karavan kultus. Dua bulan di jalan bersama musuh, sampai roadhouse di tepi rawa.
+- **Harus kejadian:** Misi dari Ontharr di Elturel (I.3–I.4). Diterima jadi penjaga karavan (II.3). Azbara Jos dan Jamna Gleamsilver bergabung (II.4). Terowongan di Carnath Roadhouse (III.3).
+- **Boleh dilewati:** Pilih 3–5 event di jalan (II.5). Grudge match (III.4) cuma kalau relevan.
+- **Pilihan yang ngubah cerita:** Ikut Harper, Order, keduanya, atau tidak sama sekali. Seberapa jauh Rogue terbuka soal Jamna.
+- **DC kunci:** Tato Azbara Jos: Perception 15. Sadar sedang diawasi: Insight 15. Gudang roadhouse: Dex 10. Pintu jebakan: Perception 10.
+- **Kalau mentok:** Gudang yang dikunci Bog Luck adalah petunjuk utamanya. Kalau party tidak curiga, mereka lihat kiriman masuk gudang dan tidak pernah keluar lagi.
+- **Catat:** Tawaran faksi yang diterima, siapa yang tahu identitas party, Blank Naratif Rogue.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini menggabungkan dua arc resmi (On the Road + Construction Ahead) jadi satu perjalanan panjang — dari Greenest, ke Elturel, ke Baldur's Gate, lalu utara sepanjang Trade Way sampai ke Carnath Roadhouse di tepi Mere of Dead Men. Ini bukan dungeon crawl. Ini **novel jalan** — waktu untuk karakter bernapas, berkembang, dan diuji lewat orang-orang yang mereka temui, bukan lewat monster.

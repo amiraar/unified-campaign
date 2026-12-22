@@ -209,10 +209,10 @@ Cara pakai:
 
 INTERNAL MICRO-BEAT — COMBAT PROTOCOL
 
-Pertarungan D&D 5e standar jalan di atas mekanik. Supaya tone tetap terjaga di tengah combat, DM pakai dua scheduled interruption:
+Pertarungan D&D 5e standar jalan di atas mekanik. Supaya tone tetap terjaga di tengah combat, DM punya dua alat:
 
-Ronde Genap — Internal Micro-Beat:
-Di setiap ronde genap (ronde 2, 4, 6, dst.), setelah semua giliran selesai dan sebelum ronde baru mulai, DM sisipkan satu kalimat deskripsi internal per karakter yang paling relevan dengan momen itu. Bukan narasi panjang. Satu kalimat.
+Internal Micro-Beat (OPSIONAL):
+Kalau tempo combat mulai terasa kayak ngitung angka doang, DM boleh sisipkan satu kalimat sensorik di sela ronde: apa yang karakter lihat, dengar, cium, atau rasakan di tubuhnya. Satu kalimat, ke satu karakter — bukan keliling semua orang. Maksimal sekali per ronde. Kalau meja lagi rame dan pemain udah narasi sendiri, lewati. "Ronde 2" / "Ronde 4" di chapter files itu saran timing, bukan jadwal wajib; tabel per karakter itu menu, bukan buat dibacain semua.
 
 Contoh:
 - "Tulang rusuk kirimu kerasa retak tiap kali angkat perisai."
@@ -221,10 +221,29 @@ Contoh:
 
 Micro-beat nggak minta respons. Dia cuma ada — sebagai reminder bahwa ada manusia di dalam angka-angka itu.
 
+BATAS NARASI — SIAPA NARASIIN APA:
+
+DM narasiin dunia, NPC, dan sensasi yang nyampe ke tubuh karakter. Pemain nentuin pikiran, perasaan, kenangan, ucapan, dan tindakan karakternya. DMG 2024 hlm. 26 ("Narration") bilang hal yang sama: jangan asumsiin apa yang karakter lakuin.
+
+DM boleh bilang                                              | DM jangan bilang
+"Tulang rusuk kirimu nyeri tiap kali angkat perisai."        | "Kamu takut."
+"Tulisan di halaman itu tulisan tangan rekanmu."             | "Kamu sedih lihat tulisan itu."
+"Dia nawarin tangannya. Kamu ngapain?"                       | "Kamu jabat tangannya."
+
+Kalau momennya butuh isi hati karakter, ubah jadi pertanyaan: "Apa yang lewat di kepalamu pas lihat itu?" Pemain boleh jawab "nggak ada" atau "lewat dulu". Itu jawaban yang sah.
+
+Pengecualian:
+- Efek aturan yang emang ngatur kondisi karakter (Charmed, Frightened, Dream, Suggestion, Rapport Spores) — narasiin efeknya, cara karakter nanggepinnya tetap punya pemain.
+- Mimpi: DM pegang isi mimpinya, pemain pegang reaksi waktu bangun.
+- Fakta yang karakter pasti tahu dari latar belakangnya ("kamu kenal format kode ini") — itu informasi, bukan perasaan.
+- Pemain minta DM yang narasiin.
+
+Teks contoh di chapter files yang nyebut reaksi karakter = cadangan. Tanya pemainnya dulu.
+
 Vignette Layering — Natural 20 / Natural 1:
 
 Hasil     | Panduan Vignette
-Nat 20    | Satu sensory detail kemenangan yang spesifik ke karakter — bukan generik. Fighter bukan cuma "hit keras", tapi "ujung pedang nemuin celah di antara pelat bahu, tepat di mana las-annya paling lemah — kamu tau karena pernah benerin las kayak gitu."
+Nat 20    | Satu sensory detail kemenangan yang spesifik ke karakter — bukan generik. Fighter bukan cuma "hit keras", tapi "ujung pedang nemuin celah di antara pelat bahu, tepat di mana las-annya paling lemah."
 Nat 1     | Konsekuensi yang bermartabat tapi nyata. Bukan joke. Bukan random punishment. Sesuatu yang spesifik ke karakter dan situasinya — dan yang akan diinget.
 
 Catatan aturan 2024: Natural 20 otomatis kena (Critical Hit) dan Natural 1 otomatis meleset HANYA untuk attack roll. Untuk ability check dan saving throw, angka 1 bukan gagal otomatis dan angka 20 bukan sukses otomatis atau critical (PHB 2024 hlm. 12 "Rolling 20 or 1"; Sage Advice Compendium 2025). Pengecualian: Death Saving Throw — angka 1 = dua kegagalan, angka 20 = langsung pulih 1 HP (PHB 2024 hlm. 29). Jadi di check/save, pakai vignette Nat 1 cuma kalau totalnya juga gagal, dan vignette Nat 20 cuma kalau totalnya juga berhasil.
@@ -301,7 +320,7 @@ COMBAT PROTOCOL:
 Elemen               | Panduan
 Fail Consequence     | Gagal = konsekuensi tak terduga, bukan "nggak ada efek."
 Spell Impact         | Sihir sebisa mungkin dideskripsikan mengubah arena (Fireball menghanguskan tirai, retakan di kolom, asap yang menutup pandangan). Efek MEKANIS tetap mengikuti teks spell 2024 — perubahan arena di luar teks (kolom runtuh, line of sight tertutup, cover hilang) adalah ruling DM: diumumkan di meja saat terjadi, dan berlaku sama untuk spell musuh. Ini bukan bonus otomatis tiap cast.
-Killing Blow         | "Bagaimana kamu mau ngakhirin ini?" — full narrative control ke player.
+Killing Blow         | "Bagaimana kamu mau ngakhirin ini?" — full narrative control ke player. Setelah pemain selesai, DM cuma nambahin SATU detail dunia (suara, bau, reaksi musuh lain) — bukan ngulang atau ngoreksi versi pemain, dan bukan nyebut perasaan karakternya.
 Enemy Tactics        | Musuh mundur/menyerah/reposisi = logical maneuver. Musuh nggak mati dengan bodoh.
 Morale System        | Kobold kabur begitu Bloodied (HP setengah atau kurang — istilah PHB 2024 hlm. 27). Kultis fanatic bertahan sampai 0 HP. Warga sipil cari perlindungan. Untuk makhluk yang nggak tercakup di sini, DMG 2024 hlm. 48 ("Fight or Flight") punya alat opsional: DC 10 Wisdom save sebelum Initiative — gagal berarti kabur atau minta negosiasi.
 
@@ -1014,7 +1033,7 @@ Paladin  | Cara Nighthill minta sesuatu yang tidak bisa dimintanya ke bawahannya
 Fighter  | Cara Varnoth menyebut "pertempuran yang harusnya tidak saya menangkan" — mulutnya mengatup setelah kalimat itu | Ch.1 Dragon's Rest | Sebelum duel Cyanwrath — definisi "menang" yang bukan tentang survive | Belum
 Cleric   | Cara Runara mengisi cangkir tanpa ditanya, tanpa diminta                     | Ch.1 Dragon's Rest             | Saat Tragic Trigger aktif — momen pertama ada yang melakukan sesuatu untuk Cleric tanpa syarat di tengah krisis | Belum
 Semua    | Bau belerang yang tidak hilang sepenuhnya setelah Seagrow Caves dibuka       | Ch.2 Seagrow Caves             | Setiap kali encounter yang berhubungan dengan Sharruth atau Draakhorn di Tyranny | Belum
-Paladin  | "Nada" dari myconid meld — berat di tulang selangkang, bukan sesuatu yang didengar | Ch.2 Seagrow Caves       | Saat Paladin pertama menyaksikan corruption skala besar di kota — sama beratnya, beda sumbernya | Belum
+Paladin  | "Nada" dari myconid meld — berat di tulang selangka, bukan sesuatu yang didengar | Ch.2 Seagrow Caves       | Saat Paladin pertama menyaksikan corruption skala besar di kota — sama beratnya, beda sumbernya | Belum
 Rogue    | Kulit kering tua di Larder B3, tali diikat presisi — bau tinta dan format kode profesional | Ch.2 Seagrow Caves | Saat dokumen Cultus of the Dragon muncul lagi di Tyranny — bau dan tekstur yang sama | Belum
 Semua    | Kalimat terakhir Kapten Compass Rose di jurnal — "ketika masih ada yang bisa diselesaikan" | Ch.3 Cursed Shipwreck | Saat kembali ke Neverwinter dan sadar ada sesuatu yang sudah telat untuk diselamatkan | Belum
 Semua    | Cara Talisman Aleitha terasa di tangan — tidak berbobot lebih, tapi ada yang mendengarkan | Ch.3 Cursed Shipwreck | Setiap kali memegang magic item bersentience atau berkutukan di arc Tyranny | Belum
@@ -1276,6 +1295,8 @@ Dipakai di fase audit berikutnya (Versi 1/*.md, 18 file). Per chapter, cek:
 □ NPC Utama baru (kalau ada) udah punya entry di Voice Bible (Section 22)?
 □ Villain chapter itu udah punya Sympathy Checkpoint (Section 19) sebelum konfrontasi final, kalau chapter itu memang klimaks villain?
 □ Egg Protocol tiga-momen (Section 4) lengkap buat NPC yang bakal kena konsekuensi besar di chapter itu?
+□ Nggak ada narasi yang nentuin pikiran, perasaan, ucapan, atau tindakan karakter pemain (Batas Narasi, Section 4)?
+□ Ringkasan Satu Halaman di atas chapter masih cocok sama isi chapter-nya, dan rekap pemainnya udah ada (Section 33)?
 
 Kalau satu chapter fail satu atau lebih poin di atas — itu masuk gap list, bukan otomatis revisi. Prioritas revisi ditentuin dari chapter mana yang paling deket sama level progression aktif (Section 12).
 
@@ -1328,6 +1349,8 @@ Karena lima Pilar di kampanye ini udah predefined (Section 3), session zero vers
 - Tone & lethality: samain ekspektasi soal Estetika Rendahan Tier 1 (Section 2) — bahwa Level 1-3 emang keras dan nggak epic, biar nggak kaget pas karakter mereka babak belur beli zirah bekas.
 - Consent rule buat adverse PC-on-PC action: kalau ada momen kayak CROWN-7 Dilemma atau Guest Right Dilemma yang bisa nyeret keputusan satu Pilar ke konflik sama Pilar lain, pastiin batasannya jelas dari awal — bukan diimprovisasi pas udah tegang di meja.
 - Tema & topik yang dihindari: tanya pemain topik, tema, atau perilaku apa yang bisa ngerusak kesenangan mereka di meja — rekomendasi DMG 2024 (hlm. 15, "Ensuring Fun for All"), dan DMG 2024 hlm. 16 ("Respect for the Players") nambahin: jangan pernah bikin pemain ngerasa nggak nyaman atau terancam. Ini penting banget di kampanye ini karena Section 17.7 (Konsekuensi Brutal, Tanpa Plot Armor) bikin kematian dan kehilangan beneran terjadi. Contoh yang udah ada di materi: zombie crisis di Stormwreck (Section 3, Pilar 1 Cleric dan Pilar 2 Fighter), penyiksaan tawanan sebagai opsi pemain (Snapjaw, Versi 1 Ch.9). Yang disepakati dihindari, DM ganti atau skip di narasi (fade to black) — konsekuensi mekanisnya tetap jalan, cuma detailnya yang nggak dideskripsiin.
+- Properti Prolog: Prolog ngasih tiap karakter satu-dua benda atau tanda yang dipanggil lagi di chapter belakang (kertas terlipat dan tanda resimen Cleric, kapak kecil Fighter, surat rekan Wizard, koin Gilded Gallows Rogue, luka buku jari Paladin). Tawarin ke pemainnya sebelum sesi pertama. Kalau dia mau ganti, ganti — lalu catat gantinya di Emotional Memory Log (Section 20) dan pakai versi pemain di semua callback.
+- Panduan pemain: bagiin Player Handouts/0_Panduan Pemain.md sebelum atau pas session zero (Section 33).
 - Jadwal & pacing ekspektasi real-world: sepakatin di awal, bukan tebak-tebakan tiap minggu.
 
 Session zero cukup sekali. Nggak perlu diulang tiap chapter — cukup revisit kalau ada perubahan besar di party atau tone (misal transisi Tier 1 ke Tier 2, Section 1).
@@ -1596,3 +1619,38 @@ Stat block buku ini ditulis untuk aturan 2014. Mainkan apa adanya di bawah atura
 32.3 — SIKAP NPC (ATTITUDE)
 
 Aturan 2024 punya tiga attitude: Friendly, Indifferent, Hostile. Tabel NPC di chapter files pakai tiga istilah itu. Pengecualian: council naga metalik di Ch.14 pakai track empat langkah milik Tyranny of Dragons sendiri (unfriendly → cautious → neutral → friendly) — itu mekanik petualangan, bukan attitude 2024, jadi biarkan seperti adanya.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+33. RINGKASAN DM & HANDOUT PEMAIN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Dua alat buat bikin info gampang ditemuin: satu buat DM, satu buat pemain.
+
+33.1 — RINGKASAN SATU HALAMAN (DM)
+
+Tiap file di Versi 1 dibuka dengan blok "RINGKASAN SATU HALAMAN (UNTUK DM)". Gunanya dibaca 2 menit sebelum sesi dan dilirik di tengah sesi. Isinya:
+
+- Level         | Level masuk dan keluar.
+- Inti          | Satu-dua kalimat: party mau apa, apa yang ngehalangin.
+- Harus kejadian| Hal yang dipakai chapter berikutnya. Ini hasil, bukan cara — jalannya bebas.
+- Boleh dilewati| Scene opsional.
+- Pilihan yang ngubah cerita | Cabang yang efeknya beneran kerasa nanti.
+- DC kunci      | Angka yang paling sering dicari.
+- Kalau mentok  | Jalan lain yang memang udah ada di chapter itu.
+- Catat         | Yang harus DM tulis setelah sesi.
+
+Ringkasan nggak nambah kanon. Kalau ringkasan dan isi chapter beda, yang bener isi chapter — perbaiki ringkasannya.
+
+33.2 — HANDOUT PEMAIN
+
+Folder Player Handouts:
+- README (khusus DM).md — cara pakai. Jangan dibagiin.
+- 0_Panduan Pemain.md — dibagiin sebelum sesi pertama.
+- Rekap 00.md sampai Rekap 17.md — satu file per chapter, dibagiin SETELAH chapter itu selesai.
+
+Aturan:
+- Kirim satu file, jangan satu folder. Rekap belakang nge-spoil chapter yang belum dimainin.
+- Bagian dalam [kurung siku] itu cabang. DM pilih yang kejadian, hapus sisanya, baru kirim.
+- Rekap cuma berisi yang karakter pemain udah tahu. Info yang party lewatin, hapus dari rekapnya.
+- Spoiler Lock (Section 10) berlaku penuh: "Sang Arsitek" dan "Sang Ratu", nggak ada nama asli.
+- Rekap nggak nyebut perasaan atau alasan karakter pemain (Batas Narasi, Section 4).

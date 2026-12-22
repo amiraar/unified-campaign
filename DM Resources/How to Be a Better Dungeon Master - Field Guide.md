@@ -51,7 +51,7 @@ Concrete efficiency tips:
 
 - **Prep situations, not plots.** Alexander's 2009 definition is blunt: "Don't prep plots, prep situations… Your gaming session is not a story — it is a happening… It is a fact that is transpiring." In practice, prep NPC goals, faction conflicts, locations with secrets, clues, and a pressure/timeline of what happens if the PCs do nothing, then let player choices drive what actually happens. Summarized on Reddit as "prep problems, not solutions."
 - **Pace with upward and downward beats.** Shea recommends alternating good things happening to the characters (upward beats) with heavy challenges (downward beats) to keep rhythm fresh, plus: start strong, track time, end on a cliffhanger, and "give the characters someone to talk to even in the deepest dungeon."
-- **Lower monster HP if a battle gets stale** to fix pacing mid-scene.
+- **Lower monster HP if a battle gets stale** to fix pacing mid-scene. *Campaign note: this is common advice, but we don't use it. Changing HP in secret mid-fight breaks our no-hidden-fudging rule (System Instructions 23.4 and 31). To end a stale fight, have the enemies flee, surrender or bargain (Morale, Section 5), or openly offer the table a wrap-up. Adjusting HP before the session is normal prep.*
 - **Three-act structure** is widely endorsed for new DMs to avoid directionless, wandering sessions.
 
 **Avoiding the sagging middle / pacing a campaign arc:** The strongest, most transferable advice is that a middle sags when characters stop *actively pursuing a goal*. Fixes that DMs apply:
@@ -160,7 +160,7 @@ This is the clearest example of community wisdom adding nuance to (and often con
 
 **Thresholds that should change your approach:**
 - If players seem disengaged or passive → check whether you're railroading; hand them a real, consequential choice and prep the *situation* around it.
-- If combat drags → apply the speed tips (static damage, group initiative, simultaneous rolls, lower HP).
+- If combat drags → apply the speed tips (static damage, group initiative, simultaneous rolls). The sources also suggest lowering HP; in this campaign, only do that in prep, never mid-fight.
 - If one player dominates or another checks out → have the out-of-game conversation *now*; don't wait for it to fester.
 - If you're dreading prep or burning out → cut prep to one page, steal maps/modules, or hit "pause" with a fixed scope.
 

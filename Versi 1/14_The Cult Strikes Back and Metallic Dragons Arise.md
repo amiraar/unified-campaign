@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 12 → 14, dua kali naik (setelah serangan ketiga dan setelah Dewan Naga).
+- **Inti:** Kultus mulai memburu party lewat tiga serangan yang makin berat. Sementara itu, lima naga metalik purba menilai apakah party pantas dibantu.
+- **Harus kejadian:** Tiga serangan, disebar di antara chapter lain (Bagian I). Dewan Naga (Bagian II).
+- **Boleh dilewati:** Tidak ada yang wajib menang. Dewan Naga boleh gagal; artinya naga metalik tidak datang di Ch.17.
+- **Pilihan yang ngubah cerita:** Konsesi yang dijanjikan ke naga. Semuanya ditagih di sesi council ketiga.
+- **DC kunci:** Tidak ada DC. Dewan butuh minimal 3 dari 5 naga friendly dan tidak ada yang unfriendly. Elf memengaruhi Protanther, dwarf Otaaryliakkarnos, Rogue Tazmikella.
+- **Kalau mentok:** Sisik Runara menaikkan sikap satu naga satu tingkat (default Ileuthra). Janji spesifik naik dua tingkat. Sepertiga harta kultus menaikkan sikap kelimanya.
+- **Catat:** Tiap janji dan siapa yang harus membayarnya, sikap akhir lima naga, apakah Galvan lolos.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini dua sistem berbeda yang dijalankan berdampingan sepanjang sisa campaign, bukan satu lokasi tunggal. **Kultus Membalas** adalah tiga serangan pembunuhan yang meningkat, disisipkan di antara chapter-chapter lain — bukan dimainkan sekaligus. **Bangkitnya Naga Metalik** adalah satu sesi diplomasi besar dengan lima naga purba yang menentukan apakah naga baik akan membantu.

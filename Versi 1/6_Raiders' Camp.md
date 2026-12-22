@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 4 → 5 (atau tetap 4 dan naik di Ch.7).
+- **Inti:** Nighthill membayar party untuk mengikuti jejak penjarah. Di kamp mereka ada tawanan, ada manifest CROWN-7, dan ada biksu Leosin yang harus dikeluarkan.
+- **Harus kejadian:** Menemukan kamp (III.1). Manifest CROWN-7 yang menunjuk ke Naerytar (III.3). Guest Right Dilemma dengan Corwin (III.4). Leosin keluar hidup-hidup (III.6).
+- **Boleh dilewati:** Para tertinggal dan garda belakang bisa dihindari. Bagian tertangkap (III.5) cuma jalan kalau memang kejadian.
+- **Pilihan yang ngubah cerita:** Apa yang Paladin lakukan soal Corwin. Menyamar masuk atau menyelinap.
+- **DC kunci:** Dikenali: Cha 5, −4 untuk yang duel; naik ke 15 kalau kamp siaga. Menyamar mulai hari kedua: Deception 10. Penyergapan: Perception 10/15/20. Batu jatuh: Dex 11. Rantai: Dex 10 / Str 20.
+- **Kalau mentok:** Kalau tertangkap, ada satu malam untuk kabur, dan Leosin menyembunyikan pisau. Kultis yang tertinggal menyebut nama pemimpin mereka: Intimidation 15.
+- **Catat:** Nasib Corwin, siapa yang melihat wajah party, siapa yang pegang manifest.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini beda ritme dari Greenest. Greenest itu darurat dan reaktif — kalian bertahan. Raider's Camp itu **infiltrasi** — kalian memilih risikonya sendiri. Rujuk System Instructions Section 5 (Anti-Linear Safeguards): tidak ada jalan "benar" untuk masuk ke kamp ini. Bold sama validnya dengan hati-hati.
@@ -196,7 +209,7 @@ Kalau party gagal roll pengenalan atau kedapatan, mereka dilucuti, diikat, dan d
 
 Kalau ada yang dikenali dari Greenest, tidak peduli apa yang mereka katakan — Mondath menjatuhkan hukuman mati esok hari, diikat ke tiang bersama biksu yang sudah ada di sana. Mereka punya satu malam untuk kabur.
 
-Kalau party berbohong secara meyakinkan (Deception vs Wisdom Mondath), mereka bisa dilepas — tapi diawasi.
+Kalau party berbohong secara meyakinkan (aksi Influence 2024: Charisma (Deception), DC 15 atau skor Intelligence Mondath, mana yang lebih tinggi), mereka bisa dilepas — tapi diawasi.
 
 **Kalau tertangkap dan ditempatkan bersama Leosin:** dia mengungkap dia punya pisau kecil tersembunyi di sepatunya untuk memotong ikatan.
 
@@ -274,7 +287,7 @@ Leosin butuh beberapa hari untuk pulih, dan dia punya rencananya sendiri (Ch.7: 
 | Kamp | Cek dikenali saat kamp siaga | 15 | CHA (gagal 10 ke bawah = dikenali dari Greenest) |
 | Tawanan | Buka gembok rantai (kunci) | 10 | DEX (thieves' tools) |
 | Tawanan | Patahkan rantai paksa | 20 | STR |
-| Interogasi Mondath | Deception vs Wisdom Mondath | Kontes | CHA vs WIS |
+| Interogasi Mondath | Charisma (Deception) — aksi Influence | 15 atau skor Intelligence Mondath, mana yang lebih tinggi | CHA |
 
 ### NPC Quick Reference
 

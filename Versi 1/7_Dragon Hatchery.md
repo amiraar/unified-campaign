@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** Ke 5, kalau belum naik di Ch.6.
+- **Inti:** Leosin meminta party mengintai kamp lagi. Kampnya kosong, tapi gua di belakangnya masih dijaga: di dalamnya ada telur naga hitam, Cyanwrath, dan Mondath.
+- **Harus kejadian:** Pertemuan kedua dengan Cyanwrath (area 9). Telur naga (area 10). Petunjuk "Naerytar" di ruang Mondath (area 11).
+- **Boleh dilewati:** Area 3–8 dan 12–13 bisa dilewati, tergantung jalur. Tidak semua ruang perlu dimainkan.
+- **Pilihan yang ngubah cerita:** Tiga telur naga: dihancurkan, dibawa, atau ditinggal. Mondath ditangkap, dibunuh, atau kabur. Regalia kultus yang diambil berguna di Ch.9.
+- **DC kunci:** Gerobak ke barat: Perception 10. Violet fungi: Nature 15. Gua stirge: Stealth grup 10. Jebakan peti: Dex/Con 10. Telur ketiga: Perception 15.
+- **Kalau mentok:** Roper bisa disuap daging. Kalau petunjuk di ruang Mondath terlewat, manifest dari Ch.6 juga menyebut Naerytar.
+- **Catat:** Nasib telur, Cyanwrath, dan Mondath; siapa yang pegang regalia. Berikutnya Elturel, atau mengejar lewat Beregost.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah dungeon crawl klasik — tapi jangan biarkan itu berarti "cuma mekanik." Gua ini adalah tempat di mana Cleric akan berhadapan langsung dengan pertanyaan yang mendefinisikan Pilar 1: apakah hidup adalah hidup, bahkan kalau itu telur naga yang akan tumbuh jadi senjata kultus? Rujuk System Instructions Section 3, Pilar 1.

@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 3 → 4.
+- **Inti:** Perjalanan panjang dari Neverwinter ke Greenest, yang ternyata sedang dibakar penjarah dan seekor naga biru. Party menolong kota sepanjang malam.
+- **Harus kejadian:** Menolong Linan dan Cuth Swift, lalu sampai di benteng (II.2). Bertemu Nighthill dan Escobert (II.3). Momen Cleric di kuil Chauntea. Nama Leosin. Duel Cyanwrath (IV). Penjarah pergi ke tenggara saat fajar.
+- **Boleh dilewati:** Beregost, kontak Zhentarim, dan sebagian misi Bagian III. Urutan misi bebas; tiap misi sekitar satu jam.
+- **Pilihan yang ngubah cerita:** Siapa yang menerima duel. Kalau tidak ada, prajurit Markguth yang maju. Siapa yang diselamatkan duluan di kuil.
+- **DC kunci:** Menyelinap di kota: Stealth 10. Gerbang terowongan: Dex 10 dengan kunci, 20 tanpa kunci, Str 15 dobrak. Tawanan bicara: Intimidation 10 / Persuasion 12. Jebakan kilang: Insight 15, penyergap Perception 20. Warga kuil: Persuasion 15.
+- **Kalau mentok:** Nighthill memberi misi berikutnya. Lennithon pergi setelah kena 24 damage atau satu Critical Hit; dia tidak perlu dibunuh.
+- **Catat:** Misi yang tidak diambil dan akibatnya, siapa yang duel dan apakah doa Cyanwrath diterima, Fragmen #2 CROWN-7.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini punya dua bagian yang harus terasa seperti satu napas, bukan dua chapter yang dijahit: **Jembatan** (perjalanan laut dan darat dari Neverwinter ke Greenest) dan **Greenest in Flames** (arc resmi Tyranny of Dragons, Chapter 1). Tone bergeser di sini — bukan tiba-tiba, tapi merayap. Rujuk System Instructions Section 1: dunia harus terasa makin berat tanpa pengumuman.

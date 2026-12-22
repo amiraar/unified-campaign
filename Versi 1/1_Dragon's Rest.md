@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 1 → 1 (naik ke 2 setelah Seagrow Caves).
+- **Inti:** Party mendarat, melawan mayat pelaut, lalu ditampung di kloster Runara. Mereka mulai peduli pada penghuninya dan memilih masalah mana yang ditangani dulu.
+- **Harus kejadian:** Tiga zombie di dermaga (II). Bertemu Runara (IV). Minimal dua momen kecil masing-masing untuk Tarak dan Varnoth (V). Minimal satu quest diterima (VII).
+- **Boleh dilewati:** Kobold selain 2–3 yang dipilih (III, IX). Percakapan pribadi Runara yang belum pas waktunya (VII) — boleh dipindah ke kunjungan berikutnya.
+- **Pilihan yang ngubah cerita:** Seagrow Caves dulu atau Compass Rose dulu.
+- **DC kunci:** Pedang di bawah kasur Varnoth: Perception 12. Tato Tarak: History 15, otomatis untuk latar criminal. Patung dan dekorasi kuil: Religion 10 / Arcana 10. Pola zombie: History 10.
+- **Kalau mentok:** Zombie bisa ditinggal lari; mereka tidak mengejar. Kalau party tidak tahu harus ngapain, Tarak minta tolong soal gua, atau Rix cerita soal kapal.
+- **Catat:** Quest yang dipilih, momen Tarak dan Varnoth yang sudah kejadian, reaksi tiap karakter ke mimpi. Malam ini BUKAN Long Rest.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini berfungsi sebagai **calibration arc** — bukan untuk mengungkap lore besar, tapi untuk mengukur siapa karakter-karakter ini di bawah tekanan kecil sehari-hari. Dragon's Rest adalah cermin. Cara mereka berinteraksi dengan Runara, Tarak, Varnoth, dan kobold-kobold itu mencerminkan siapa mereka sebelum dunia mulai menuntut sesuatu yang lebih besar.
@@ -55,36 +68,36 @@ Mereka tidak menjelaskan hati-hati dari apa.
 - Jika mereka bertarung: **Undead Fortitude** adalah momen narasi, bukan gangguan mekanis.
 
 **Vignette Undead Fortitude — ketika zombie tidak mati:**
-> *"Pedangmu menembus dada kirinya. Kamu merasa tulang rusuk patah di bawah bilahmu. Zombie itu tersandar sebentar — lalu berjalan lagi, menuju kamu, seolah tidak ada yang terjadi."*
+> *"Pedangmu menembus dada kirinya. Tulang rusuk patah di bawah bilahnya. Zombie itu tersandar sebentar — lalu berjalan lagi, menuju kamu, seolah tidak ada yang terjadi."*
 
 **Killing blow (termasuk Nat 20 di attack roll):**
 > *(Tanya pemain: "Bagaimana kamu mau mengakhiri ini?")*
-> *(Setelah mereka jawab, DM tambahkan satu sensory detail yang spesifik ke karakter mereka — bukan generik.)*
+> *(Setelah mereka jawab, DM tambahkan satu detail dunia: suara, bau, atau cara zombie itu jatuh. Perasaan karakternya milik pemain — rujuk Batas Narasi, System Instructions Section 4.)*
 
-Contoh per karakter:
-- *Cleric (Sacred Flame — catatan: spell ini pakai Dex save zombie, bukan attack roll, jadi bisa jadi killing blow tapi nggak pernah jadi Nat 20 dari Cleric):* "Sacred Flame-mu tidak cuma membakar — ada sesuatu yang kamu rasakan di dadamu ketika cahaya itu menyentuh tubuhnya. Seperti sesuatu yang tersimpul akhirnya putus."
-- *Fighter:* "Kamu temukan celah di bahu kirinya — kulit abu-abu yang sudah longgar dari tulang. Pukulanmu masuk ke sana dengan presisi yang bahkan kamu sendiri tidak antisipasi."
+Contoh detail penutup:
+- *Cleric (Sacred Flame — catatan: spell ini pakai Dex save zombie, bukan attack roll, jadi bisa jadi killing blow tapi nggak pernah jadi Nat 20 dari Cleric):* "Cahayanya padam pelan, bukan sekaligus. Yang tersisa di batu cuma air laut, dan mata zombie itu akhirnya tertutup."
+- *Fighter:* "Kulit abu-abu di bahu kirinya sudah longgar dari tulang. Pukulanmu masuk persis di celah itu, dan lengannya lepas sebelum badannya jatuh."
 - *Wizard:* "Spell-mu tidak hanya merobohkan zombie itu. Satu detik setelah dia jatuh, bau laut yang selama ini ada di area ini menghilang. Seolah sesuatu yang sudah menunggu akhirnya bisa pergi."
-- *Rogue:* "Pisaumu menemukan tempat di antara tulang servikalnya. Kamu tahu itu berhasil bukan dari bunyi yang kamu dengar tapi dari cara tubuhnya berhenti bergerak — bukan jatuh, tapi berhenti."
-- *Paladin (serangan senjata — Lay on Hands di aturan 2024 cuma memulihkan HP atau menghapus Poisoned, nggak bisa melukai zombie):* "Seranganmu bukan cuma melukai — ini adalah kuasa yang memutus. Senjatamu terasa panas saat menghantam dadanya, dan zombie itu berhenti seolah seseorang mencabut tali dari boneka."
+- *Rogue:* "Pisaumu masuk di antara tulang lehernya. Tidak ada bunyi. Tubuhnya berhenti bergerak dulu, baru jatuh."
+- *Paladin (serangan senjata — Lay on Hands di aturan 2024 cuma memulihkan HP atau menghapus Poisoned, nggak bisa melukai zombie):* "Zombie itu berhenti di tengah langkah, seolah seseorang mencabut tali dari boneka. Air laut mengalir keluar dari zirahnya yang berkarat."
 
 **Nat 1:**
 > *"Kakimu tergelincir di batu basah. Kamu tidak jatuh — tapi kamu kehilangan satu detik keseimbangan, dan zombie itu sudah lebih dekat dari yang seharusnya."*
 
 ---
 
-### INTERNAL MICRO-BEAT — COMBAT ZOMBIE
+### MICRO-BEAT — COMBAT ZOMBIE (OPSIONAL)
 
-*Di setiap ronde genap (ronde 2, dst.), setelah semua giliran selesai, DM sisipkan satu kalimat sensory. Bukan narasi panjang. Satu kalimat.*
+*Pilih satu kalimat untuk satu karakter kalau tempo combat butuh tekstur. Bukan untuk dibacakan semua — rujuk System Instructions Section 4.*
 
 **Ronde 2:**
 
 | Karakter | Micro-Beat |
 |---|---|
-| Cleric | "Bau laut yang ada di sini berbeda dari yang kamu kenal — terlalu tua, terlalu diam, seperti air yang sudah berhenti bergerak." |
-| Fighter | "Zombie yang paling dekat denganmu bergerak tanpa tujuan — tapi kamu sadar pola geraknya tidak acak. Dia tracking kamu." |
-| Wizard | "Bajumu masih basah dari perjalanan laut. Kamu baru sadar itu sekarang, di tengah pertarungan." |
-| Rogue | "Batu dermaga di bawah kakimu basah tidak merata — ada yang lebih licin, ada yang tidak. Kamu sudah mencatat mana yang mana." |
+| Cleric | "Bau laut di sini terlalu tua, terlalu diam — seperti air yang sudah berhenti bergerak." |
+| Fighter | "Zombie yang paling dekat denganmu terhuyung ke kiri dan ke kanan — tapi kepalanya selalu menghadap kamu." |
+| Wizard | "Bajumu masih basah dari perjalanan laut. Ujung lengannya menetes ke batu setiap kali kamu mengangkat tangan." |
+| Rogue | "Batu dermaga di bawah kakimu basah tidak merata — ada yang licin, ada yang tidak. Dari sini kelihatan bedanya." |
 | Paladin | "Satu dari zombie itu masih punya cincin di jari kanannya. Kuningan, sudah hijau. Seseorang pernah memberinya itu." |
 
 ---
@@ -141,7 +154,7 @@ Lalu semua berbicara sekaligus.
 
 Kebisingan kobold berhenti sendiri, bukan karena ada yang menyuruh.
 
-Sebuah figur turun dari bagian atas kloster. Cara berjalannya bukan cara orang yang terburu-buru, tapi bukan juga cara orang yang butuh pegangan. Perempuan tua — kulit coklat gelap yang sudah dilukis waktu, rambut putih dikepang rapat, jubah putih sederhana. Mata hijau kecoklatan yang melihat dengan cara yang membuat kamu tidak yakin berapa banyak yang dia sudah lihat tentang kamu sebelum kamu sadar dia memperhatikan.
+Sebuah figur turun dari bagian atas kloster. Cara berjalannya bukan cara orang yang terburu-buru, tapi bukan juga cara orang yang butuh pegangan. Perempuan tua — kulit coklat gelap yang sudah dilukis waktu, rambut putih dikepang rapat, jubah putih sederhana. Mata hijau kecoklatan yang sudah memperhatikan kalian sejak sebelum ada yang menoleh.
 
 Dia berhenti cukup dekat untuk percakapan, tidak terlalu dekat untuk membuat orang tidak nyaman.
 

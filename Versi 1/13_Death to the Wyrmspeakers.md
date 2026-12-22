@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 10 → 12, dua kali naik (setelah Varram dan setelah Neronvain).
+- **Inti:** Dua perburuan, urutan bebas. Varram terjebak di sarang yuan-ti; Neronvain memimpin serangan naga hijau di Misty Forest.
+- **Harus kejadian:** Varram ditemukan, atau party sadar memilih tidak mengejarnya. Pengakuan Galin (II.2). Party punya kesempatan tahu Neronvain anak Raja Melandrach (II.4, tiga jalur).
+- **Boleh dilewati:** Seluruh Bagian I. Ada harganya: info dan rasa hormat council. Level tetap diberikan di Altand.
+- **Pilihan yang ngubah cerita:** Varram hidup, mati, atau diabaikan. Apa yang dilakukan pada Galin. Neronvain dan Chuth ditangkap, dibunuh, atau kabur.
+- **DC kunci:** Penjaga makam: Wis 15. Jebakan mosaik: Perception 22. Kolam: Wis 20. Galin: Insight 18, lalu 16. Tawanan elf: Persuasion 17. Ucapan Elvish Neronvain: Insight 15 kalau tidak paham bahasanya.
+- **Kalau mentok:** Di makam Diderius, kesopanan membuka jalan. Galin luluh karena belasungkawa, bukan ancaman. Kalung bunga dari ujian druid menutupi kedatangan party.
+- **Catat:** Nasib Varram, Neronvain, dan Galin; siapa yang tahu soal putra Melandrach. Sesi council 2 setelah Varram, sesi 3 setelah Neronvain dan Dewan Naga.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini dua misi terpisah yang bisa dijalankan dalam urutan apapun, masing-masing memburu satu wyrmspeaker yang terpaksa keluar dari perlindungan Well of Dragons. Keduanya berakhir dengan cara yang sama: mask yang dicari **sudah** ada di Well of Dragons. Kemenangan di sini bukan soal barang rampasan — ini soal melumpuhkan struktur komando kultus, satu wyrmspeaker sekaligus.

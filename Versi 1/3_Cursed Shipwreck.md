@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 2 (tetap).
+- **Inti:** Zombie berasal dari bangkai kapal Compass Rose. Sumbernya talisman di peti kapten. Harpy bersarang di dek dan kembali saat party keluar.
+- **Harus kejadian:** Talisman ditemukan di C9 (VI). Keputusan soal talisman (VIII). Momen Varnoth dan Tarak (IX). Long Rest pertama, mimpi, dan moonstone key dari Runara (X).
+- **Boleh dilewati:** Dapur, kamar awak, ruang makan (C5–C7). Harpy bisa ditawar, dan dia pergi kalau HP-nya tinggal setengah.
+- **Pilihan yang ngubah cerita:** Talisman dikubur di makam Brastos, dihancurkan di kapal, atau disimpan. Kalau disimpan, zombie terus datang.
+- **DC kunci:** Luring Song harpy: Wis 11. Ghoul di C8 bukan zombie biasa: Perception/Arcana 12. Angkat peti kapten sendirian: Str 15. Cari makam tanpa Runara: History/Insight 12.
+- **Kalau mentok:** Runara tahu letak makam Brastos. Short Rest bisa di C1 sebelum turun ke C8/C9.
+- **Catat:** Nasib talisman, wadah berlapis timbal untuk Tarak, mimpi tiap karakter, Blank Naratif Paladin.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah **jebakan empati**. Pemain datang ke kapal karam dengan ekspektasi dungeon crawl — mereka dapat itu, tapi yang tersisa setelah chapter ini bukan XP atau loot. Yang tersisa adalah berat dari satu keputusan yang dibuat seorang perempuan sekarat empat puluh tahun lalu, dan kenyataan bahwa cinta yang putus asa bisa meracuni orang-orang yang tidak ada hubungannya dengan cinta itu sama sekali.
@@ -201,7 +214,7 @@ Varnoth berbalik dari pandangannya ke laut utara. Cara dia berjalan ke tengah �
 
 **Setelah zombie:**
 
-> "Di antara laci meja: kantong berisi 50 gp, satu set alat kartografi, belati. Dan kompas yang tertanam di meja — bisa dic撬 keluar, senilai 25 gp."
+> "Di antara laci meja: kantong berisi 50 gp, satu set alat kartografi, belati. Dan kompas yang tertanam di meja — bisa dicungkil keluar, senilai 25 gp."
 
 *Dan yang paling penting:*
 
@@ -388,24 +401,24 @@ Ini adalah trigger untuk internal contradiction mereka. Diam dan biarkan pemain 
 
 ---
 
-### COMBAT HARPY — INTERNAL MICRO-BEAT PER RONDE
+### COMBAT HARPY — MICRO-BEAT (OPSIONAL)
 
 *Catat karakter dengan Passive Perception tertinggi — DM gunakan karakter itu sebagai "kamera" untuk deskripsi taktis harpy.*
 
 **Ronde 1 — setelah Luring Song:**
 > *(Karakter Passive Perception tertinggi)* "Dari atas crow's nest, kamu lihat cara harpy itu menggeser beratnya — dia tidak akan turun ke dek. Dia akan tetap di atas dan menyanyi."
 
-**Ronde 2 — Internal Micro-Beat:**
+**Ronde 2 — pilih satu karakter, bukan semua (System Instructions Section 4):**
 
 | Karakter | Micro-Beat |
 |---|---|
 | Cleric | "Dek kayu di bawah kakimu bergerak seperti bernapas — angin laut yang masuk dari bawah lambung. Kamu di atas sesuatu yang terus-menerus mencoba tenggelam." |
-| Fighter | "Harpy itu terbang tinggi. Jangkauan jarak dekat tidak efisien dari bawah. Kamu sudah menghitung ini dan kamu tidak suka hitungannya." |
+| Fighter | "Harpy itu terbang tinggi — jauh di luar jangkauan senjata jarak dekat dari dek. Tiap kali dia menukik, dia naik lagi dari sisi yang sama." |
 | Wizard | "Di antara nyanyian harpy, ada nada yang terasa familiar — tidak dalam artinya, tapi dalam cara ia menyentuh sesuatu di bagian belakang kepalamu yang biasanya tidak tersentuh." |
-| Rogue | "Tali-tali rigging yang menggantung masih cukup kuat untuk naik. Kamu sudah ukur jarak dan sudut. Mungkin." |
-| Paladin | "Seseorang yang charmed melihat ke atas dengan ekspresi yang kamu pernah lihat sebelumnya — bukan kebahagiaan, tapi ketidaksadaran bahwa mereka sedang kehilangan diri mereka sendiri." |
+| Rogue | "Tali-tali rigging yang menggantung masih kelihatan cukup kuat untuk dipanjat. Satu di antaranya sampai ke dekat sarang." |
+| Paladin | "Temanmu yang charmed menatap ke atas, mulutnya sedikit terbuka. Dia tidak berkedip waktu air laut menyiram wajahnya." |
 
-**Ronde 4 — Internal Micro-Beat:**
+**Ronde 4 — opsional:**
 
 *Satu kalimat, pilih yang paling relevan dengan kondisi battle saat ini:*
 - "Langit di barat mulai berubah warna — sore mendekati sore akhir. Di kapal ini, gelap berarti harpy punya advantage."

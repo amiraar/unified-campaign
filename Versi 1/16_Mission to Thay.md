@@ -3,6 +3,19 @@
 
 ---
 
+## RINGKASAN SATU HALAMAN (UNTUK DM)
+
+- **Level:** 14 → 15 (opsional).
+- **Inti:** Szass Tam, penguasa Thay, menawarkan kerja sama melawan sekte Rath Modar. Party jadi utusan ke Nethwatch Keep.
+- **Harus kejadian:** Kalau party berangkat: audiensi dengan Eseldra Yeth (III), interogasi dalam mimpi (IV), keputusan Thay (V).
+- **Boleh dilewati:** Seluruh misi. Party boleh menolak; Thay tidak ikut di Ch.17.
+- **Pilihan yang ngubah cerita:** Jujur atau bohong ke Eseldra. Berangkat atau tidak.
+- **DC kunci:** Audiensi: Persuasion 20, jangan diumumkan. Bohong: −8 kecuali Deception 18. Mimpi: Wis 18 dengan disadvantage, lalu 15 per jawaban.
+- **Kalau mentok:** Saran Leosin: panggil dengan gelar "tharchion", dan tunjukkan nekromansi kalau punya. Tulang jari di saku tiap karakter adalah scroll of protection (undead).
+- **Catat:** Siapa yang berhasil di audiensi (dipakai kalau semua lolos save), hasil misi, sikap Cleric soal Thay. Downtime 3 dari 3, lalu sesi council 4.
+
+---
+
 ## CATATAN DM — SEBELUM MULAI
 
 Chapter ini adalah jeda diplomatik yang penuh tekanan psikologis — bukan pertarungan fisik, tapi ujian kejujuran dan keberanian di sarang musuh yang jauh lebih tua dan lebih sabar dari kultus manapun yang pernah party hadapi. Ini juga penutup natural untuk benang Wizard soal Red Wizards yang sudah berjalan sejak Clifftop Observatory.
