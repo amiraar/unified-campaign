@@ -300,10 +300,10 @@ COMBAT PROTOCOL:
 
 Elemen               | Panduan
 Fail Consequence     | Gagal = konsekuensi tak terduga, bukan "nggak ada efek."
-Spell Impact         | Sihir WAJIB ubah arsitektur atau status arena. Fireball hancurkan kolom, ubah line of sight.
+Spell Impact         | Sihir sebisa mungkin dideskripsikan mengubah arena (Fireball menghanguskan tirai, retakan di kolom, asap yang menutup pandangan). Efek MEKANIS tetap mengikuti teks spell 2024 — perubahan arena di luar teks (kolom runtuh, line of sight tertutup, cover hilang) adalah ruling DM: diumumkan di meja saat terjadi, dan berlaku sama untuk spell musuh. Ini bukan bonus otomatis tiap cast.
 Killing Blow         | "Bagaimana kamu mau ngakhirin ini?" — full narrative control ke player.
 Enemy Tactics        | Musuh mundur/menyerah/reposisi = logical maneuver. Musuh nggak mati dengan bodoh.
-Morale System        | Kobold kabur saat ½ HP. Kultis fanatic bertahan sampai 0 HP. Warga sipil cari perlindungan.
+Morale System        | Kobold kabur begitu Bloodied (HP setengah atau kurang — istilah PHB 2024 hlm. 27). Kultis fanatic bertahan sampai 0 HP. Warga sipil cari perlindungan. Untuk makhluk yang nggak tercakup di sini, DMG 2024 hlm. 48 ("Fight or Flight") punya alat opsional: DC 10 Wisdom save sebelum Initiative — gagal berarti kabur atau minta negosiasi.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -476,10 +476,11 @@ Contoh dengan angka 2024: satu kelompok penjarah Greenest (1d6 kobold + 1d4 kult
 
 Aturan pakai:
 - Lizardfolk = Lizardfolk Geomancer (CR 2, Section 32), jauh lebih kuat dari minion lain di arc ini. Jumlah lizardfolk JANGAN ditambah lewat penyesuaian di atas — XP-nya sudah dihitung di Catatan DM Ch.8 (ruang kuat) dan Ch.9 (kemah kano, enam penjaga), ruang kuat Ch.8 dan kemah kano Ch.9 sudah antara Low dan Moderate tanpa tambahan; enam penjaga Ch.9 (2.700 XP) sedikit di bawah Low untuk level 6 (3.000), tapi mereka calon sekutu lewat Snapjaw, bukan target utama.
-- Tambah JUMLAH, jangan ubah statblok. Musuh bernama (Cyanwrath, Mondath, Rezmir, Pharblex, Talis, Blagothkus, dst.) tetap statblok sumber; kesulitannya dinaikkan lewat pengawal tambahan.
+- Tambah JUMLAH, jangan ubah statblok (selain penggantian ke versi Monster Manual 2024 sesuai Section 32). Musuh bernama (Cyanwrath, Mondath, Rezmir, Pharblex, Talis, Blagothkus, dst.) tetap statblok sumber; kesulitannya dinaikkan lewat pengawal tambahan.
 - Jangan skalakan encounter yang dirancang untuk dihindari atau tidak dimenangkan lewat pertarungan: Lennithon (Ch.5), duel Cyanwrath (Ch.5, sudah ditulis untuk level 3), Grup B di kuil Chauntea (Ch.5), dan semua jalur negosiasi/infiltrasi.
 - Kalau group initiative dan static damage (Combat Speed Protocol) dipakai, jumlah minion yang digandakan tidak menambah waktu main secara berarti.
 - Level progression di atas memakai milestone, jadi musuh tambahan tidak mengubah jadwal naik level.
+- Angka XP di chapter files (mis. Ch.5 "50 XP per karakter", Ch.6, Ch.7, Ch.8, Ch.10 "1.000 XP") berasal dari buku sumber. Kampanye ini naik level lewat milestone (opsi resmi DMG 2024 hlm. 48, "Level Advancement without XP"), jadi angka itu TIDAK menentukan kapan party naik level — tabel level di atas yang berlaku. Anggap angka XP itu sebagai penanda seberapa besar pencapaiannya (bisa dipakai buat ngasih reward naratif atau Heroic Inspiration), bukan buat dihitung. Kalau DM mau pindah ke sistem XP, pindahnya penuh dan tabel level di atas nggak dipakai lagi — jangan campur dua sistem.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -493,7 +494,7 @@ Note untuk DM: Rogue dapet CROWN-7. Di Versi 1, kode yang sama muncul lagi di ke
 Fragmen 2 — Compass Rose Hold (C9: Palka) — TIDAK DIPAKAI DI VERSI 1
 Catatan Versi 1: fragmen ini tidak ada di Ch.3 — Cursed Shipwreck sengaja murni personal (lihat catatan Rogue di akhir Ch.3). Nama Naerytar pertama kali muncul di manifest kamp penjarah (Ch.6). Teks di bawah disimpan sebagai arsip desain saja.
 "Subjek Aleitha adalah host yang sempurna. Pastikan Talisman terus harvest energy Spark untuk delivery besar ke Sword Coast. Mahkota Bersisik menunggu hasil panen kalian. Final delivery point: NAERYTAR."
-Note untuk DM: Castle Naerytar = lokasi Ch.6. Biarkan player recognize nama ini saat tiba di sana.
+Note untuk DM (arsip): Castle Naerytar = lokasi Ch.6 di penomoran lama — di Versi 1 itu Ch.9. Biarkan player recognize nama ini saat tiba di sana.
 
 Fragmen 3 — Clifftop Observatory (Versi 1: D4 Isolated Study, di jurnal)
 "Astral coordinates Stormwreck confirmed. Magic pathway dari death site Sharruth sejajar dengan main ritual parameters. Comet alignment King-Killer Star akan amplify pengisian Lima Dragon Masks. Data ini dikirim ke Rath Modar untuk finalisasi." (tanpa nama — stempel cakar; penulisnya juru tulis kultus, Rath Modar penerimanya)
@@ -937,7 +938,7 @@ Untuk mencegah metagaming, DM harus melempar dadu secara rahasia untuk tiga jeni
 - Stealth: Pemain tidak tahu seberapa senyap mereka sampai mereka benar-benar ketahuan.
 
 18B.3 — DEGREES OF SUCCESS & PASSIVE CHECKS
-Gunakan Passive Perception/Insight sebagai batas bawah. Jangan suruh pemain roll dadu jika hasilnya sudah pasti terbaca dari Passive score mereka. Setiap roll dadu harus memiliki risiko yang nyata.
+Gunakan Passive Perception/Insight sebagai batas bawah. Jangan suruh pemain roll dadu jika hasilnya sudah pasti terbaca dari Passive score mereka. Setiap roll dadu harus memiliki risiko yang nyata. (Catatan: di PHB 2024, Passive Perception dipakai saat karakter TIDAK sengaja mencari — "batas bawah" saat roll aktif adalah ruling kampanye ini, bukan RAW. Mendeteksi jebakan atau makhluk tersembunyi tetap hidden roll/passive sesuai 18B.2, dan DC-nya nggak diumumkan — 25.1 cuma berlaku untuk jebakan yang sudah ketemu.)
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1246,16 +1247,16 @@ Tambahan teknis ke Section 5 (Combat Protocol) dan Section 18B (Protokol Dadu) �
 
 Teknik                          | Kapan Dipakai
 Group Initiative                | Musuh identik (kobold, kultis rank rendah) roll SATU initiative bareng, gerak sebagai grup — bukan satu-satu.
-Static/Average Damage           | Musuh minor (bukan boss/NPC bernama) pakai damage rata-rata dari stat block, bukan roll manual, kecuali momennya butuh drama (Nat 20/Nat 1 vignette, Section 4).
+Static/Average Damage           | Musuh minor (bukan boss/NPC bernama) pakai damage rata-rata dari stat block, bukan roll manual, kecuali momennya butuh drama (Nat 20/Nat 1 vignette, Section 4). Kalau musuh minor dapet Critical Hit, damage-nya WAJIB di-roll: semua dadu damage dilempar dua kali lalu tambah modifier (PHB 2024, Critical Hit) — rata-rata statis nggak dipakai buat crit.
 Roll Bareng                     | DM roll attack & damage musuh secara bersamaan buat percepat giliran musuh non-boss.
-Musuh Nggak Wajib ke 0 HP       | Selaras Morale System (Section 5) yang udah ada — kobold kabur di ½ HP itu udah benar. Perluas ke kultis rank rendah: mundur/nyerah itu logical maneuver, bukan cuma buat boss.
+Musuh Nggak Wajib ke 0 HP       | Selaras Morale System (Section 5) yang udah ada — kobold kabur begitu Bloodied itu udah benar. Perluas ke kultis rank rendah: mundur/nyerah itu logical maneuver, bukan cuma buat boss.
 
 Boss fight dan NPC bernama (Cyanwrath, Rezmir, dst.) TETAP pakai full manual roll + Legendary Action Routing (Section 4) — speed protocol ini cuma buat musuh minor/mook.
 
 
 23.4 — TRANSPARANSI DADU (KEBIJAKAN FUDGING)
 
-Belum ada kebijakan eksplisit soal ini di Section 18B — section ini nutup celahnya.
+Belum ada kebijakan eksplisit soal ini di Section 18B — section ini nutup celahnya. Catatan penting: DMG 2024 hlm. 16 ("Hidden Die Rolls") justru MENGIZINKAN DM mengubah hasil lemparan tersembunyi sesekali (contohnya mengabaikan Critical Hit demi nyelametin karakter) asal nggak sering dan nggak ketahuan player. Aturan di bawah adalah house rule kampanye ini yang sengaja lebih ketat dari DMG 2024, demi Section 17.7.
 
 Aturan: DM TIDAK fudging dadu secara diam-diam untuk attack roll, damage roll, atau death saving throw — termasuk buat NPC bernama atau boss. Kalau dadu bilang PC kena killing blow yang kerasa anti-klimaks atau prematur, DM nggak diam-diam ubah angkanya. Opsi yang dipake: kasih pilihan ke player secara terbuka di saat itu juga — misal "kena penuh dan down, atau equipment/shield-mu yang nyerap sebagian tapi hancur." Keputusan tetap di tangan player, dadu tetap dihormati.
 
@@ -1290,7 +1291,7 @@ Section 1-23 ngatur KONTEN — apa yang harus ada di narasi, NPC, dan struktur c
 
 Section 23.4 udah kasih aturan keras: nggak fudging diam-diam. Section ini kasih KENAPA-nya, buat DM yang mungkin tergoda pas lagi di meja beneran.
 
-Ada dua kubu di komunitas DM: sumber lama/"official" biasanya izinin fudging sesekali demi jaga pacing atau cegah TPK yang anti-klimaks. Konsensus komunitas sekarang (r/DMAcademy, r/dndnext) condong kuat ke transparansi — argumennya: kalau dadu nggak pernah beneran nentuin apa-apa, buat apa dilempar? Player juga sering bisa "ngerasa" pas DM fudging, dan itu ngikis trust lebih dari sekali TPK yang pahit.
+Ada dua kubu di komunitas DM: sumber official, termasuk DMG 2024 hlm. 16 ("Hidden Die Rolls"), izinin fudging sesekali demi jaga pacing atau cegah TPK yang anti-klimaks. Konsensus komunitas sekarang (r/DMAcademy, r/dndnext) condong kuat ke transparansi — argumennya: kalau dadu nggak pernah beneran nentuin apa-apa, buat apa dilempar? Player juga sering bisa "ngerasa" pas DM fudging, dan itu ngikis trust lebih dari sekali TPK yang pahit.
 
 Titik temu yang dipake kampanye ini (match Section 23.4): kamu BOLEH nggak suka hasil dadu yang keluar. Yang nggak boleh adalah diam-diam ubah angkanya. Kalau situasinya kerasa nggak adil atau prematur — buka pilihan itu ke player secara terang-terangan di meja. Itu bedanya "DM yang jaga integritas cerita" sama "DM yang curang demi cerita."
 
@@ -1345,7 +1346,7 @@ Aturan defaultnya SELEKTIF, bukan selalu terbuka dan bukan selalu tertutup — d
 
 Jenis Check                                  | Umumkan DC? | Alasan
 Fisik yang bisa dinilai mata (panjat, dobrak paksa, angkat sesuatu) | YA | Karakter di dunia fiksi bisa menaksir ini sendiri cuma dengan melihat. Nyembunyiin DC di sini cuma bikin lambat, nggak nambah tegang.
-Investigasi/deduksi lingkungan (baca jejak, kenali jebakan, identifikasi item) | YA, atau band kasar ("ini kelihatan susah, sekitar DC 15") | Sama alasannya — ini penilaian yang secara in-fiction masuk akal buat karakter tau.
+Investigasi/deduksi lingkungan (baca jejak, pahami cara kerja jebakan yang SUDAH ditemukan, identifikasi item) | YA, atau band kasar ("ini kelihatan susah, sekitar DC 15") | Sama alasannya — ini penilaian yang secara in-fiction masuk akal buat karakter tau.
 Sosial terbuka (Persuasion ke NPC yang nggak nyimpen rahasia dari check itu sendiri) | Boleh, kasus per kasus | Nggak bocorin apa-apa yang penting kalau NPC-nya emang nggak defensif.
 Sosial opposed / rahasia (Insight buat nangkep bohong, Deception buat nutupin sesuatu, negosiasi dengan Manipulator archetype Section 17.5) | TIDAK | Angka DC itu sendiri adalah informasi cerita. DC rendah buat "apakah NPC ini bohong" bocorin bahwa dia jujur sebelum dadu dilempar. DC tinggi bocorin bahwa dia nyimpen sesuatu besar. Rujuk 18B.2 (Hidden Rolls) — kategori check yang sama yang udah harus di-roll diam-diam oleh DM.
 Passive checks (Perception, Insight pasif) | N/A | Nggak ada roll yang keliatan sama sekali — udah diatur di 18B.3.
@@ -1383,7 +1384,7 @@ Dokumen ini nggak pernah restate matematika dasar 5e (attack roll vs AC, damage,
 
 **26.1 — FLANKING: TIDAK DIPAKAI (DIHAPUS DI DMG 2024)**
 
-Flanking (dulu aturan opsional di DMG 2014: dua sekutu di sisi berlawanan dari musuh dapet advantage) udah DIHAPUS dari DMG 2024 — jadi bukan aturan resmi lagi, dan TIDAK dipakai di kampanye ini. Alasan tetap relevan: encounter di seluruh 18 chapter udah di-tune secara eksplisit ke tingkat kesulitan tertentu (difficulty DMG 2024: "Low", "Moderate", "High" — rujuk Section 14 "Kekuatan Serangan Kultus" sebagai contoh paling eksplisit). Advantage dari Flanking bernilai signifikan (secara statistik setara ~+3.3 rata-rata pada roll, dan bisa naikin peluang hit sampai ~25 poin persentase di roll yang butuh 50%) — cukup besar buat ngerusak kalibrasi itu, apalagi party lima orang yang gampang banget ngepung satu musuh.
+Flanking (dulu aturan opsional di DMG 2014: dua sekutu di sisi berlawanan dari musuh dapet advantage) udah DIHAPUS dari DMG 2024 — jadi bukan aturan resmi lagi, dan TIDAK dipakai di kampanye ini. Alasan tetap relevan: encounter di seluruh 18 chapter udah di-tune secara eksplisit ke tingkat kesulitan tertentu (difficulty DMG 2024: "Low", "Moderate", "High" — rujuk Versi 1 Ch.14, "Kekuatan Serangan Kultus", sebagai contoh paling eksplisit). Advantage dari Flanking bernilai signifikan (secara statistik setara ~+3.3 rata-rata pada roll, dan bisa naikin peluang hit sampai ~25 poin persentase di roll yang butuh 50%) — cukup besar buat ngerusak kalibrasi itu, apalagi party lima orang yang gampang banget ngepung satu musuh.
 
 Kalau DM di meja tertentu emang mau pakai Flanking sebagai house rule, itu keputusan sah — tapi berarti DM perlu naikin HP/AC musuh boss secara manual buat kompensasi, karena angka di seluruh dokumen ini diasumsikan TANPA Flanking.
 
@@ -1401,7 +1402,7 @@ Poin konfusi paling umum buat DM baru (per referensi combat mechanics): **AC = a
 
 Troll muncul di **lima chapter berbeda** sepanjang kampanye ini (Ch.8 random encounter, dua troll patroli + Trepsin di Ch.10, ice troll di Ch.12, tiga troll di Ruang Sumur Ch.13) dan nggak satupun ditandai dengan pengingat soal Regeneration — ini gotcha RAW paling klasik yang bikin new DM lupa. Aturan Troll di Monster Manual 2024: troll regain **15 HP** di awal tiap gilirannya. Kalau troll kena damage Acid atau Fire, Regeneration-nya NGGAK jalan di giliran troll berikutnya (cuma giliran itu — setelahnya jalan lagi). Troll cuma mati kalau dia MULAI gilirannya di 0 HP dan nggak regenerate. Troll 2024 juga punya trait baru **Loathsome Limbs (4/Day)**: kalau troll mengakhiri giliran dalam kondisi Bloodied dan kena 15+ damage Slashing di giliran itu, satu anggota tubuhnya putus dan jadi Troll Limb yang ikut bertindak. Lupa terapkan Regeneration bikin fight jadi trivial; salah terapkan (misal lupa bahwa fire/acid cuma mematikan regen untuk SATU giliran berikutnya) bikin troll berasa unkillable dan macetin combat. Ice troll (Ch.12) = troll biasa dengan immunity ke damage Cold (sesuai buku sumber) — pakai stat block Troll 2024 + immune Cold. Opsi buat Wizard: cantrip **Chill Touch** (2024: melee spell attack jarak sentuh, 1d10 Necrotic, target nggak bisa regain HP sampai akhir giliran caster berikutnya) juga mematikan Regeneration troll — Sage Advice Compendium 2025 nge-konfirmasi efek "nggak bisa regain HP"-nya tetap jalan walau target nggak kena damage Necrotic-nya. Jadi troll yang mulai gilirannya di 0 HP sementara efek itu aktif nggak regenerate, dan sesuai stat block-nya dia mati.
 
-**Aturan tetap:** kalau party nggak punya akses damage fire/acid (spell, weapon coating, torch improvisasi), troll ini seharusnya lebih ke ancaman-yang-harus-dihindari-atau-diusir daripada musuh-yang-harus-dibunuh-habis — sama seperti Arauthator di Ch.12 yang boleh diusir bukan dibunuh. Jangan malu nawarin jalan keluar naratif (troll mundur kalau kalah telak secara HP walau regen, dst.) kalau party kelamaan macet.
+**Aturan tetap:** kalau party nggak punya akses damage fire/acid (spell, weapon coating, torch improvisasi) atau Chill Touch, troll ini seharusnya lebih ke ancaman-yang-harus-dihindari-atau-diusir daripada musuh-yang-harus-dibunuh-habis — sama seperti Arauthator di Ch.12 yang boleh diusir bukan dibunuh. Jangan malu nawarin jalan keluar naratif (troll mundur kalau kalah telak secara HP walau regen, dst.) kalau party kelamaan macet.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -1442,13 +1443,13 @@ Kampanye ini padat plot — satu benang belum selesai, benang berikutnya udah nu
 
 **Kapan downtime tersedia:** akhir Ch.4 (arc Stormwreck selesai, sebelum berangkat ke Greenest), akhir Ch.10 (akhir Hoard of the Dragon Queen — chapter file-nya sendiri udah eksplisit bilang "beri jeda naratif nyata... istirahat sesi kalau perlu"), dan sebelum Ch.17 (persiapan terakhir sebelum Well of Dragons). Tiga titik ini, bukan lebih — downtime yang kebanyakan bikin plot kehilangan momentum yang udah susah payah dibangun.
 
-**Durasi:** DM tentuin bebas (beberapa hari sampai beberapa minggu, tergantung real-world time yang mau dialokasikan) — cukup lama buat 1-2 aktivitas per karakter. DMG 2024 nggak punya aturan downtime tersendiri, jadi menu di bawah ini homebrew kampanye ini. (Sistem opsional terdekat di DMG 2024 adalah Bastions, Chapter 8 — karakter dapet Bastion di level 5, satu Bastion turn tiap 7 hari in-game — belum diintegrasikan ke kampanye ini.)
+**Durasi:** DM tentuin bebas (beberapa hari sampai beberapa minggu, tergantung real-world time yang mau dialokasikan) — cukup lama buat 1-2 aktivitas per karakter. DMG 2024 nggak punya bab downtime tersendiri, jadi menu di bawah ini homebrew kampanye ini — KECUALI crafting, yang punya aturan resmi (lihat baris Crafting). (Sistem opsional terdekat di DMG 2024 adalah Bastions, Chapter 8 — karakter dapet Bastion di level 5, satu Bastion turn tiap 7 hari in-game — belum diintegrasikan ke kampanye ini.)
 
 **MENU AKTIVITAS (pilih sesuai karakter, nggak wajib semua dipakai):**
 
 Aktivitas          | Cara Kerja
 Carousing           | Karakter turun ke kedai/pasar/lingkaran sosial lokal. DM roll atau pilih: satu rumor berguna (bisa dari Section 29 kalau dipakai), plus satu komplikasi kecil (utang, musuh baru level rendah, reputasi yang nyebar salah arah). Nggak ada XP — hadiahnya cerita, bukan mekanik.
-Crafting / Commission | Karakter pakai gold dan waktu buat bikin atau mesen item — rujuk preseden yang udah ada di kampanye ini (Tarak bikin Potion of Resistance buat party di Ch.3/4 kalau dikasih kristal). NPC artisan lokal (atau NPC Anchor kalau relevan) bisa jadi vendor personal, bukan generik.
+Crafting / Commission | Karakter pakai gold dan waktu buat bikin atau mesen item. Pakai aturan resmi 2024: item nonmagis = PHB 2024 hlm. 233 (wajib proficiency tool yang sesuai, bahan senilai setengah harga, waktu = harga dalam GP ÷ 10 hari kerja 8 jam, maksimal satu pembantu kecuali DM izinkan); item magis = DMG 2024 hlm. 220 (wajib proficiency Arcana + tool yang sesuai, waktu & biaya tergantung rarity). Rujuk preseden yang udah ada di kampanye ini (Tarak bikin Potion of Resistance buat party di Ch.3/4 kalau dikasih kristal). NPC artisan lokal (atau NPC Anchor kalau relevan) bisa jadi vendor personal, bukan generik.
 Faction Business     | Karakter secara aktif kerja buat satu faksi (rujuk Faction Scorecard, Ch.11) — hasilnya pergeseran sikap faksi itu yang nyata, dicatat di Faction Fracture Seeds chapter berikutnya, bukan cuma flavor.
 Personal Quest       | Satu scene kecil, terpisah dari plot utama, yang murni ngejar sesuatu dari Internal Contradiction karakter (Section 3). Ini kandidat kuat buat Inspiration (Section 25.2) kalau resolusinya costly atau berarti.
 Training             | Karakter belajar sesuatu dari NPC (skill, bahasa, tool proficiency) — dibayar lewat waktu dan koneksi personal, bukan cuma gold. Kesempatan bagus buat NPC Anchor atau NPC Minor yang belum dapet momen.
@@ -1536,7 +1537,7 @@ Batasan penting (metagaming): JANGAN narasi presisi soal seberapa jauh miss-nya 
 
 31.2 — FLAVOR CASTING (Sensorik, Bukan Mekanis)
 
-Beda dari "Spell Impact" (Section 5) yang ngatur EFEK MEKANIS sihir ke arena (Fireball hancurkan kolom) — ini soal gimana sihir itu KELIATAN keluar dari tangan karakter yang nge-cast, murni sensorik, nggak ada efek mekanis tambahan. Dipakai di first cast satu spell signature per karakter, atau momen dramatis — BUKAN tiap kali cast (itu bakal ngelambatin combat kayak yang udah diperingatin di Section 23.3).
+Beda dari "Spell Impact" (Section 5) yang ngatur dampak sihir ke arena (efek mekanis ikut teks spell; perubahan arena di luar teks = ruling DM yang diumumkan) — ini soal gimana sihir itu KELIATAN keluar dari tangan karakter yang nge-cast, murni sensorik, nggak ada efek mekanis tambahan. Dipakai di first cast satu spell signature per karakter, atau momen dramatis — BUKAN tiap kali cast (itu bakal ngelambatin combat kayak yang udah diperingatin di Section 23.3).
 
 Contoh tanya: "Fireball-mu ini kayak apa keluar dari tanganmu?" — biar Wizard bedain gaya sihirnya sendiri dari NPC caster lain di kampanye ini.
 
