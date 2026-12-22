@@ -4,7 +4,7 @@
 
 * **Neither Dungeon Master's Guide defines one "correct" way to DM.** Both treat DMing style as a choice. The 2024 DMG (p. 12, "The Rule of Fun") says the right way to play is "the way you and your players agree to and enjoy." The 2014 DMG (p. 4) says the rules help everyone have a good time but are not in charge; the DM is.
 * **What both books do give is guidance, not mandatory rules:** the DM's roles, tips for fairness and communication, narration techniques, how much to lean on dice, and how to avoid railroading.
-* **This campaign already follows most of it** (see "How This Campaign Lines Up" below). The one gap found: System Instructions Section 24.4 (session zero) does not list agreeing on topics and themes to avoid, which the 2024 DMG recommends (p. 15).
+* **This campaign already follows most of it** (see "How This Campaign Lines Up" below). The one gap found, agreeing on topics and themes to avoid in session zero (2024 DMG p. 15), has since been added to System Instructions Section 24.4.
 
 Sourcing note: Every claim below was checked against the book text of the 2024 DMG and 2014 DMG as published on 5e.tools (book data files `book-xdmg.json` and `book-dmg.json`), with page numbers from that data. Everything is paraphrased except the single quote above. Companion file: "How to Be a Better Dungeon Master - Field Guide" (community advice). This file covers only what the official books say.
 
@@ -113,4 +113,4 @@ The book says many DMs find the middle path works best. It stresses that dice, l
 | Be fair; the DM isn't the players' opponent (p. 5) | Section 23.4 dice transparency; Section 17.7 brutal consequences, no plot armor (Section 31 also rules out secretly adjusting enemy HP for drama) |
 | Agree on the experience before play (p. 15) | Section 24.4 Session Zero: tone and lethality, consent rule, scheduling |
 
-**Gap:** Section 24.4 does not list agreeing on topics and themes to avoid (for example horror or graphic violence), which the 2024 DMG recommends on p. 15. Worth one extra bullet given the campaign's brutal-consequences stance (Section 17.7).
+**Former gap (now fixed):** Section 24.4 did not list agreeing on topics and themes to avoid, which the 2024 DMG recommends on p. 15. A "Tema & topik yang dihindari" bullet has since been added to Section 24.4, citing pp. 15–16 and the campaign's brutal-consequences stance (Section 17.7).

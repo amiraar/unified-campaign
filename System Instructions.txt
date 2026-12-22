@@ -1324,6 +1324,7 @@ Karena lima Pilar di kampanye ini udah predefined (Section 3), session zero vers
 
 - Tone & lethality: samain ekspektasi soal Estetika Rendahan Tier 1 (Section 2) — bahwa Level 1-3 emang keras dan nggak epic, biar nggak kaget pas karakter mereka babak belur beli zirah bekas.
 - Consent rule buat adverse PC-on-PC action: kalau ada momen kayak CROWN-7 Dilemma atau Guest Right Dilemma yang bisa nyeret keputusan satu Pilar ke konflik sama Pilar lain, pastiin batasannya jelas dari awal — bukan diimprovisasi pas udah tegang di meja.
+- Tema & topik yang dihindari: tanya pemain topik, tema, atau perilaku apa yang bisa ngerusak kesenangan mereka di meja — rekomendasi DMG 2024 (hlm. 15, "Ensuring Fun for All"), dan DMG 2024 hlm. 16 ("Respect for the Players") nambahin: jangan pernah bikin pemain ngerasa nggak nyaman atau terancam. Ini penting banget di kampanye ini karena Section 17.7 (Konsekuensi Brutal, Tanpa Plot Armor) bikin kematian dan kehilangan beneran terjadi. Contoh yang udah ada di materi: zombie crisis di Stormwreck (Section 3, Pilar 1 Cleric dan Pilar 2 Fighter), penyiksaan tawanan sebagai opsi pemain (Snapjaw, Versi 1 Ch.9). Yang disepakati dihindari, DM ganti atau skip di narasi (fade to black) — konsekuensi mekanisnya tetap jalan, cuma detailnya yang nggak dideskripsiin.
 - Jadwal & pacing ekspektasi real-world: sepakatin di awal, bukan tebak-tebakan tiap minggu.
 
 Session zero cukup sekali. Nggak perlu diulang tiap chapter — cukup revisit kalau ada perubahan besar di party atau tone (misal transisi Tier 1 ke Tier 2, Section 1).
